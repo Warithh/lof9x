@@ -37,7 +37,7 @@ const fallbackI18nByLang = {
       missionLabel: "Clear, fast, and maintainable"
     }
   },
-  updates: { title: "Latest AI Updates", subtitle: "Latest tool and model releases — Cursor, ChatGPT, Claude, and Gemini." },
+  updates: { title: "Latest AI Updates", subtitle: "Verified releases from Google, Anthropic, Alibaba, OpenAI, and Cursor." },
   tools: {
     title: "AI Tools Directory",
     subtitle: "Hand-picked tools for teaching, coding, and automation.",
@@ -127,7 +127,7 @@ const fallbackI18nByLang = {
         missionLabel: "واضحة وسريعة وقابلة للصيانة"
       }
     },
-    updates: { title: "آخر تحديثات الذكاء الاصطناعي", subtitle: "أحدث إصدارات الأدوات والنماذج — Cursor وChatGPT وClaude وGemini." },
+    updates: { title: "آخر تحديثات الذكاء الاصطناعي", subtitle: "إصدارات موثّقة من Google وAnthropic وAlibaba وOpenAI وCursor." },
     tools: {
       title: "دليل أدوات الذكاء الاصطناعي",
       subtitle: "أدوات مختارة للتدريس والبرمجة والأتمتة.",
@@ -1587,9 +1587,23 @@ function toggleTheme(forceTheme) {
   applyTheme();
 }
 
+function readLangFromUrl() {
+  const param = new URLSearchParams(location.search).get("lang");
+  return param === "en" || param === "ar" ? param : null;
+}
+
+function syncLangUrl(lang) {
+  const url = new URL(location.href);
+  url.searchParams.set("lang", lang);
+  history.replaceState(null, "", url);
+  const canonical = document.querySelector('link[rel="canonical"]');
+  if (canonical) canonical.href = url.href;
+}
+
 async function toggleLanguage(forceLang) {
   state.lang = forceLang || (state.lang === "en" ? "ar" : "en");
   localStorage.setItem(LANGUAGE_KEY, state.lang);
+  syncLangUrl(state.lang);
   await loadI18n(state.lang);
   applyTranslations();
   renderUpdates();
@@ -1648,6 +1662,8 @@ function bindEvents() {
 
 async function init() {
   try {
+    const urlLang = readLangFromUrl();
+    if (urlLang) state.lang = urlLang;
     applyTheme();
     await loadI18n(state.lang);
     applyTranslations();

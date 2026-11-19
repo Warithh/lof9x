@@ -1,6 +1,76 @@
 [
   {
     "title": {
+      "en": "Gemini 4 Neon — fast frontier work",
+      "ar": "Gemini 4 Neon — سرعة على مستوى النماذج المتقدمة"
+    },
+    "summary": {
+      "en": "Google's Nov 18 model for software, knowledge work, and science. One million tokens of context, rolling out in the Gemini API, the Gemini app, and Antigravity for Pro and Ultra.",
+      "ar": "نموذج جوجل في 18 نوفمبر لأعمال البرمجة والمعرفة والعلوم. سياق بمليون رمز، ويصل إلى Gemini API وتطبيق Gemini وAntigravity لمشتركي Pro وUltra."
+    },
+    "date": "Nov 18, 2026",
+    "category": "Model Release",
+    "organization": "Google",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+  },
+  {
+    "title": {
+      "en": "Qwen4-Max — Alibaba's new flagship",
+      "ar": "Qwen4-Max — النموذج الأبرز من علي بابا"
+    },
+    "summary": {
+      "en": "Native vision and a one-million-token context for coding and agent work. Available on QwenCloud, Qwen Studio, and QwenWork. Smaller open-weight Qwen4 models are planned.",
+      "ar": "رؤية أصلية وسياق بمليون رمز للبرمجة وعمل الوكلاء. متاح على QwenCloud وQwen Studio وQwenWork، مع نماذج Qwen4 أصغر مفتوحة الأوزان لاحقًا."
+    },
+    "date": "Nov 16, 2026",
+    "category": "Model Release",
+    "organization": "Alibaba",
+    "link": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max"
+  },
+  {
+    "title": {
+      "en": "Gemini 4 Hydrogen — everyday agents",
+      "ar": "Gemini 4 Hydrogen — وكلاء للمهام اليومية"
+    },
+    "summary": {
+      "en": "The fast Gemini 4 model for coding and agent workflows, live in the API, the Gemini app, Search, and Gemini for business. Built to run beside Gemini 4 Carbon.",
+      "ar": "نموذج Gemini 4 السريع للبرمجة وتدفقات الوكلاء، متاح في الواجهة البرمجية والتطبيق والبحث وGemini للأعمال، ويعمل إلى جانب Gemini 4 Carbon."
+    },
+    "date": "Nov 12, 2026",
+    "category": "Model Release",
+    "organization": "Google",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+  },
+  {
+    "title": {
+      "en": "Gemini 4 Carbon — long-horizon frontier model",
+      "ar": "Gemini 4 Carbon — نموذج للمهام الطويلة"
+    },
+    "summary": {
+      "en": "Google's frontier model for long software, science, and knowledge tasks. Open to paying Gemini API users and rolling out to AI Ultra in Antigravity, the Gemini app, and Search.",
+      "ar": "نموذج جوجل المتقدم للمهام الطويلة في البرمجة والعلوم والعمل المعرفي. متاح لمستخدمي Gemini API المدفوع، ويصل إلى Ultra داخل Antigravity وتطبيق Gemini والبحث."
+    },
+    "date": "Nov 10, 2026",
+    "category": "Model Release",
+    "organization": "Google",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
+  },
+  {
+    "title": {
+      "en": "Claude Fable 5.2 — harder technical work",
+      "ar": "Claude Fable 5.2 — للمهام التقنية الأصعب"
+    },
+    "summary": {
+      "en": "Anthropic's public model for long reasoning and coding. Up to 30% faster than Fable 5.1, with an optional faster mode. Mythos 5.2 stays limited to verified organizations.",
+      "ar": "نموذج Anthropic العام للاستدلال الطويل والبرمجة. أسرع حتى 30٪ من Fable 5.1، مع وضع أسرع اختياري. Mythos 5.2 يبقى محصورًا بالجهات المتحقَّق منها."
+    },
+    "date": "Nov 9, 2026",
+    "category": "Model Release",
+    "organization": "Anthropic",
+    "link": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+  },
+  {
+    "title": {
       "en": "Cursor — Voice Chat with Agents",
       "ar": "Cursor — محادثة صوتية مع الوكلاء"
     },

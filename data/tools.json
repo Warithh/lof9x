@@ -1,5 +1,35 @@
 [
   {
+    "name": { "en": "Claude Code", "ar": "كلود كود" },
+    "description": {
+      "en": "Anthropic coding agent for the terminal and editor, aimed at long tasks inside real repositories.",
+      "ar": "وكيل برمجة من Anthropic للطرفية والمحرر، للمهام الطويلة داخل المستودعات الحقيقية."
+    },
+    "link": "https://www.anthropic.com/claude-code",
+    "category": "Coding AI",
+    "badges": ["New", "Popular", "Paid", "Developers"]
+  },
+  {
+    "name": { "en": "Google Antigravity", "ar": "جوجل أنتيغرافيتي" },
+    "description": {
+      "en": "Google's agent-first development environment, with browser control and multi-agent work on current Gemini models.",
+      "ar": "بيئة تطوير من جوجل تبدأ من الوكيل، مع التحكم بالمتصفح وعمل عدة وكلاء على نماذج Gemini الحالية."
+    },
+    "link": "https://antigravity.google",
+    "category": "Coding AI",
+    "badges": ["New", "Popular", "Free", "Developers"]
+  },
+  {
+    "name": { "en": "Qwen", "ar": "كوين" },
+    "description": {
+      "en": "Alibaba assistant for chat, vision, coding, and agent work, including the Qwen4-Max flagship.",
+      "ar": "مساعد علي بابا للمحادثة والرؤية والبرمجة وعمل الوكلاء، ويشمل النموذج الأبرز Qwen4-Max."
+    },
+    "link": "https://chat.qwen.ai",
+    "category": "AI Chat",
+    "badges": ["New", "Popular", "Free"]
+  },
+  {
     "name": { "en": "ChatGPT", "ar": "شات جي بي تي" },
     "description": {
       "en": "All-in-one AI assistant for writing, coding, analysis, voice interaction, and agentic workflows.",
