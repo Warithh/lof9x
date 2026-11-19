@@ -4,7 +4,11 @@ Public site for **Warith Al-Awadi** (وارث محمد العوادي): applied 
 
 Live: [warithh.github.io/lof9x](https://warithh.github.io/lof9x/)
 
-English: [/?lang=en](https://warithh.github.io/lof9x/?lang=en) · Arabic: [/?lang=ar](https://warithh.github.io/lof9x/?lang=ar)
+English page: [warithh.github.io/lof9x/en/](https://warithh.github.io/lof9x/en/) · Arabic: [warithh.github.io/lof9x](https://warithh.github.io/lof9x/)
+
+November note: [blog/november-2026-models.html](https://warithh.github.io/lof9x/blog/november-2026-models.html)
+
+AI updates feed: [feed.xml](https://warithh.github.io/lof9x/feed.xml) — regenerate with `python scripts/build-feed.py` after editing `data/updates.json`.
 
 ## What is on the page
 

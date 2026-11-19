@@ -1031,6 +1031,7 @@ function getLocalizedTool(item) {
     category: item.category,
     link: item.link,
     badges: item.badges || [],
+    added: item.added || "",
     popularityScore
   };
 }
@@ -1241,7 +1242,7 @@ function closeToolDetails() {
 function renderTools() {
   const query = state.toolSearch.trim().toLowerCase();
   const filtered = state.tools
-    .map(getLocalizedTool)
+    .map((item, index) => ({ ...getLocalizedTool(item), sourceIndex: index }))
     .filter((tool) => state.activeCategory === "all" || tool.category === state.activeCategory)
     .filter((tool) => state.activeBadge === "all" || (tool.badges || []).includes(state.activeBadge))
     .filter((tool) => !query || `${tool.name} ${tool.description}`.toLowerCase().includes(query));
@@ -1251,7 +1252,13 @@ function renderTools() {
   } else if (state.toolSort === "popular") {
     filtered.sort((a, b) => b.popularityScore - a.popularityScore);
   } else if (state.toolSort === "newest") {
-    filtered.sort((a, b) => (b.badges.includes("New") ? 1 : 0) - (a.badges.includes("New") ? 1 : 0));
+    const recency = (tool) => {
+      const parsed = Date.parse(tool.added || "");
+      if (!Number.isNaN(parsed)) return parsed;
+      if ((tool.badges || []).includes("New")) return 1;
+      return 0;
+    };
+    filtered.sort((a, b) => recency(b) - recency(a) || a.sourceIndex - b.sourceIndex);
   }
 
   elements.toolsGrid.innerHTML = "";
@@ -1392,16 +1399,20 @@ function renderBlogCards() {
     const card = document.createElement("article");
     card.className = "card reveal";
     card.style.setProperty("--stagger", `${index * 50}ms`);
+    const readLabel = t("blog.read");
+    const readControl = post.page
+      ? `<a class="card-link" href="./blog/${escapeHtml(post.page)}">${readLabel}</a>`
+      : `<button class="card-link" data-post-index="${index}">${readLabel}</button>`;
     card.innerHTML = `
       <div class="card-top">
         <h3>${escapeHtml(pickLangValue(post.title))}</h3>
-        <button class="card-link" data-post-index="${index}">${t("blog.read")}</button>
+        ${readControl}
       </div>
       <p>${escapeHtml(pickLangValue(post.excerpt))}</p>
       <div class="meta"><span class="tag">${escapeHtml(post.date)}</span></div>
     `;
     const button = card.querySelector("button[data-post-index]");
-    button.addEventListener("click", () => openPost(post));
+    if (button) button.addEventListener("click", () => openPost(post));
     elements.blogGrid.appendChild(card);
   });
   revealObserver();

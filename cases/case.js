@@ -41,7 +41,7 @@ async function loadCases() {
 function renderIndex() {
   const grid = document.getElementById("casesGrid");
   if (!grid) return;
-  document.title = t("indexTitle") + " | lof9x";
+  document.title = t("indexTitle") + " | Warith Al-Awadi";
   grid.innerHTML = state.cases.map((item) => {
     const cover = resolveAsset(item.cover);
     const fallback = resolveAsset(item.coverFallback || item.cover);
@@ -67,7 +67,7 @@ function renderView() {
     root.innerHTML = '<div class="block"><p>' + t("notFound") + '</p></div>';
     return;
   }
-  document.title = pick(item.title) + " | lof9x";
+  document.title = pick(item.title) + " | Warith Al-Awadi";
   const outcomes = pick(item.outcomes);
   const outcomeList = Array.isArray(outcomes) ? outcomes : [];
   const ctas = [];

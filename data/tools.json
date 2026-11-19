@@ -7,6 +7,7 @@
     },
     "link": "https://www.anthropic.com/claude-code",
     "category": "Coding AI",
+    "added": "2026-11-19",
     "badges": ["New", "Popular", "Paid", "Developers"]
   },
   {
@@ -17,6 +18,7 @@
     },
     "link": "https://antigravity.google",
     "category": "Coding AI",
+    "added": "2026-11-19",
     "badges": ["New", "Popular", "Free", "Developers"]
   },
   {
@@ -27,6 +29,7 @@
     },
     "link": "https://chat.qwen.ai",
     "category": "AI Chat",
+    "added": "2026-11-19",
     "badges": ["New", "Popular", "Free"]
   },
   {
