@@ -46,7 +46,7 @@
   },
   "updates": {
     "title": "Latest AI Updates",
-    "subtitle": "Latest tool and model releases — Cursor, ChatGPT, Claude, and Gemini."
+    "subtitle": "Verified releases from Google, Anthropic, Alibaba, OpenAI, and Cursor."
   },
   "tools": {
     "title": "AI Tools Directory",
@@ -116,7 +116,7 @@
   },
   "contact": {
     "title": "Contact",
-    "subtitle": "lof9x is personal � shlon.tech is educational.",
+    "subtitle": "lof9x is the personal site. shlon.tech is the education account.",
     "emailTitle": "Email",
     "copyEmail": "Copy email",
     "copySuccess": "Email copied.",
@@ -129,7 +129,7 @@
   },
   "footer": {
     "lastUpdated": "Last update:",
-    "accounts": "lof9x � shlon.tech"
+    "accounts": "lof9x · shlon.tech"
   },
   "common": {
     "source": "Source",

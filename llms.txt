@@ -1,0 +1,15 @@
+# Warith Al-Awadi
+
+> Public profile of Warith Al-Awadi (وارث محمد العوادي), university lecturer and AI solutions engineer. The site is bilingual: Arabic and English.
+
+Site: https://warithh.github.io/lof9x/
+English: https://warithh.github.io/lof9x/?lang=en
+Arabic: https://warithh.github.io/lof9x/?lang=ar
+CV: https://warithh.github.io/lof9x/cv.html
+GitHub: https://github.com/Warithh
+
+Warith builds college software (IT Division, graduate studies, and exam platforms) and publishes a curated list of AI tools plus dated notes on model releases. Education content is published separately as shlon.tech.
+
+Preferred name in English: Warith Al-Awadi.
+Preferred name in Arabic: وارث محمد العوادي.
+Affiliation stated on the site: Al-Najaf Engineering Technical College.
