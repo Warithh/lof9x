@@ -2,7 +2,16 @@
 
 الحالة المشتركة بين Claude وCodex وCursor. حدّثه بعد كل مهمة.
 
-## آخر عمل: Cursor، 2026-11-19 (الصفحة العالمية وآخر نماذج AI)
+## آخر عمل: Cursor، 2026-11-19 (المقال والصفحة الإنجليزية والخلاصة)
+
+- مقال ثابت ثنائي اللغة: `blog/november-2026-models.html`.
+- صفحة إنجليزية نصها في الملف: `en/index.html`.
+- خلاصة RSS: `feed.xml`، وتُعاد بناؤها بـ `python scripts/build-feed.py`.
+- ترتيب الأدوات «الأحدث» يعتمد على حقل `added`.
+- السيرة ودراسات الأثر تحمل اسم Warith Al-Awadi في العنوان وبيانات المشاركة.
+- نص صفحة GitHub الشخصية في `profile/README.md`، ويُرفع إلى المستودع `Warithh/Warithh` إن سمح الحساب.
+
+## عمل سابق: Cursor، 2026-11-19 (الصفحة العالمية وآخر نماذج AI)
 
 - أُضيفت إصدارات 9–18 نوفمبر 2026: Gemini 4 Neon وHydrogen وCarbon، وQwen4-Max، وClaude Fable 5.2، مع روابط الإعلانات الأصلية.
 - أُضيفت أدوات Claude Code وGoogle Antigravity وQwen إلى الدليل.

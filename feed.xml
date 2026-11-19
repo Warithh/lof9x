@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Warith Al-Awadi — AI updates</title>
+    <link>https://warithh.github.io/lof9x/</link>
+    <description>Dated AI model and tool releases curated by Warith Al-Awadi on lof9x.</description>
+    <language>en</language>
+    <lastBuildDate>Thu, 19 Nov 2026 00:00:00 -0000</lastBuildDate>
+    <item>
+      <title>Gemini 4 Neon — fast frontier work</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/#Gemini 4 Neon — fast frontier work</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 -0000</pubDate>
+      <description>Google&#x27;s Nov 18 model for software, knowledge work, and science. One million tokens of context, rolling out in the Gemini API, the Gemini app, and Antigravity for Pro and Ultra.</description>
+      <category>Google</category>
+    </item>
+    <item>
+      <title>Qwen4-Max — Alibaba&#x27;s new flagship</title>
+      <link>https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max</link>
+      <guid isPermaLink="false">https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max#Qwen4-Max — Alibaba&#x27;s new flagship</guid>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 -0000</pubDate>
+      <description>Native vision and a one-million-token context for coding and agent work. Available on QwenCloud, Qwen Studio, and QwenWork. Smaller open-weight Qwen4 models are planned.</description>
+      <category>Alibaba</category>
+    </item>
+    <item>
+      <title>Gemini 4 Hydrogen — everyday agents</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/#Gemini 4 Hydrogen — everyday agents</guid>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 -0000</pubDate>
+      <description>The fast Gemini 4 model for coding and agent workflows, live in the API, the Gemini app, Search, and Gemini for business. Built to run beside Gemini 4 Carbon.</description>
+      <category>Google</category>
+    </item>
+    <item>
+      <title>Gemini 4 Carbon — long-horizon frontier model</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/#Gemini 4 Carbon — long-horizon frontier model</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 -0000</pubDate>
+      <description>Google&#x27;s frontier model for long software, science, and knowledge tasks. Open to paying Gemini API users and rolling out to AI Ultra in Antigravity, the Gemini app, and Search.</description>
+      <category>Google</category>
+    </item>
+    <item>
+      <title>Claude Fable 5.2 — harder technical work</title>
+      <link>https://www.anthropic.com/claude-fable-and-mythos-5-2</link>
+      <guid isPermaLink="false">https://www.anthropic.com/claude-fable-and-mythos-5-2#Claude Fable 5.2 — harder technical work</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 -0000</pubDate>
+      <description>Anthropic&#x27;s public model for long reasoning and coding. Up to 30% faster than Fable 5.1, with an optional faster mode. Mythos 5.2 stays limited to verified organizations.</description>
+      <category>Anthropic</category>
+    </item>
+    <item>
+      <title>Cursor — Voice Chat with Agents</title>
+      <link>https://cursor.com/changelog</link>
+      <guid isPermaLink="false">https://cursor.com/changelog#Cursor — Voice Chat with Agents</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 -0000</pubDate>
+      <description>Realtime voice calls with coding agents in the IDE, Agents Window, web, and iOS — powered by Grok Voice, with progress spoken while the agent works.</description>
+      <category>Cursor</category>
+    </item>
+    <item>
+      <title>Cursor — Live Apps (build, deploy, share)</title>
+      <link>https://cursor.com/changelog</link>
+      <guid isPermaLink="false">https://cursor.com/changelog#Cursor — Live Apps (build, deploy, share)</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 -0000</pubDate>
+      <description>Cloud agents scaffold a web app, optional Postgres, auth, and hosting — then publish a shareable link from new or existing repos.</description>
+      <category>Cursor</category>
+    </item>
+    <item>
+      <title>ChatGPT Images 2.6 — faster edits + GIFs</title>
+      <link>https://help.openai.com/en/articles/6825453-chatgpt-release-notes</link>
+      <guid isPermaLink="false">https://help.openai.com/en/articles/6825453-chatgpt-release-notes#ChatGPT Images 2.6 — faster edits + GIFs</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 -0000</pubDate>
+      <description>New image model with stronger detail preservation, GIF creation, and saved reference images you can reuse across chats.</description>
+      <category>OpenAI</category>
+    </item>
+    <item>
+      <title>Claude — Personal Finance beta + Enterprise controls</title>
+      <link>https://support.claude.com/en/articles/12138966-release-notes</link>
+      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#Claude — Personal Finance beta + Enterprise controls</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 -0000</pubDate>
+      <description>Personal Finance beta (US) links bank and investment accounts; Enterprise adds security center, inference hooks, and stronger admin controls.</description>
+      <category>Anthropic</category>
+    </item>
+    <item>
+      <title>Gemini Omni 1.2 Flash — 15s video, lower price</title>
+      <link>https://ai.google.dev/</link>
+      <guid isPermaLink="false">https://ai.google.dev/#Gemini Omni 1.2 Flash — 15s video, lower price</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 -0000</pubDate>
+      <description>Native video generation up to 15 seconds with conversational editing and about 30% lower pricing versus Omni 1.1.</description>
+      <category>Google</category>
+    </item>
+    <item>
+      <title>Claude Code 2.1 — MCP task backgrounding</title>
+      <link>https://support.claude.com/en/articles/12138966-release-notes</link>
+      <guid isPermaLink="false">https://support.claude.com/en/articles/12138966-release-notes#Claude Code 2.1 — MCP task backgrounding</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 -0000</pubDate>
+      <description>Long MCP tool calls can run as background tasks; denyInsteadOfPrompting keeps unattended agent runs moving without permission stalls.</description>
+      <category>Anthropic</category>
+    </item>
+    <item>
+      <title>ChatGPT Dots — persistent background tasks</title>
+      <link>https://openai.com/products/release-notes/</link>
+      <guid isPermaLink="false">https://openai.com/products/release-notes/#ChatGPT Dots — persistent background tasks</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 -0000</pubDate>
+      <description>Dots for Enterprise, Edu, and Healthcare keep working between conversations, with admin controls for access, pause, and audit.</description>
+      <category>OpenAI</category>
+    </item>
+    <item>
+      <title>Gemini 3.1 Flash-Lite — large-scale intelligence</title>
+      <link>https://deepmind.google/models/</link>
+      <guid isPermaLink="false">https://deepmind.google/models/#Gemini 3.1 Flash-Lite — large-scale intelligence</guid>
+      <pubDate>Sun, 01 Mar 2026 00:00:00 -0000</pubDate>
+      <description>DeepMind model lineup update featuring Flash-Lite for high-volume, cost-efficient workloads.</description>
+      <category>Google DeepMind</category>
+    </item>
+    <item>
+      <title>OpenAI retires GPT-4o and older ChatGPT models</title>
+      <link>https://openai.com/index/retiring-gpt-4o-and-older-models/</link>
+      <guid isPermaLink="false">https://openai.com/index/retiring-gpt-4o-and-older-models/#OpenAI retires GPT-4o and older ChatGPT models</guid>
+      <pubDate>Thu, 29 Jan 2026 00:00:00 -0000</pubDate>
+      <description>Official notice on retiring GPT-4o, GPT-4.1, and o4-mini inside ChatGPT.</description>
+      <category>OpenAI</category>
+    </item>
+  </channel>
+</rss>
