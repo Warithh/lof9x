@@ -83,10 +83,10 @@
       "ar": "مركز وكلاء الذكاء الاصطناعي والأتمتة (lof9x)"
     },
     "description": {
-      "en": "Bilingual curated hub for AI updates, tool directory, agent workflows, and applied teaching methods.",
-      "ar": "مركز ثنائي اللغة لتحديثات AI ودليل الأدوات وتدفقات الوكلاء وطرق التدريس التطبيقية."
+      "en": "Bilingual public desk: dated AI releases with RSS, English profile page, tool directory, and applied notes for college systems (updated through 29 November 2026: Claude Ship, GLM-5.4, Liquid d1.3-ultra, Workspace MCP).",
+      "ar": "مكتب عام ثنائي اللغة: تحديثات AI مؤرخة مع RSS، وصفحة إنجليزية، ودليل أدوات، وملاحظات تطبيقية لأنظمة الكلية (محدَّث حتى 29 نوفمبر 2026: Claude Ship وGLM-5.4 وLiquid d1.3-ultra وWorkspace MCP)."
     },
-    "tech": ["Static Web", "i18n", "Curated AI Tools", "Agentic Workflows"],
+    "tech": ["Static Web", "i18n", "RSS", "Curated AI Tools", "Agentic Workflows"],
     "image": "./assets/projects/real/lof9x-home.png",
     "demo": "https://warithh.github.io/lof9x/",
     "github": "https://github.com/Warithh/lof9x"

@@ -1,9 +1,64 @@
 [
   {
+    "name": { "en": "Claude Ship", "ar": "كلود شيب" },
+    "description": {
+      "en": "Anthropic agents for GitHub PRs: review, fix failing checks and conflicts, and approve routine changes when your repo policy allows.",
+      "ar": "وكلاء Anthropic لطلبات الدمج على GitHub: مراجعة، وإصلاح الفشل والتعارضات، والموافقة على التغييرات الروتينية حين تسمح سياسة المستودع."
+    },
+    "link": "https://claude.com/resources/articles/introducing-claude-ship",
+    "category": "Coding AI",
+    "added": "2026-11-29",
+    "badges": ["New", "Popular", "Paid", "Developers"]
+  },
+  {
+    "name": { "en": "Z.ai Chat", "ar": "زد.آي شات" },
+    "description": {
+      "en": "Z.ai assistant powered by GLM-5.4 — Loop Transformer flagship for Generalized Coding across software, vision, and design tasks.",
+      "ar": "مساعد Z.ai بنموذج GLM-5.4 — علم Loop Transformer للبرمجة المعمّمة عبر البرمجيات والرؤية ومهام التصميم."
+    },
+    "link": "https://chat.z.ai",
+    "category": "AI Chat",
+    "added": "2026-11-29",
+    "badges": ["New", "Popular", "Paid"]
+  },
+  {
+    "name": { "en": "Liquid Console", "ar": "ليكود كونسول" },
+    "description": {
+      "en": "Liquid AI decision models including d1.3-ultra for rankings, policy-bound choices, and extraction from documents, images, and audio.",
+      "ar": "نماذج قرار Liquid AI ومنها d1.3-ultra للترتيب والاختيارات المقيدة بسياسة والاستخراج من الوثائق والصور والصوت."
+    },
+    "link": "https://console.liquid.ai",
+    "category": "Agents & Automation",
+    "added": "2026-11-29",
+    "badges": ["New", "Paid", "API"]
+  },
+  {
+    "name": { "en": "Codex", "ar": "كودكس" },
+    "description": {
+      "en": "OpenAI's coding agent (app and CLI) for long repository work, now with GPT-6.2 Astra and Sol including Ultrafast options.",
+      "ar": "وكيل برمجة من OpenAI (تطبيق وواجهة أوامر) للمهام الطويلة داخل المستودعات، مع GPT-6.2 Astra وSol وخيارات Ultrafast."
+    },
+    "link": "https://openai.com/codex",
+    "category": "Coding AI",
+    "added": "2026-11-23",
+    "badges": ["New", "Popular", "Paid", "Developers"]
+  },
+  {
+    "name": { "en": "Grok Bot", "ar": "غروك بوت" },
+    "description": {
+      "en": "xAI shared AI teammates for Slack, Microsoft Teams, and video calls — proactive bots that can offer to take unfinished work.",
+      "ar": "زملاء ذكاء اصطناعي من xAI لـ Slack وMicrosoft Teams ومكالمات الفيديو — بوتات استباقية تعرض التقاط العمل غير المنتهي."
+    },
+    "link": "https://x.ai/news/grok-bot-1-0",
+    "category": "Agentic AI",
+    "added": "2026-11-23",
+    "badges": ["New", "Popular", "Paid"]
+  },
+  {
     "name": { "en": "Claude Code", "ar": "كلود كود" },
     "description": {
-      "en": "Anthropic coding agent for the terminal and editor, aimed at long tasks inside real repositories.",
-      "ar": "وكيل برمجة من Anthropic للطرفية والمحرر، للمهام الطويلة داخل المستودعات الحقيقية."
+      "en": "Anthropic coding agent for the terminal and editor, aimed at long tasks inside real repositories. Pair with Claude Ship via `/ship` for PR review and fixes.",
+      "ar": "وكيل برمجة من Anthropic للطرفية والمحرر، للمهام الطويلة داخل المستودعات الحقيقية. يتكامل مع Claude Ship عبر `/ship` لمراجعة طلبات الدمج وإصلاحها."
     },
     "link": "https://www.anthropic.com/claude-code",
     "category": "Coding AI",
@@ -35,29 +90,35 @@
   {
     "name": { "en": "ChatGPT", "ar": "شات جي بي تي" },
     "description": {
-      "en": "All-in-one AI assistant for writing, coding, analysis, voice interaction, and agentic workflows.",
-      "ar": "مساعد شامل للكتابة والبرمجة والتحليل والتفاعل الصوتي وبناء تدفقات عمل ذكية."
+      "en": "All-in-one AI assistant. Chat tab now uses GPT-6.2 Sol for Plus/Pro/Business/Enterprise; Work still offers GPT-6.2 Astra for hard projects and Sol for everyday coding.",
+      "ar": "مساعد شامل. تبويب المحادثة يستخدم الآن GPT-6.2 Sol لـ Plus/Pro/Business/Enterprise؛ وفي Work يبقى Astra للمشاريع الصعبة وSol للبرمجة اليومية."
     },
     "link": "https://chatgpt.com",
-    "category": "AI Chat"
+    "category": "AI Chat",
+    "added": "2026-11-29",
+    "badges": ["New", "Popular", "Paid"]
   },
   {
     "name": { "en": "Claude", "ar": "كلود" },
     "description": {
-      "en": "Strong long-context assistant for deep reasoning, document analysis, and professional writing.",
-      "ar": "مساعد قوي في فهم السياق الطويل والاستدلال وتحليل الوثائق والكتابة الاحترافية."
+      "en": "Strong long-context assistant for deep reasoning, document analysis, and professional writing. Team/Enterprise can add Claude Ship for PR review and policy approvals.",
+      "ar": "مساعد قوي في فهم السياق الطويل والاستدلال وتحليل الوثائق والكتابة الاحترافية. خطتا Team/Enterprise تضيفان Claude Ship لمراجعة طلبات الدمج والموافقات حسب السياسة."
     },
     "link": "https://claude.ai",
-    "category": "AI Chat"
+    "category": "AI Chat",
+    "added": "2026-11-29",
+    "badges": ["New", "Popular", "Paid"]
   },
   {
     "name": { "en": "Gemini", "ar": "جيمناي" },
     "description": {
-      "en": "Google's multimodal AI platform for chat, reasoning, coding, and workspace productivity.",
-      "ar": "منصة جوجل متعددة الوسائط للمحادثة والاستدلال والبرمجة والإنتاجية."
+      "en": "Google's multimodal AI platform for chat, reasoning, coding, and workspace productivity. API now supports file slicing and native Office uploads; Workspace MCP servers are generally available.",
+      "ar": "منصة جوجل متعددة الوسائط للمحادثة والاستدلال والبرمجة والإنتاجية. الواجهة البرمجية تدعم تقطيع الملفات ورفع Office أصليًا؛ وخوادم Workspace MCP أصبحت عامة."
     },
     "link": "https://gemini.google.com",
-    "category": "AI Chat"
+    "category": "AI Chat",
+    "added": "2026-11-29",
+    "badges": ["New", "Popular", "Free", "Paid"]
   },
   {
     "name": { "en": "DeepSeek Chat", "ar": "ديب سيك شات" },

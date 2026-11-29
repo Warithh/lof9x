@@ -1,6 +1,118 @@
 [
   {
     "title": {
+      "en": "Liquid AI d1.3-ultra — #1 decision model",
+      "ar": "Liquid AI d1.3-ultra — الأولى في نماذج القرار"
+    },
+    "summary": {
+      "en": "Liquid AI's strongest decision model: rankings, number/date extraction from images and audio, and audio time spans. Scores 76.4 (#1) on Artificial Analysis Decision Index 2.1. Live in Liquid Console; OpenRouter and Vercel coming soon.",
+      "ar": "أقوى نموذج قرار من Liquid AI: ترتيب الخيارات، واستخراج أرقام/تواريخ من الصور والصوت، ومقاطع زمنية صوتية. يسجّل 76.4 (الأول) على مؤشر Artificial Analysis للقرار 2.1. متاح في Liquid Console؛ OpenRouter وVercel قريبًا."
+    },
+    "date": "Nov 27, 2026",
+    "category": "Model Release",
+    "organization": "Liquid AI",
+    "link": "https://console.liquid.ai"
+  },
+  {
+    "title": {
+      "en": "Google Workspace MCP servers — generally available",
+      "ar": "خوادم MCP لـ Google Workspace — إصدار عام"
+    },
+    "summary": {
+      "en": "Hosted MCP servers and Workspace CLI are GA for Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat, and Tasks. From 1 Feb 2027, agents must reach Workspace data through MCP or the CLI rather than REST APIs directly.",
+      "ar": "خوادم MCP المستضافة وواجهة Workspace CLI أصبحت عامة لـ Gmail وDrive وDocs وSheets وSlides وCalendar وChat وTasks. من 1 شباط 2027 يجب أن تصل الوكلاء لبيانات Workspace عبر MCP أو CLI بدل واجهات REST مباشرة."
+    },
+    "date": "Nov 24, 2026",
+    "category": "Platform Update",
+    "organization": "Google",
+    "link": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html"
+  },
+  {
+    "title": {
+      "en": "Claude Ship — review, fix, and policy approvals",
+      "ar": "Claude Ship — مراجعة وإصلاح وموافقات حسب السياسة"
+    },
+    "summary": {
+      "en": "Anthropic's beta for GitHub PRs: Code Review (GA), PR Steward (fixes CI/conflicts/comments), and Claude Approvals (policy file can approve routine changes). Team and Enterprise; try `/ship` in Claude Code.",
+      "ar": "إصدار تجريبي من Anthropic لطلبات الدمج على GitHub: Code Review (عام)، وPR Steward (إصلاح CI والتعارضات والتعليقات)، وClaude Approvals (ملف سياسة يوافق على التغييرات الروتينية). لخطتي Team وEnterprise؛ جرّب `/ship` في Claude Code."
+    },
+    "date": "Nov 23, 2026",
+    "category": "Tool Launch",
+    "organization": "Anthropic",
+    "link": "https://claude.com/resources/articles/introducing-claude-ship"
+  },
+  {
+    "title": {
+      "en": "GLM-5.4 — Loop Transformer flagship",
+      "ar": "GLM-5.4 — العلم الأول بمعمارية Loop Transformer"
+    },
+    "summary": {
+      "en": "Z.ai's first Loop Transformer flagship: 28 shared layers run twice for deeper reasoning without more parameters. Aimed at Generalized Coding (software, video, 3D, design). Live on GLM Coding Plan, ZCode, and Z.ai Chat; API after security review.",
+      "ar": "أول علم من Z.ai بمعمارية Loop Transformer: 28 طبقة مشتركة تعمل مرتين لاستدلال أعمق بلا زيادة معاملات. يستهدف «البرمجة المعمّمة» (برمجيات، فيديو، ثلاثي الأبعاد، تصميم). متاح في GLM Coding Plan وZCode وZ.ai Chat؛ الواجهة البرمجية بعد المراجعة الأمنية."
+    },
+    "date": "Nov 23, 2026",
+    "category": "Model Release",
+    "organization": "Z.ai",
+    "link": "https://z.ai/blog/glm-5.4"
+  },
+  {
+    "title": {
+      "en": "Gemini API file slicing + Office uploads",
+      "ar": "تقطيع الملفات في Gemini API + رفع Office"
+    },
+    "summary": {
+      "en": "Upload once, then ask Gemini for only the pages, sheet ranges, or audio/video segments you need — tokens billed for inspected parts. Native Microsoft Office and OpenDocument support across Gemini 4 models.",
+      "ar": "ارفع الملف مرة واحدة واطلب من Gemini الصفحات أو نطاقات الجداول أو مقاطع الصوت/الفيديو التي تحتاجها فقط — الفوترة على الأجزاء المفحوصة. دعم أصلي لـ Microsoft Office وOpenDocument عبر نماذج Gemini 4."
+    },
+    "date": "Nov 23, 2026",
+    "category": "Platform Update",
+    "organization": "Google",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/"
+  },
+  {
+    "title": {
+      "en": "GPT-6.2 arrives in the ChatGPT Chat tab",
+      "ar": "GPT-6.2 يصل إلى تبويب المحادثة في ChatGPT"
+    },
+    "summary": {
+      "en": "A Chat-tuned GPT-6.2 Sol rolls out to Plus, Pro, Business, and Enterprise for complex instructions, image understanding, and web answers. Work and Codex models are unchanged in this release.",
+      "ar": "نسخة GPT-6.2 Sol مُحسَّنة للمحادثة تصل إلى Plus وPro وBusiness وEnterprise للتعليمات المعقدة وفهم الصور وإجابات الويب. نماذج Work وCodex لم تتغير في هذا الإصدار."
+    },
+    "date": "Nov 23, 2026",
+    "category": "Platform Update",
+    "organization": "OpenAI",
+    "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  },
+  {
+    "title": {
+      "en": "Inkling 2 Mini — open weights on a laptop",
+      "ar": "Inkling 2 Mini — أوزان مفتوحة تعمل على حاسوب محمول"
+    },
+    "summary": {
+      "en": "Thinking Machines Lab open-weights MoE (26.4B total / 3.4B active) with up to 1M context. Runs locally (~20GB), leads sub-100B open models on DeepSWE and Vals Index in their evals.",
+      "ar": "نموذج مفتوح الأوزان من Thinking Machines Lab (MoE بـ 26.4B إجماليًا / 3.4B نشط) وسياق حتى مليون رمز. يعمل محليًا (~20GB)، ويتصدر النماذج المفتوحة دون 100B في DeepSWE وVals Index حسب تقييماتهم."
+    },
+    "date": "Nov 20, 2026",
+    "category": "Model Release",
+    "organization": "Thinking Machines Lab",
+    "link": "https://thinkingmachines.ai/news/inkling-2-mini/"
+  },
+  {
+    "title": {
+      "en": "GPT-6.2 Astra & Sol in Microsoft Copilot",
+      "ar": "GPT-6.2 Astra وSol داخل Microsoft Copilot"
+    },
+    "summary": {
+      "en": "Microsoft rolls out OpenAI's GPT-6.2 Sol and Astra across Copilot Chat, Cowork, Studio, and Office apps, grounded with Work IQ on your files and meetings.",
+      "ar": "مايكروسوفت تطرح GPT-6.2 Sol وAstra من OpenAI عبر Copilot Chat وCowork وStudio وتطبيقات Office، مع تأسيس Work IQ على ملفاتك واجتماعاتك."
+    },
+    "date": "Nov 20, 2026",
+    "category": "Platform Update",
+    "organization": "Microsoft",
+    "link": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot/4574229"
+  },
+  {
+    "title": {
       "en": "Gemini 4 Neon — fast frontier work",
       "ar": "Gemini 4 Neon — سرعة على مستوى النماذج المتقدمة"
     },
@@ -12,6 +124,20 @@
     "category": "Model Release",
     "organization": "Google",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+  },
+  {
+    "title": {
+      "en": "GPT-6.2 Astra & Sol — OpenAI's Nov flagship pair",
+      "ar": "GPT-6.2 Astra وSol — ثنائية OpenAI لشهر نوفمبر"
+    },
+    "summary": {
+      "en": "Astra for the hardest professional and science work; Sol for everyday coding and multi-step tasks. In ChatGPT Work, Codex, and the API as gpt-6.2-astra / gpt-6.2-sol, with Astra priced 20% below GPT-6 Astra.",
+      "ar": "Astra لأصعب العمل المهني والعلمي، وSol للبرمجة اليومية والمهام متعددة الخطوات. متاحان في ChatGPT Work وCodex والواجهة البرمجية بأسماء gpt-6.2-astra وgpt-6.2-sol، مع تسعير Astra أقل 20٪ من GPT-6 Astra."
+    },
+    "date": "Nov 17, 2026",
+    "category": "Model Release",
+    "organization": "OpenAI",
+    "link": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
   },
   {
     "title": {
@@ -40,6 +166,34 @@
     "category": "Model Release",
     "organization": "Google",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+  },
+  {
+    "title": {
+      "en": "Grok Bot 1.0 — shared AI teammates",
+      "ar": "Grok Bot 1.0 — زملاء ذكاء اصطناعي للفريق"
+    },
+    "summary": {
+      "en": "xAI takes Grok Bot out of beta: share bots across Slack and Microsoft Teams, join video calls, and let bots offer to pick up unfinished work.",
+      "ar": "xAI تخرج Grok Bot من التجربة: مشاركة البوتات عبر Slack وMicrosoft Teams، والانضمام لمكالمات الفيديو، وعرض البوت لالتقاط العمل غير المنتهي."
+    },
+    "date": "Nov 11, 2026",
+    "category": "Tool Launch",
+    "organization": "xAI",
+    "link": "https://x.ai/news/grok-bot-1-0"
+  },
+  {
+    "title": {
+      "en": "Gemini Decision 1 — Decisions API",
+      "ar": "Gemini Decision 1 — واجهة القرارات"
+    },
+    "summary": {
+      "en": "Google's closed-set scoring model for yes/no, choice, and rubric questions in one pass (up to 1,000). Multimodal input, calibrated confidence, ~150–250 ms, $0.10/M input with no output tokens billed.",
+      "ar": "نموذج جوجل لتسجيل إجابات مغلقة (نعم/لا، اختيار، مقياس) في مرور واحد حتى 1000 سؤال. مدخلات متعددة الوسائط، ثقة معايرة، زمن ~150–250 مللي ثانية، و0.10$ لكل مليون رمز إدخال بلا رموز إخراج."
+    },
+    "date": "Nov 11, 2026",
+    "category": "Model Release",
+    "organization": "Google",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
   },
   {
     "title": {
