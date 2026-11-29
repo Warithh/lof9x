@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>What I take from the November 2026 models | Warith Al-Awadi</title>
-  <meta name="description" content="Warith Al-Awadi on Gemini 4 Neon, Hydrogen, and Carbon, Claude Fable 5.2, and Qwen4-Max: which model fits college systems and teaching.">
+  <meta name="description" content="Warith Al-Awadi on GPT-6.2, Gemini 4, Claude Ship, GLM-5.4, Liquid d1.3-ultra, and Qwen4-Max for college systems and teaching.">
   <meta name="author" content="Warith Al-Awadi">
   <meta property="og:title" content="What I take from the November 2026 models | Warith Al-Awadi">
-  <meta property="og:description" content="A practical reading of the November 2026 model releases for college software and teaching.">
+  <meta property="og:description" content="A practical reading of late-November 2026 AI releases — models, agents, and Workspace MCP — for college software and teaching.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://warithh.github.io/lof9x/blog/november-2026-models.html">
   <meta property="og:image" content="https://warithh.github.io/lof9x/assets/og-image.svg">
@@ -23,7 +23,8 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "What I take from the November 2026 models",
-    "datePublished": "2026-11-19",
+    "datePublished": "2026-11-23",
+    "dateModified": "2026-11-29",
     "inLanguage": ["en", "ar"],
     "author": {
       "@type": "Person",
@@ -48,12 +49,15 @@
 
   <main class="container">
     <article class="section">
-      <p class="eyebrow">19 November 2026 · Warith Al-Awadi</p>
+      <p class="eyebrow">Updated 29 November 2026 · Warith Al-Awadi</p>
       <h1>What I take from the November 2026 models</h1>
-      <p class="hero-sub">I teach and I build college systems. A new model is useful to me when it shortens a real task: a lab workflow, an exam explanation, or a long coding session. These are the releases I am actually sorting this month.</p>
+      <p class="hero-sub">I teach and I build college systems. A new model is useful to me when it shortens a real task: a lab workflow, an exam explanation, or a long coding session. These are the releases I am actually sorting this month — including the late-November agent and decision-model wave.</p>
 
-      <h2>Three jobs, not one winner</h2>
-      <p>Google split Gemini 4 into roles. <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/">Carbon</a> (10 November) is the long-horizon model for hard software and knowledge work. <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/">Hydrogen</a> (12 November) is the fast model for everyday agent steps, and Google describes it as the worker beside Carbon. <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/">Neon</a> (18 November) is the new fast frontier option, with a one-million-token context, for Pro and Ultra in the Gemini app and Antigravity.</p>
+      <h2>OpenAI split the flagship into Astra and Sol</h2>
+      <p><a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/">GPT-6.2 Astra and Sol</a> (17 November) are the pair I add first to this note. Astra is for the hardest professional and science work; Sol is the everyday model for coding, writing, and multi-step tasks. Both sit in ChatGPT Work, Codex, and the API, and Microsoft put them into Copilot on 20 November. On 23 November a Chat-tuned Sol also reached the ChatGPT Chat tab for Plus and above. I treat Sol like a daily driver and keep Astra for the session that would otherwise stall.</p>
+
+      <h2>Three Gemini jobs, not one winner</h2>
+      <p>Google split Gemini 4 into roles. <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/">Carbon</a> (10 November) is the long-horizon model for hard software and knowledge work. <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/">Hydrogen</a> (12 November) is the fast model for everyday agent steps, and Google describes it as the worker beside Carbon. <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/">Neon</a> (18 November) is the new fast frontier option, with a one-million-token context, for Pro and Ultra in the Gemini app and Antigravity. On 11 November they also shipped <a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/">Gemini Decision 1</a> for fast closed-set routing — useful when code must choose a tool or grade a rubric without generating a long answer.</p>
       <p>I do not put every task on the largest model. A short rewrite of a lab instruction can sit on the fast model. A multi-file change in the IT Division platform is the long task. Mixing them on purpose costs less and fails in smaller pieces.</p>
 
       <h2>Fable 5.2 is for the hard session</h2>
@@ -62,18 +66,30 @@
       <h2>Qwen4-Max is now on the same shelf</h2>
       <p><a href="https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max">Qwen4-Max</a> (16 November) is Alibaba's flagship: native vision, a one-million-token context, aimed at coding and agent work, available on QwenCloud. Smaller open-weight Qwen4 models are planned. I treat it as another flagship to try on a real repository task, then keep the one that finishes the task with less correction.</p>
 
+      <h2>Local open weights: Inkling 2 Mini</h2>
+      <p><a href="https://thinkingmachines.ai/news/inkling-2-mini/">Inkling 2 Mini</a> (20 November) is small enough to run on a laptop with open weights. I care about it for demos and offline teaching moments where a cloud API is the wrong default — not as a replacement for the production college systems.</p>
+
+      <h2>Late November: agents, loops, and decisions</h2>
+      <p><a href="https://claude.com/resources/articles/introducing-claude-ship">Claude Ship</a> (23 November) is the piece that changes team workflow: review a GitHub PR, fix failing checks, and — if a policy file allows — approve routine changes. I would start it in observe-only mode on a college repo before trusting Approvals.</p>
+      <p><a href="https://z.ai/blog/glm-5.4">GLM-5.4</a> (23 November) is Z.ai's Loop Transformer flagship: the same layers run twice so reasoning goes deeper without stacking more parameters. I treat it as another coding candidate to try on a real repository, not as a default for graded student work.</p>
+      <p><a href="https://console.liquid.ai">Liquid AI d1.3-ultra</a> (27 November) sits next to Gemini Decision 1 for closed choices — rankings, policy-bound picks, extraction from scans and audio. Useful when an agent must score or route without writing a long answer.</p>
+      <p>Google also made two plumbing changes that matter for college systems: <a href="https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/">Gemini API file slicing</a> (23 November) bills only the pages or sheet ranges you inspect, and <a href="https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html">Workspace MCP servers</a> (24 November) are generally available — agents should plan for MCP/CLI access before the February 2027 REST cutoff.</p>
+
       <h2>The rule I use with students</h2>
       <p>Students can use these tools to draft, explain, and practice. Anything that becomes a grade, an official college record, or a production change still gets a human check. The model does the first pass. The person who owns the course or the system owns the result.</p>
       <p>Sources for the dates and product claims are the vendor posts linked above. I also keep a running list on <a href="../en/#updates">the English page</a> and in the <a href="../feed.xml">RSS feed</a>.</p>
     </article>
 
     <article class="section" id="ar" lang="ar" dir="rtl">
-      <p class="eyebrow">19 نوفمبر 2026 · وارث العوادي</p>
+      <p class="eyebrow">حدّث في 29 نوفمبر 2026 · وارث العوادي</p>
       <h1>ماذا آخذ من نماذج نوفمبر 2026</h1>
-      <p class="hero-sub">أدرّس وأبني أنظمة للكلية. النموذج الجديد يفيدني إذا قصّر مهمة حقيقية: سير عمل مختبر، أو شرح امتحان، أو جلسة برمجة طويلة. هذه الإصدارات التي أرتّبها هذا الشهر.</p>
+      <p class="hero-sub">أدرّس وأبني أنظمة للكلية. النموذج الجديد يفيدني إذا قصّر مهمة حقيقية: سير عمل مختبر، أو شرح امتحان، أو جلسة برمجة طويلة. هذه الإصدارات التي أرتّبها هذا الشهر — بما فيها موجة الوكلاء ونماذج القرار في أواخر نوفمبر.</p>
 
-      <h2>ثلاث وظائف، لا فائز واحد</h2>
-      <p>جوجل قسمت Gemini 4 حسب الدور. Carbon (10 نوفمبر) للمهام الطويلة في البرمجة والعمل المعرفي. Hydrogen (12 نوفمبر) للنموذج السريع وخطوات الوكيل اليومية، وتعرضه جوجل كعامل إلى جانب Carbon. Neon (18 نوفمبر) خيار سريع جديد بسياق مليون رمز، لمشتركي Pro وUltra في تطبيق Gemini وAntigravity.</p>
+      <h2>OpenAI قسّمت العلم إلى Astra وSol</h2>
+      <p><a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/">GPT-6.2 Astra وSol</a> (17 نوفمبر) هما أول ما أضيفه لهذا المقال. Astra لأصعب العمل المهني والعلمي، وSol للنموذج اليومي في البرمجة والكتابة والمهام متعددة الخطوات. كلاهما في ChatGPT Work وCodex والواجهة البرمجية، ومايكروسوفت أدخلتهما إلى Copilot في 20 نوفمبر. وفي 23 نوفمبر وصلت نسخة Sol مُحسَّنة للمحادثة إلى تبويب Chat في ChatGPT لـ Plus فما فوق. أتعامل مع Sol كسائق يومي، وأُبقي Astra للجلسة التي كانت ستتوقف.</p>
+
+      <h2>ثلاث وظائف في Gemini، لا فائز واحد</h2>
+      <p>جوجل قسمت Gemini 4 حسب الدور. Carbon (10 نوفمبر) للمهام الطويلة في البرمجة والعمل المعرفي. Hydrogen (12 نوفمبر) للنموذج السريع وخطوات الوكيل اليومية، وتعرضه جوجل كعامل إلى جانب Carbon. Neon (18 نوفمبر) خيار سريع جديد بسياق مليون رمز، لمشتركي Pro وUltra في تطبيق Gemini وAntigravity. وفي 11 نوفمبر صدر أيضًا <a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/">Gemini Decision 1</a> للتوجيه السريع المغلق — مفيد حين يحتاج الكود اختيار أداة أو تقييم مقياس بلا إجابة طويلة.</p>
       <p>لا أضع كل مهمة على أكبر نموذج. إعادة صياغة قصيرة لتعليمات مختبر تكفي بالنموذج السريع. تعديل يمتد على عدة ملفات في منصة شعبة تكنولوجيا المعلومات مهمة طويلة. الفصل بينهما يقلل الكلفة ويجعل الخطأ أصغر.</p>
 
       <h2>Fable 5.2 للجلسة الصعبة</h2>
@@ -81,6 +97,15 @@
 
       <h2>Qwen4-Max على الرف نفسه</h2>
       <p>Qwen4-Max (16 نوفمبر) النموذج الأبرز من علي بابا: رؤية أصلية، وسياق بمليون رمز، للبرمجة وعمل الوكلاء، ومتاح على QwenCloud. النماذج الأصغر مفتوحة الأوزان مخططة لاحقًا. أجرّبه على مهمة حقيقية داخل مستودع، وأُبقي النموذج الذي ينهي المهمة بتصحيح أقل.</p>
+
+      <h2>أوزان مفتوحة محلية: Inkling 2 Mini</h2>
+      <p><a href="https://thinkingmachines.ai/news/inkling-2-mini/">Inkling 2 Mini</a> (20 نوفمبر) صغير بما يكفي ليعمل على حاسوب محمول بأوزان مفتوحة. يهمني للعروض ولحظات التدريس بلا سحابة — لا كبديل لأنظمة الكلية الإنتاجية.</p>
+
+      <h2>أواخر نوفمبر: وكلاء وحلقات وقرارات</h2>
+      <p><a href="https://claude.com/resources/articles/introducing-claude-ship">Claude Ship</a> (23 نوفمبر) هو ما يغيّر سير عمل الفريق: مراجعة طلب دمج على GitHub، وإصلاح الفشل، والموافقة على التغييرات الروتينية إذا سمح ملف السياسة. أبدأه بوضع المراقبة فقط على مستودع الكلية قبل الوثوق بالموافقات.</p>
+      <p><a href="https://z.ai/blog/glm-5.4">GLM-5.4</a> (23 نوفمبر) علم Z.ai بمعمارية Loop Transformer: الطبقات نفسها تعمل مرتين لاستدلال أعمق بلا تكديس معاملات. أجرّبه كمرشح برمجة على مستودع حقيقي، لا كافتراضي لعمل الطلبة المُقيَّم.</p>
+      <p><a href="https://console.liquid.ai">Liquid AI d1.3-ultra</a> (27 نوفمبر) يجلس بجانب Gemini Decision 1 للاختيارات المغلقة — ترتيب، واختيار مقيد بسياسة، واستخراج من المسح والصوت. مفيد حين يجب على الوكيل أن يقيّم أو يوجّه بلا إجابة طويلة.</p>
+      <p>جوجل أضافت أيضًا تغييرين تقنيين يهمان أنظمة الكلية: <a href="https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/">تقطيع الملفات في Gemini API</a> (23 نوفمبر) يفوتر الصفحات أو نطاقات الجداول المفحوصة فقط، و<a href="https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html">خوادم Workspace MCP</a> (24 نوفمبر) أصبحت عامة — خطّط لوصول MCP/CLI قبل قطع REST في شباط 2027.</p>
 
       <h2>القاعدة مع الطلبة</h2>
       <p>يستطيع الطلبة استخدام هذه الأدوات للمسودة والشرح والتدريب. ما يصبح درجة، أو سجلًا رسميًا في الكلية، أو تغييرًا في نظام يعمل، يبقى عليه مراجعة إنسان. النموذج يكتب المحاولة الأولى. صاحب المقرر أو النظام يملك النتيجة.</p>

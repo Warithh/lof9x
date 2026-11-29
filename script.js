@@ -37,7 +37,7 @@ const fallbackI18nByLang = {
       missionLabel: "Clear, fast, and maintainable"
     }
   },
-  updates: { title: "Latest AI Updates", subtitle: "Verified releases from Google, Anthropic, Alibaba, OpenAI, and Cursor." },
+  updates: { title: "Latest AI Updates", subtitle: "Verified releases from OpenAI, Google, Anthropic, Alibaba, xAI, Microsoft, Thinking Machines, and Cursor." },
   tools: {
     title: "AI Tools Directory",
     subtitle: "Hand-picked tools for teaching, coding, and automation.",
@@ -127,7 +127,7 @@ const fallbackI18nByLang = {
         missionLabel: "واضحة وسريعة وقابلة للصيانة"
       }
     },
-    updates: { title: "آخر تحديثات الذكاء الاصطناعي", subtitle: "إصدارات موثّقة من Google وAnthropic وAlibaba وOpenAI وCursor." },
+    updates: { title: "آخر تحديثات الذكاء الاصطناعي", subtitle: "إصدارات موثّقة من OpenAI وGoogle وAnthropic وAlibaba وxAI ومايكروسوفت وThinking Machines وCursor." },
     tools: {
       title: "دليل أدوات الذكاء الاصطناعي",
       subtitle: "أدوات مختارة للتدريس والبرمجة والأتمتة.",
@@ -188,28 +188,28 @@ const fallbackI18nByLang = {
 
 const fallbackUpdates = [
   {
-    title: { en: "Cursor — Voice Chat with Agents", ar: "Cursor — محادثة صوتية مع الوكلاء" },
-    summary: { en: "Realtime voice calls with coding agents in the IDE, web, and iOS.", ar: "مكالمات صوتية لحظية مع وكلاء البرمجة داخل IDE والويب وiOS." },
-    organization: "Cursor",
-    date: "Nov 6, 2026",
-    category: "Tool Update",
-    link: "https://cursor.com/changelog"
+    title: { en: "Liquid AI d1.3-ultra — #1 decision model", ar: "Liquid AI d1.3-ultra — الأولى في نماذج القرار" },
+    summary: { en: "Decision model with rankings, extraction, and audio spans; #1 on Artificial Analysis Decision Index 2.1.", ar: "نموذج قرار مع ترتيب واستخراج ومقاطع صوتية؛ الأول على مؤشر Artificial Analysis للقرار 2.1." },
+    organization: "Liquid AI",
+    date: "Nov 27, 2026",
+    category: "Model Release",
+    link: "https://console.liquid.ai"
   },
   {
-    title: { en: "ChatGPT Images 2.6 — faster edits + GIFs", ar: "ChatGPT Images 2.6 — تحرير أسرع وصور متحركة" },
-    summary: { en: "New image model with GIF creation and saved reference images.", ar: "نموذج صور جديد مع إنشاء GIF وصور مرجعية محفوظة." },
-    organization: "OpenAI",
-    date: "Nov 4, 2026",
-    category: "Tool Update",
-    link: "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
-  },
-  {
-    title: { en: "Cursor — Live Apps", ar: "Cursor — Live Apps" },
-    summary: { en: "Cloud agents build, deploy, and share web apps from a prompt.", ar: "وكلاء سحابيون يبنون وينشرون ويشاركون تطبيقات ويب من وصف نصي." },
-    organization: "Cursor",
-    date: "Nov 5, 2026",
+    title: { en: "Claude Ship — review, fix, and policy approvals", ar: "Claude Ship — مراجعة وإصلاح وموافقات حسب السياسة" },
+    summary: { en: "Anthropic agents for GitHub PRs: review, fix CI/conflicts, approve routine changes by policy.", ar: "وكلاء Anthropic لطلبات الدمج: مراجعة، وإصلاح CI والتعارضات، وموافقة روتينية حسب السياسة." },
+    organization: "Anthropic",
+    date: "Nov 23, 2026",
     category: "Tool Launch",
-    link: "https://cursor.com/changelog"
+    link: "https://claude.com/resources/articles/introducing-claude-ship"
+  },
+  {
+    title: { en: "GLM-5.4 — Loop Transformer flagship", ar: "GLM-5.4 — العلم الأول بمعمارية Loop Transformer" },
+    summary: { en: "Z.ai Loop Transformer for Generalized Coding across software, vision, and design.", ar: "Loop Transformer من Z.ai للبرمجة المعمّمة عبر البرمجيات والرؤية والتصميم." },
+    organization: "Z.ai",
+    date: "Nov 23, 2026",
+    category: "Model Release",
+    link: "https://z.ai/blog/glm-5.4"
   }
 ];
 

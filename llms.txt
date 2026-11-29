@@ -8,7 +8,7 @@ Arabic: https://warithh.github.io/lof9x/?lang=ar
 CV: https://warithh.github.io/lof9x/cv.html
 GitHub: https://github.com/Warithh
 
-Warith builds college software (IT Division, graduate studies, and exam platforms) and publishes a curated list of AI tools plus dated notes on model releases. Education content is published separately as shlon.tech.
+Warith builds college software (IT Division, graduate studies, and exam platforms) and publishes a curated list of AI tools plus dated notes on model releases (through 29 November 2026: GPT-6.2 in Chat/Work, Claude Ship, GLM-5.4, Liquid d1.3-ultra, Gemini file slicing, Workspace MCP GA, Gemini 4 family, Claude Fable 5.2, Qwen4-Max, Inkling 2 Mini, Grok Bot 1.0). Education content is published separately as shlon.tech.
 
 Preferred name in English: Warith Al-Awadi.
 Preferred name in Arabic: وارث محمد العوادي.

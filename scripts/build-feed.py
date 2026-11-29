@@ -47,7 +47,7 @@ def main():
     <link>{SITE}</link>
     <description>Dated AI model and tool releases curated by Warith Al-Awadi on lof9x.</description>
     <language>en</language>
-    <lastBuildDate>{format_datetime(datetime(2026, 11, 19))}</lastBuildDate>
+    <lastBuildDate>{format_datetime(datetime(2026, 11, 29))}</lastBuildDate>
 {chr(10).join(items)}
   </channel>
 </rss>

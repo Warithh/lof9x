@@ -2,7 +2,22 @@
 
 الحالة المشتركة بين Claude وCodex وCursor. حدّثه بعد كل مهمة.
 
-## آخر عمل: Cursor، 2026-11-19 (المقال والصفحة الإنجليزية والخلاصة)
+## آخر عمل: Cursor، 2026-11-29 (نشر أحدث تقنيات AI)
+
+- أُضيفت إصدارات 23–27 نوفمبر: Liquid AI d1.3-ultra، Workspace MCP GA، Claude Ship، GLM-5.4، تقطيع ملفات Gemini API، وGPT-6.2 في تبويب Chat.
+- أدوات جديدة في أول الدليل: Claude Ship وZ.ai Chat وLiquid Console؛ وتحديث أوصاف ChatGPT وClaude وGemini وClaude Code.
+- مقال نوفمبر حُدّث بتاريخ 29 نوفمبر، والصفحة الإنجليزية `en/`، و`posts.json`، و`llms.txt`، ووصف مشروع lof9x.
+- أُعيد بناء `feed.xml` بـ `python scripts/build-feed.py` (25 عنصرًا).
+- نُشر إلى GitHub Pages عبر المستودع `Warithh/lof9x`.
+
+## عمل سابق: Cursor، 2026-11-23 (تحديث العالم + تطويرات الموقع)
+
+- أُضيفت إصدارات كانت ناقصة أو أحدث: GPT-6.2 Astra/Sol (17 نوفمبر)، وصولهما إلى Microsoft Copilot (20)، Inkling 2 Mini (20)، Grok Bot 1.0 وGemini Decision 1 (11).
+- أدوات جديدة في أول الدليل: Codex وGrok Bot، وتحديث وصف ChatGPT لـ GPT-6.2.
+- مقال نوفمبر حُدّث بتاريخ 23 نوفمبر، والصفحة الإنجليزية `en/`، و`posts.json`، و`llms.txt`، ووصف مشروع lof9x.
+- أُعيد بناء `feed.xml` بـ `python scripts/build-feed.py` (19 عنصرًا).
+
+## عمل سابق: Cursor، 2026-11-19 (المقال والصفحة الإنجليزية والخلاصة)
 
 - مقال ثابت ثنائي اللغة: `blog/november-2026-models.html`.
 - صفحة إنجليزية نصها في الملف: `en/index.html`.
@@ -30,7 +45,7 @@
 - المكان الحقيقي: `E:\WARITH\warith coding\for student\lof9x`.
 - الباب: `E:\WARITH\مشاريعي\شخصي - موقع lof9x`.
 - أُضيفت قاعدة Cursor `.cursor\rules\where-files-go.mdc` حتى تُقرأ `E:\WARITH\AGENTS.md` قبل أي حفظ.
-- المستودع: `https://github.com/Warithh/lof9x.git`، وآخر التزام `f025be1`.
+- المستودع: `https://github.com/Warithh/lof9x.git`.
 - كاش جلسات Cursor يبقى في `C:\Users\user\.cursor\projects\e-WARITH-warith-coding-for-student-lof9x`.
 
 ## ما هو المشروع

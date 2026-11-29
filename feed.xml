@@ -5,7 +5,71 @@
     <link>https://warithh.github.io/lof9x/</link>
     <description>Dated AI model and tool releases curated by Warith Al-Awadi on lof9x.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 19 Nov 2026 00:00:00 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 -0000</lastBuildDate>
+    <item>
+      <title>Liquid AI d1.3-ultra — #1 decision model</title>
+      <link>https://console.liquid.ai</link>
+      <guid isPermaLink="false">https://console.liquid.ai#Liquid AI d1.3-ultra — #1 decision model</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 -0000</pubDate>
+      <description>Liquid AI&#x27;s strongest decision model: rankings, number/date extraction from images and audio, and audio time spans. Scores 76.4 (#1) on Artificial Analysis Decision Index 2.1. Live in Liquid Console; OpenRouter and Vercel coming soon.</description>
+      <category>Liquid AI</category>
+    </item>
+    <item>
+      <title>Google Workspace MCP servers — generally available</title>
+      <link>https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html</link>
+      <guid isPermaLink="false">https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html#Google Workspace MCP servers — generally available</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 -0000</pubDate>
+      <description>Hosted MCP servers and Workspace CLI are GA for Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat, and Tasks. From 1 Feb 2027, agents must reach Workspace data through MCP or the CLI rather than REST APIs directly.</description>
+      <category>Google</category>
+    </item>
+    <item>
+      <title>Claude Ship — review, fix, and policy approvals</title>
+      <link>https://claude.com/resources/articles/introducing-claude-ship</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/introducing-claude-ship#Claude Ship — review, fix, and policy approvals</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 -0000</pubDate>
+      <description>Anthropic&#x27;s beta for GitHub PRs: Code Review (GA), PR Steward (fixes CI/conflicts/comments), and Claude Approvals (policy file can approve routine changes). Team and Enterprise; try `/ship` in Claude Code.</description>
+      <category>Anthropic</category>
+    </item>
+    <item>
+      <title>GLM-5.4 — Loop Transformer flagship</title>
+      <link>https://z.ai/blog/glm-5.4</link>
+      <guid isPermaLink="false">https://z.ai/blog/glm-5.4#GLM-5.4 — Loop Transformer flagship</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 -0000</pubDate>
+      <description>Z.ai&#x27;s first Loop Transformer flagship: 28 shared layers run twice for deeper reasoning without more parameters. Aimed at Generalized Coding (software, video, 3D, design). Live on GLM Coding Plan, ZCode, and Z.ai Chat; API after security review.</description>
+      <category>Z.ai</category>
+    </item>
+    <item>
+      <title>Gemini API file slicing + Office uploads</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/#Gemini API file slicing + Office uploads</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 -0000</pubDate>
+      <description>Upload once, then ask Gemini for only the pages, sheet ranges, or audio/video segments you need — tokens billed for inspected parts. Native Microsoft Office and OpenDocument support across Gemini 4 models.</description>
+      <category>Google</category>
+    </item>
+    <item>
+      <title>GPT-6.2 arrives in the ChatGPT Chat tab</title>
+      <link>https://help.openai.com/en/articles/6825453-chatgpt-release-notes</link>
+      <guid isPermaLink="false">https://help.openai.com/en/articles/6825453-chatgpt-release-notes#GPT-6.2 arrives in the ChatGPT Chat tab</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 -0000</pubDate>
+      <description>A Chat-tuned GPT-6.2 Sol rolls out to Plus, Pro, Business, and Enterprise for complex instructions, image understanding, and web answers. Work and Codex models are unchanged in this release.</description>
+      <category>OpenAI</category>
+    </item>
+    <item>
+      <title>Inkling 2 Mini — open weights on a laptop</title>
+      <link>https://thinkingmachines.ai/news/inkling-2-mini/</link>
+      <guid isPermaLink="false">https://thinkingmachines.ai/news/inkling-2-mini/#Inkling 2 Mini — open weights on a laptop</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 -0000</pubDate>
+      <description>Thinking Machines Lab open-weights MoE (26.4B total / 3.4B active) with up to 1M context. Runs locally (~20GB), leads sub-100B open models on DeepSWE and Vals Index in their evals.</description>
+      <category>Thinking Machines Lab</category>
+    </item>
+    <item>
+      <title>GPT-6.2 Astra &amp; Sol in Microsoft Copilot</title>
+      <link>https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot/4574229</link>
+      <guid isPermaLink="false">https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot/4574229#GPT-6.2 Astra &amp; Sol in Microsoft Copilot</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 -0000</pubDate>
+      <description>Microsoft rolls out OpenAI&#x27;s GPT-6.2 Sol and Astra across Copilot Chat, Cowork, Studio, and Office apps, grounded with Work IQ on your files and meetings.</description>
+      <category>Microsoft</category>
+    </item>
     <item>
       <title>Gemini 4 Neon — fast frontier work</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/</link>
@@ -13,6 +77,14 @@
       <pubDate>Wed, 18 Nov 2026 00:00:00 -0000</pubDate>
       <description>Google&#x27;s Nov 18 model for software, knowledge work, and science. One million tokens of context, rolling out in the Gemini API, the Gemini app, and Antigravity for Pro and Ultra.</description>
       <category>Google</category>
+    </item>
+    <item>
+      <title>GPT-6.2 Astra &amp; Sol — OpenAI&#x27;s Nov flagship pair</title>
+      <link>https://openai.com/index/introducing-gpt-6-2-astra-sol/</link>
+      <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-2-astra-sol/#GPT-6.2 Astra &amp; Sol — OpenAI&#x27;s Nov flagship pair</guid>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 -0000</pubDate>
+      <description>Astra for the hardest professional and science work; Sol for everyday coding and multi-step tasks. In ChatGPT Work, Codex, and the API as gpt-6.2-astra / gpt-6.2-sol, with Astra priced 20% below GPT-6 Astra.</description>
+      <category>OpenAI</category>
     </item>
     <item>
       <title>Qwen4-Max — Alibaba&#x27;s new flagship</title>
@@ -28,6 +100,22 @@
       <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/#Gemini 4 Hydrogen — everyday agents</guid>
       <pubDate>Thu, 12 Nov 2026 00:00:00 -0000</pubDate>
       <description>The fast Gemini 4 model for coding and agent workflows, live in the API, the Gemini app, Search, and Gemini for business. Built to run beside Gemini 4 Carbon.</description>
+      <category>Google</category>
+    </item>
+    <item>
+      <title>Grok Bot 1.0 — shared AI teammates</title>
+      <link>https://x.ai/news/grok-bot-1-0</link>
+      <guid isPermaLink="false">https://x.ai/news/grok-bot-1-0#Grok Bot 1.0 — shared AI teammates</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 -0000</pubDate>
+      <description>xAI takes Grok Bot out of beta: share bots across Slack and Microsoft Teams, join video calls, and let bots offer to pick up unfinished work.</description>
+      <category>xAI</category>
+    </item>
+    <item>
+      <title>Gemini Decision 1 — Decisions API</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/#Gemini Decision 1 — Decisions API</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 -0000</pubDate>
+      <description>Google&#x27;s closed-set scoring model for yes/no, choice, and rubric questions in one pass (up to 1,000). Multimodal input, calibrated confidence, ~150–250 ms, $0.10/M input with no output tokens billed.</description>
       <category>Google</category>
     </item>
     <item>
