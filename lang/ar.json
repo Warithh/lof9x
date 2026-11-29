@@ -1,6 +1,7 @@
 {
   "nav": {
     "impact": "الأثر",
+    "now": "الآن",
     "updates": "تحديثات AI",
     "tools": "أدوات AI",
     "projects": "المشاريع",
@@ -44,9 +45,15 @@
       "missionLabel": "واضحة وسريعة وقابلة للصيانة"
     }
   },
+  "now": {
+    "title": "ما أستخدمه الآن",
+    "subtitle": "ثلاث أدوات لهذا الأسبوع — لا أكثر.",
+    "collegeNote": "قرار أم مراجعة؟ ملاحظة للكلية",
+    "open": "المصدر"
+  },
   "updates": {
     "title": "آخر تحديثات الذكاء الاصطناعي",
-    "subtitle": "إصدارات موثّقة من Google وAnthropic وAlibaba وOpenAI وCursor."
+    "subtitle": "إصدارات موثّقة من Google وAnthropic وOpenAI وZ.ai وLiquid وCursor."
   },
   "tools": {
     "title": "دليل أدوات الذكاء الاصطناعي",
@@ -140,6 +147,7 @@
   "commandPalette": {
     "placeholder": "اكتب أمرًا...",
     "commands": {
+      "now": "الانتقال إلى ما أستخدمه الآن",
       "updates": "الانتقال إلى التحديثات",
       "tools": "الانتقال إلى الأدوات",
       "projects": "الانتقال إلى المشاريع",

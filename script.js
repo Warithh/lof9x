@@ -7,7 +7,7 @@ document.documentElement.classList.add("js");
 const fallbackI18nByLang = {
   en: {
   brand: { personalTag: "Personal account" },
-  nav: { impact: "Impact", updates: "AI Updates", tools: "AI Tools", projects: "Projects", services: "Services", blog: "Insights", contact: "Contact", commandPalette: "Command", theme: "Theme" },
+  nav: { impact: "Impact", now: "Now", updates: "AI Updates", tools: "AI Tools", projects: "Projects", services: "Services", blog: "Insights", contact: "Contact", commandPalette: "Command", theme: "Theme" },
   hero: {
     eyebrow: "Lecturer · AI Engineer · EdTech Builder",
     title: "Practical AI for classrooms, exams, and real workflows",
@@ -37,7 +37,8 @@ const fallbackI18nByLang = {
       missionLabel: "Clear, fast, and maintainable"
     }
   },
-  updates: { title: "Latest AI Updates", subtitle: "Verified releases from OpenAI, Google, Anthropic, Alibaba, xAI, Microsoft, Thinking Machines, and Cursor." },
+  now: { title: "What I use now", subtitle: "Three picks for this week — nothing else.", collegeNote: "Decision vs review — college note", open: "Source" },
+  updates: { title: "Latest AI Updates", subtitle: "Verified releases from OpenAI, Google, Anthropic, Z.ai, Liquid, and Cursor." },
   tools: {
     title: "AI Tools Directory",
     subtitle: "Hand-picked tools for teaching, coding, and automation.",
@@ -76,7 +77,7 @@ const fallbackI18nByLang = {
   blog: { title: "Insights", subtitle: "Short notes on applied AI and teaching with technology.", read: "Read", close: "Close", loadError: "Unable to load post." },
   contact: {
     title: "Contact",
-    subtitle: "lof9x is personal � shlon.tech is educational.",
+    subtitle: "lof9x is personal · shlon.tech is educational.",
     personalLabel: "Personal account",
     personalNote: "Personal content, projects, and AI tools via lof9x.",
     eduLabel: "Education account",
@@ -87,17 +88,17 @@ const fallbackI18nByLang = {
     copyError: "Copy failed — please copy manually.",
     connectTitle: "Accounts"
   },
-  footer: { lastUpdated: "Last update:", accounts: "lof9x � shlon.tech" },
+  footer: { lastUpdated: "Last update:", accounts: "lof9x · shlon.tech" },
   common: { source: "Source", visit: "Visit", demo: "Live", learn: "Learn" },
   commandPalette: {
     placeholder: "Type a command...",
-    commands: { updates: "Go to AI Updates", tools: "Go to AI Tools", projects: "Go to Projects", switchLanguage: "Switch language", copyEmail: "Copy email", switchTheme: "Switch theme" }
+    commands: { now: "Go to What I use now", updates: "Go to AI Updates", tools: "Go to AI Tools", projects: "Go to Projects", switchLanguage: "Switch language", copyEmail: "Copy email", switchTheme: "Switch theme" }
   },
   theme: { dark: "Dark", light: "Light" }
   },
   ar: {
     brand: { personalTag: "حساب شخصي" },
-    nav: { updates: "تحديثات AI", tools: "أدوات AI", projects: "المشاريع", services: "الخدمات", blog: "رؤى", contact: "تواصل", commandPalette: "أوامر", theme: "مظهر" },
+    nav: { now: "الآن", updates: "تحديثات AI", tools: "أدوات AI", projects: "المشاريع", services: "الخدمات", blog: "رؤى", contact: "تواصل", commandPalette: "أوامر", theme: "مظهر" },
     hero: {
       eyebrow: "أستاذ جامعي · مهندس ذكاء اصطناعي · بناء منصات تعليمية",
       title: "ذكاء اصطناعي عملي للقاعات والامتحانات وسير العمل",
@@ -127,7 +128,8 @@ const fallbackI18nByLang = {
         missionLabel: "واضحة وسريعة وقابلة للصيانة"
       }
     },
-    updates: { title: "آخر تحديثات الذكاء الاصطناعي", subtitle: "إصدارات موثّقة من OpenAI وGoogle وAnthropic وAlibaba وxAI ومايكروسوفت وThinking Machines وCursor." },
+    now: { title: "ما أستخدمه الآن", subtitle: "ثلاث أدوات لهذا الأسبوع — لا أكثر.", collegeNote: "قرار أم مراجعة؟ ملاحظة للكلية", open: "المصدر" },
+    updates: { title: "آخر تحديثات الذكاء الاصطناعي", subtitle: "إصدارات موثّقة من OpenAI وGoogle وAnthropic وZ.ai وLiquid وCursor." },
     tools: {
       title: "دليل أدوات الذكاء الاصطناعي",
       subtitle: "أدوات مختارة للتدريس والبرمجة والأتمتة.",
@@ -180,7 +182,7 @@ const fallbackI18nByLang = {
     common: { source: "المصدر", visit: "زيارة", demo: "مباشر", learn: "تعلّم" },
     commandPalette: {
       placeholder: "اكتب أمرًا...",
-      commands: { updates: "الانتقال إلى التحديثات", tools: "الانتقال إلى الأدوات", projects: "الانتقال إلى المشاريع", switchLanguage: "تبديل اللغة", copyEmail: "نسخ البريد", switchTheme: "تبديل المظهر" }
+      commands: { now: "الانتقال إلى ما أستخدمه الآن", updates: "الانتقال إلى التحديثات", tools: "الانتقال إلى الأدوات", projects: "الانتقال إلى المشاريع", switchLanguage: "تبديل اللغة", copyEmail: "نسخ البريد", switchTheme: "تبديل المظهر" }
     },
     theme: { dark: "داكن", light: "فاتح" }
   }
@@ -623,6 +625,7 @@ const state = {
   theme: localStorage.getItem(THEME_KEY) || "dark",
   i18n: fallbackI18nByLang[localStorage.getItem(LANGUAGE_KEY) || DEFAULT_LANG] || fallbackI18nByLang.en,
   updates: [],
+  now: null,
   tools: [],
   projects: [],
   blogPosts: [],
@@ -782,6 +785,8 @@ const elements = {
   langToggle: document.getElementById("langToggle"),
   themeToggle: document.getElementById("themeToggle"),
   impactGrid: document.getElementById("impactGrid"),
+  nowGrid: document.getElementById("nowGrid"),
+  nowWeek: document.getElementById("nowWeek"),
   updatesGrid: document.getElementById("updatesGrid"),
   toolsGrid: document.getElementById("toolsGrid"),
   projectsGrid: document.getElementById("projectsGrid"),
@@ -950,6 +955,78 @@ function renderImpact(cases) {
       <p>${subtitle}</p>
     `;
     grid.appendChild(card);
+  });
+  revealObserver();
+}
+
+const fallbackNow = {
+  weekOf: { en: "Week of 29 Nov 2026", ar: "أسبوع 29 نوفمبر 2026" },
+  note: { en: "Three picks only. Everything else waits.", ar: "ثلاث اختيارات فقط. الباقي ينتظر." },
+  items: [
+    {
+      name: { en: "GPT-6.2 Sol", ar: "GPT-6.2 Sol" },
+      role: { en: "Daily driver", ar: "السائق اليومي" },
+      why: {
+        en: "Everyday coding, writing, and multi-step tasks — keep Astra for the hard session.",
+        ar: "البرمجة والكتابة والمهام متعددة الخطوات يوميًا — Astra للجلسة الصعبة فقط."
+      },
+      link: "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+    },
+    {
+      name: { en: "Claude Ship", ar: "Claude Ship" },
+      role: { en: "PR review & fixes", ar: "مراجعة طلبات الدمج" },
+      why: {
+        en: "Review and fix college pull requests; approve only what a written policy allows.",
+        ar: "مراجعة وإصلاح طلبات دمج الكلية؛ الموافقة فقط لما تسمح به سياسة مكتوبة."
+      },
+      link: "https://claude.com/resources/articles/introducing-claude-ship"
+    },
+    {
+      name: { en: "Gemini 4 Neon", ar: "Gemini 4 Neon" },
+      role: { en: "Fast frontier work", ar: "مهام سريعة متقدمة" },
+      why: {
+        en: "Short software and knowledge tasks when Sol is not enough and Carbon would be overkill.",
+        ar: "مهام برمجة ومعرفة قصيرة حين لا يكفي Sol ويكون Carbon أثقل من اللازم."
+      },
+      link: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+    }
+  ]
+};
+
+async function loadNow() {
+  try {
+    const response = await fetch("./data/now.json", { cache: "no-store" });
+    if (!response.ok) throw new Error("now fetch failed");
+    state.now = await response.json();
+  } catch (error) {
+    state.now = fallbackNow;
+  }
+  renderNow();
+}
+
+function renderNow() {
+  if (!elements.nowGrid) return;
+  const data = state.now || fallbackNow;
+  if (elements.nowWeek) {
+    elements.nowWeek.textContent = pickLangValue(data.weekOf) || "";
+  }
+  elements.nowGrid.innerHTML = "";
+  (data.items || []).forEach((item, index) => {
+    const card = document.createElement("article");
+    card.className = "card reveal";
+    card.style.setProperty("--stagger", `${index * 45}ms`);
+    const name = escapeHtml(pickLangValue(item.name));
+    const role = escapeHtml(pickLangValue(item.role));
+    const why = escapeHtml(pickLangValue(item.why));
+    card.innerHTML = `
+      <div class="card-top">
+        <h3>${name}</h3>
+        <a class="card-link" href="${escapeHtml(item.link)}" target="_blank" rel="noopener">${t("now.open") || t("common.source")}</a>
+      </div>
+      <p class="eyebrow" style="margin-bottom:0.55rem">${role}</p>
+      <p>${why}</p>
+    `;
+    elements.nowGrid.appendChild(card);
   });
   revealObserver();
 }
@@ -1545,6 +1622,7 @@ function setupHeroParallax() {
 
 function getCommands() {
   return [
+    { label: t("commandPalette.commands.now"), run: () => document.getElementById("now")?.scrollIntoView({ behavior: "smooth" }) },
     { label: t("commandPalette.commands.updates"), run: () => document.getElementById("updates").scrollIntoView({ behavior: "smooth" }) },
     { label: t("commandPalette.commands.tools"), run: () => document.getElementById("tools").scrollIntoView({ behavior: "smooth" }) },
     { label: t("commandPalette.commands.projects"), run: () => document.getElementById("projects").scrollIntoView({ behavior: "smooth" }) },
@@ -1617,6 +1695,7 @@ async function toggleLanguage(forceLang) {
   syncLangUrl(state.lang);
   await loadI18n(state.lang);
   applyTranslations();
+  renderNow();
   renderUpdates();
   renderToolCategories();
   renderToolBadges();
@@ -1678,7 +1757,7 @@ async function init() {
     applyTheme();
     await loadI18n(state.lang);
     applyTranslations();
-    await Promise.allSettled([loadImpact(), loadUpdates(), loadTools(), loadProjects(), loadBlog()]);
+    await Promise.allSettled([loadImpact(), loadNow(), loadUpdates(), loadTools(), loadProjects(), loadBlog()]);
     renderServices();
     setupGradientBackground();
     setupHeroParallax();

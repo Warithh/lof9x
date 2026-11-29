@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Decision models vs review agents in college systems | Warith Al-Awadi</title>
+  <meta name="description" content="Warith Al-Awadi on when to use Liquid d1.3-ultra / Gemini Decision versus Claude Ship inside college software and teaching workflows.">
+  <meta name="author" content="Warith Al-Awadi">
+  <meta property="og:title" content="Decision models vs review agents | Warith Al-Awadi">
+  <meta property="og:description" content="A practical split: closed choices for routing and grades, review agents for pull requests — with a human on anything students see.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://warithh.github.io/lof9x/blog/decision-vs-review.html">
+  <meta property="og:image" content="https://warithh.github.io/lof9x/assets/og-image.svg">
+  <link rel="canonical" href="https://warithh.github.io/lof9x/blog/decision-vs-review.html">
+  <link rel="alternate" hreflang="en" href="https://warithh.github.io/lof9x/blog/decision-vs-review.html">
+  <link rel="alternate" hreflang="ar" href="https://warithh.github.io/lof9x/blog/decision-vs-review.html#ar">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css?v=8">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Decision models vs review agents in college systems",
+    "datePublished": "2026-11-29",
+    "dateModified": "2026-11-29",
+    "inLanguage": ["en", "ar"],
+    "author": {
+      "@type": "Person",
+      "name": "Warith Al-Awadi",
+      "alternateName": "وارث محمد العوادي",
+      "url": "https://warithh.github.io/lof9x/en/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header glass">
+    <a href="../en/" class="brand">
+      <span class="brand-mark">9x</span>
+      <span class="brand-text"><span>lof9x</span><small>Note</small></span>
+    </a>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#ar">العربية</a>
+      <a class="btn btn-glass" href="../en/">English home</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="section">
+      <p class="eyebrow">29 November 2026 · Warith Al-Awadi</p>
+      <h1>Decision models vs review agents in college systems</h1>
+      <p class="hero-sub">Two late-November tools look similar if you only read the headlines. Inside a college platform they do different jobs. Mixing them wastes money and creates the wrong kind of risk.</p>
+
+      <h2>Use a decision model when the answer is closed</h2>
+      <p><a href="https://console.liquid.ai">Liquid d1.3-ultra</a> and <a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/">Gemini Decision 1</a> are for yes/no, pick-one, rankings, and rubric scores. Good fits: route a support ticket, choose which lab form to open, score a fixed checklist, or extract a date from a scanned receipt. They should not write the student-facing explanation.</p>
+
+      <h2>Use a review agent when code is changing</h2>
+      <p><a href="https://claude.com/resources/articles/introducing-claude-ship">Claude Ship</a> watches a GitHub pull request: reviews it, fixes failing checks, and — only if your policy file allows — approves routine changes. That is for IT Division or graduate-studies repos, not for grading a quiz. Start in observe-only mode so a human still owns the merge.</p>
+
+      <h2>The split I use</h2>
+      <p>Routing and closed scoring → decision model. Shipping code → review agent. Drafting text or long coding → Sol / Neon / Fable. Anything that becomes a grade, an official record, or a production merge → human check. The model does the first pass. The person who owns the course or the system owns the result.</p>
+      <p>More November context: <a href="./november-2026-models.html">What I take from the November 2026 models</a> · <a href="../en/#now">What I use this week</a>.</p>
+    </article>
+
+    <article class="section" id="ar" lang="ar" dir="rtl">
+      <p class="eyebrow">29 نوفمبر 2026 · وارث العوادي</p>
+      <h1>نماذج القرار مقابل وكلاء المراجعة في أنظمة الكلية</h1>
+      <p class="hero-sub">أداتان من أواخر نوفمبر تبدوان متشابهتين في العناوين. داخل منصة الكلية تعملان شغلًا مختلفًا. خلطهما يهدر مالًا ويصنع خطرًا من نوع خاطئ.</p>
+
+      <h2>نموذج القرار حين تكون الإجابة مغلقة</h2>
+      <p><a href="https://console.liquid.ai">Liquid d1.3-ultra</a> و<a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/">Gemini Decision 1</a> لـ نعم/لا، واختيار واحد، والترتيب، ودرجات مقياس ثابت. مناسب: توجيه تذكرة دعم، اختيار نموذج مختبر، تقييم قائمة تحقق، أو استخراج تاريخ من إيصال ممسوح. لا تكتب بهما الشرح الذي يراه الطالب.</p>
+
+      <h2>وكيل المراجعة حين يتغيّر الكود</h2>
+      <p><a href="https://claude.com/resources/articles/introducing-claude-ship">Claude Ship</a> يراقب طلب دمج على GitHub: يراجعه، ويصلح الفشل، ويوافق على التغييرات الروتينية فقط إذا سمح ملف السياسة. هذا لمستودعات شعبة تكنولوجيا المعلومات أو الدراسات العليا، لا لتقييم اختبار. ابدأ بوضع المراقبة حتى يبقى الإنسان مالك الدمج.</p>
+
+      <h2>الفصل الذي أستخدمه</h2>
+      <p>التوجيه والتقييم المغلق → نموذج قرار. شحن الكود → وكيل مراجعة. المسودة أو البرمجة الطويلة → Sol / Neon / Fable. ما يصبح درجة أو سجلًا رسميًا أو دمج إنتاج → مراجعة إنسان. النموذج يكتب المحاولة الأولى. صاحب المقرر أو النظام يملك النتيجة.</p>
+      <p><a href="./november-2026-models.html">ماذا آخذ من نماذج نوفمبر</a> · <a href="../#now">ما أستخدمه هذا الأسبوع</a> · <a href="../">الموقع</a></p>
+    </article>
+  </main>
+</body>
+</html>

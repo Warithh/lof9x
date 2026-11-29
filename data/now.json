@@ -1,0 +1,39 @@
+{
+  "weekOf": {
+    "en": "Week of 29 Nov 2026",
+    "ar": "أسبوع 29 نوفمبر 2026"
+  },
+  "note": {
+    "en": "Three picks only. Everything else waits.",
+    "ar": "ثلاث اختيارات فقط. الباقي ينتظر."
+  },
+  "items": [
+    {
+      "name": { "en": "GPT-6.2 Sol", "ar": "GPT-6.2 Sol" },
+      "role": { "en": "Daily driver", "ar": "السائق اليومي" },
+      "why": {
+        "en": "Everyday coding, writing, and multi-step tasks in Chat and Work — keep Astra for the hard session.",
+        "ar": "البرمجة والكتابة والمهام متعددة الخطوات يوميًا في Chat وWork — Astra للجلسة الصعبة فقط."
+      },
+      "link": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+    },
+    {
+      "name": { "en": "Claude Ship", "ar": "Claude Ship" },
+      "role": { "en": "PR review & fixes", "ar": "مراجعة طلبات الدمج" },
+      "why": {
+        "en": "When college code is in a pull request: review, fix CI, then approve only what a written policy allows — start in observe mode.",
+        "ar": "حين يكون كود الكلية في طلب دمج: مراجعة، وإصلاح CI، ثم موافقة فقط لما تسمح به سياسة مكتوبة — ابدأ بوضع المراقبة."
+      },
+      "link": "https://claude.com/resources/articles/introducing-claude-ship"
+    },
+    {
+      "name": { "en": "Gemini 4 Neon", "ar": "Gemini 4 Neon" },
+      "role": { "en": "Fast frontier work", "ar": "مهام سريعة متقدمة" },
+      "why": {
+        "en": "Short software and knowledge tasks with a one-million-token context when Sol is not enough and Carbon would be overkill.",
+        "ar": "مهام برمجة ومعرفة قصيرة بسياق مليون رمز حين لا يكفي Sol ويكون Carbon أثقل من اللازم."
+      },
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+    }
+  ]
+}

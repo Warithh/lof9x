@@ -1,6 +1,18 @@
 [
   {
     "title": {
+      "en": "Decision models vs review agents in college systems",
+      "ar": "نماذج القرار مقابل وكلاء المراجعة في أنظمة الكلية"
+    },
+    "excerpt": {
+      "en": "When to use Liquid / Gemini Decision for closed choices, and Claude Ship for pull requests — with a human on grades and merges.",
+      "ar": "متى تستخدم Liquid أو Gemini Decision للاختيارات المغلقة، وClaude Ship لطلبات الدمج — مع مراجعة إنسان للدرجات والدمج."
+    },
+    "date": "2026-11-29",
+    "page": "decision-vs-review.html"
+  },
+  {
+    "title": {
       "en": "What I take from the November 2026 models",
       "ar": "ماذا آخذ من نماذج نوفمبر 2026"
     },

@@ -1,6 +1,7 @@
 {
   "nav": {
     "impact": "Impact",
+    "now": "Now",
     "updates": "AI Updates",
     "tools": "AI Tools",
     "projects": "Projects",
@@ -44,9 +45,15 @@
       "missionLabel": "Clear, fast, and maintainable"
     }
   },
+  "now": {
+    "title": "What I use now",
+    "subtitle": "Three picks for this week — nothing else.",
+    "collegeNote": "Decision vs review — college note",
+    "open": "Source"
+  },
   "updates": {
     "title": "Latest AI Updates",
-    "subtitle": "Verified releases from Google, Anthropic, Alibaba, OpenAI, and Cursor."
+    "subtitle": "Verified releases from Google, Anthropic, OpenAI, Z.ai, Liquid, and Cursor."
   },
   "tools": {
     "title": "AI Tools Directory",
@@ -140,6 +147,7 @@
   "commandPalette": {
     "placeholder": "Type a command...",
     "commands": {
+      "now": "Go to What I use now",
       "updates": "Go to AI Updates",
       "tools": "Go to AI Tools",
       "projects": "Go to Projects",
