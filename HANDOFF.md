@@ -2,7 +2,15 @@
 
 الحالة المشتركة بين Claude وCodex وCursor. حدّثه بعد كل مهمة.
 
-## آخر عمل: Cursor، 2026-11-29 (نشر أحدث تقنيات AI)
+## آخر عمل: Cursor، 2026-11-29 (اقتراحات → تنفيذ)
+
+- قسم **ما أستخدمه الآن** من `data/now.json` على الصفحة الرئيسية (`#now`) والإنجليزية؛ ثلاث أدوات للأسبوع فقط (Sol، Claude Ship، Neon).
+- ملاحظة تطبيقية: `blog/decision-vs-review.html` — نماذج القرار مقابل وكلاء المراجعة في أنظمة الكلية؛ أُضيفت إلى `posts.json` و`en/`.
+- قصة إنستغرام: `assets/stories/story-updates-nov29-2026.html` (افتحها بدقة 1080×1920 وصوّر للنشر).
+- إيقاع أسبوعي: كل أحد حدّث `data/now.json` ثم `data/updates.json` وأعد بناء RSS. لا تُضف أداة إلى الدليل إلا بروابط مصدر رسمي وحقل `added`.
+- نُشر إلى GitHub Pages.
+
+## عمل سابق: Cursor، 2026-11-29 (نشر أحدث تقنيات AI)
 
 - أُضيفت إصدارات 23–27 نوفمبر: Liquid AI d1.3-ultra، Workspace MCP GA، Claude Ship، GLM-5.4، تقطيع ملفات Gemini API، وGPT-6.2 في تبويب Chat.
 - أدوات جديدة في أول الدليل: Claude Ship وZ.ai Chat وLiquid Console؛ وتحديث أوصاف ChatGPT وClaude وGemini وClaude Code.
@@ -31,20 +39,11 @@
 - أُضيفت إصدارات 9–18 نوفمبر 2026: Gemini 4 Neon وHydrogen وCarbon، وQwen4-Max، وClaude Fable 5.2، مع روابط الإعلانات الأصلية.
 - أُضيفت أدوات Claude Code وGoogle Antigravity وQwen إلى الدليل.
 - الصفحة صارت قابلة للمشاركة بالإنجليزية عبر `?lang=en`، مع اسم Warith Al-Awadi في العنوان وبيانات التعريف و`README.md` و`llms.txt`.
-- الشهرة لا تُصنع بضغطة. هذه الخطوة تجعل الاسم والصفحة أوضح لمحركات البحث وللنسخة الإنجليزية.
-
-## عمل سابق: Cursor، 2026-11-13 (الجلسات وملف الفيديو)
-
-- جلسات هذا الموقع مرتبة في `جلسات.md`، الأحدث أولًا.
-- ملف إنشاء الفيديو: `E:\WARITH\شلون تك - المحتوى\إنشاء فيديو.md`.
-- قواعد مكتبة شلون تك تشير إليه. لم تُضف بطاقة جديدة لأن الصفحة مطابقة للبيانات ولا يوجد فيديو جديد وغلاف لهذه المهمة.
 
 ## عمل سابق: Cursor، 2026-11-13 (تسجيل المشروع)
 
-- سُجّل المشروع في المركز من غير نقل مجلده.
 - المكان الحقيقي: `E:\WARITH\warith coding\for student\lof9x`.
 - الباب: `E:\WARITH\مشاريعي\شخصي - موقع lof9x`.
-- أُضيفت قاعدة Cursor `.cursor\rules\where-files-go.mdc` حتى تُقرأ `E:\WARITH\AGENTS.md` قبل أي حفظ.
 - المستودع: `https://github.com/Warithh/lof9x.git`.
 - كاش جلسات Cursor يبقى في `C:\Users\user\.cursor\projects\e-WARITH-warith-coding-for-student-lof9x`.
 
