@@ -2,7 +2,23 @@
 
 الحالة المشتركة بين Claude وCodex وCursor. حدّثه بعد كل مهمة.
 
-## آخر عمل: Cursor، 2026-11-29 (اقتراحات → تنفيذ)
+## آخر عمل: Cursor، 2026-12-01 (تنظيف وترتيب)
+
+- حُذف إلى سلة المحذوفات: `Globe Loader (standalone).html`، و`updates.json` القديم (الموقع يعتمد على `data/updates.json` فقط).
+- كاش HyperFrames حول الفيديو الحالي: `.hyperframes` و`.thumbnails` و`.waveform-cache`.
+- صور مشاريع قديمة استُبدلت بـ `assets/projects/real/` (أُبقي `proj-telegram-bot.jpg` لأنه ما زال مستخدمًا).
+- أُضيف `.gitignore` لكاش الفيديو ومجلدات المحرر المحلية.
+- الفيديو النهائي ما زال في: `videos/ai-programmer-cartoon/output/معاناة-المبرمج-مع-AI.mp4`.
+
+## عمل سابق: Cursor، 2026-11-30 (فيديو كارتوني عن معاناة المبرمجين مع AI)
+
+- فيديو كارتوني HyperFrames: `videos/ai-programmer-cartoon/` — قصة «دوامة البرومبت»، 18.5 ث، 1920×1080.
+- الملف النهائي: `videos/ai-programmer-cartoon/output/معاناة-المبرمج-مع-AI.mp4`.
+- تعليق عربي (صوت Ibrahim) + موسيقى آلية من ElevenLabs داخل `assets/audio/`.
+- خيار Kling 3 Pro جاهز في Flow على ElevenLabs إن طُلب لاحقًا.
+- Flow: https://elevenlabs.io/app/flows/dkYhKK8liDrYI8mUI3mt
+
+## عمل سابق: Cursor، 2026-11-29 (اقتراحات → تنفيذ)
 
 - قسم **ما أستخدمه الآن** من `data/now.json` على الصفحة الرئيسية (`#now`) والإنجليزية؛ ثلاث أدوات للأسبوع فقط (Sol، Claude Ship، Neon).
 - ملاحظة تطبيقية: `blog/decision-vs-review.html` — نماذج القرار مقابل وكلاء المراجعة في أنظمة الكلية؛ أُضيفت إلى `posts.json` و`en/`.
