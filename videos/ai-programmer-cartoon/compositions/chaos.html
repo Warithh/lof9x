@@ -1,0 +1,134 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "Noto Sans Arabic";
+      src: url("assets/fonts/NotoSansArabic.ttf") format("truetype");
+      font-weight: 100 900;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: radial-gradient(ellipse at 50% 30%, #ffe8d4 0%, #f2e6d4 50%, #dfc7a8 100%);
+      font-family: "Noto Sans Arabic", sans-serif;
+      direction: rtl;
+    }
+    .desk {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 34%;
+      background: linear-gradient(180deg, #c4a574 0%, #a67c52 100%);
+    }
+    .screen-wrap {
+      position: absolute;
+      left: 50%;
+      top: 18%;
+      width: 760px;
+      height: 420px;
+      transform: translateX(-50%);
+      background: #1e2430;
+      border-radius: 16px;
+      border: 6px solid #2a3140;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+      overflow: hidden;
+    }
+    .prompt-line {
+      position: absolute;
+      left: 28px;
+      right: 28px;
+      height: 18px;
+      border-radius: 9px;
+      background: #3d4658;
+    }
+    .bubble {
+      position: absolute;
+      padding: 16px 22px;
+      border-radius: 18px;
+      font-size: 28px;
+      font-weight: 700;
+      color: #1a1a1a;
+      background: #fff;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+      white-space: nowrap;
+    }
+    .bubble.bad {
+      background: #ffd6c2;
+      color: #9a3f00;
+    }
+    .char {
+      position: absolute;
+      left: 12%;
+      bottom: 22%;
+      width: 220px;
+      height: 280px;
+    }
+    .line {
+      position: absolute;
+      top: 56px;
+      left: 96px;
+      right: 96px;
+      text-align: center;
+      font-size: 56px;
+      font-weight: 800;
+      color: #1a1a1a;
+    }
+    .accent {
+      color: #9a3f00;
+    }
+  </style>
+  <div id="root" data-composition-id="chaos" data-width="1920" data-height="1080" data-layout-allow-overflow data-layout-allow-overlap>
+    <div class="desk"></div>
+    <svg class="char" id="chaos-char" viewBox="0 0 220 280" aria-hidden="true">
+      <ellipse cx="110" cy="260" rx="55" ry="12" fill="rgba(0,0,0,0.12)" />
+      <path d="M55 160 Q110 190 165 160 L175 245 Q110 265 45 245 Z" fill="#5b6b3a" />
+      <circle cx="110" cy="100" r="48" fill="#f0c9a0" />
+      <path d="M62 80 Q110 35 158 80 Q145 58 110 56 Q75 58 62 80 Z" fill="#2b2b2b" />
+      <circle cx="92" cy="102" r="15" fill="none" stroke="#1a1a1a" stroke-width="4" />
+      <circle cx="128" cy="102" r="15" fill="none" stroke="#1a1a1a" stroke-width="4" />
+      <line x1="107" y1="102" x2="113" y2="102" stroke="#1a1a1a" stroke-width="3" />
+      <circle cx="92" cy="102" r="5" fill="#1a1a1a" />
+      <circle cx="128" cy="102" r="5" fill="#1a1a1a" />
+      <path d="M95 128 Q110 118 125 128" fill="none" stroke="#c47a5a" stroke-width="4" stroke-linecap="round" id="chaos-mouth" />
+      <path d="M70 155 Q40 190 55 230" fill="none" stroke="#5b6b3a" stroke-width="18" stroke-linecap="round" id="chaos-arm" />
+    </svg>
+    <div class="screen-wrap" id="chaos-screen">
+      <div class="prompt-line" style="top: 40px; width: 78%" id="p1"></div>
+      <div class="prompt-line" style="top: 72px; width: 92%" id="p2"></div>
+      <div class="prompt-line" style="top: 104px; width: 64%" id="p3"></div>
+      <div class="prompt-line" style="top: 136px; width: 88%; background:#9a3f00" id="p4"></div>
+      <div class="prompt-line" style="top: 168px; width: 70%" id="p5"></div>
+      <div class="prompt-line" style="top: 200px; width: 95%" id="p6"></div>
+    </div>
+    <div class="bubble bad clip" id="b1" data-start="1.2" data-duration="6" style="top: 28%; left: 68%">غلط تماماً</div>
+    <div class="bubble clip" id="b2" data-start="1.6" data-duration="5.6" style="top: 48%; left: 72%">جرّب نموذجاً آخر</div>
+    <div class="bubble bad clip" id="b3" data-start="2.0" data-duration="5.2" style="top: 62%; left: 8%">أطول برومبت!</div>
+    <div class="bubble clip" id="b4" data-start="2.4" data-duration="4.8" style="top: 22%; left: 8%">الإجابة متناقضة</div>
+    <h2 class="line clip" id="chaos-title" data-start="0.3" data-duration="7.2" data-track-index="2">
+      برومبت طويل… <span class="accent">وفوضى أكبر</span>
+    </h2>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#chaos-screen", { scale: 0.86, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.45, ease: "power3.out" }, 0);
+    tl.fromTo("#chaos-char", { x: -40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.4, ease: "power2.out" }, 0.1);
+    tl.fromTo(
+      "#chaos-title",
+      { opacity: 0, filter: "blur(6px)" },
+      { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" },
+      0.3,
+    );
+    tl.fromTo(["#p1", "#p2", "#p3", "#p4", "#p5", "#p6"], { scaleX: 0, transformOrigin: "100% 50%" }, { scaleX: 1, duration: 0.28, stagger: 0.08, ease: "power2.out" }, 0.5);
+    tl.to("#p4", { scaleX: 0.2, duration: 0.18, ease: "power3.in" }, 1.5);
+    tl.to("#p4", { scaleX: 1, background: "#9a3f00", duration: 0.22, ease: "power2.out" }, 1.75);
+    ["#b1", "#b2", "#b3", "#b4"].forEach((id, i) => {
+      tl.fromTo(id, { opacity: 0, scale: 0.6, rotate: -8 }, { opacity: 1, scale: 1, rotate: 0, duration: 0.35, ease: "back.out(1.8)" }, 1.2 + i * 0.35);
+    });
+    tl.to("#chaos-char", { rotate: -6, y: 8, duration: 0.2, yoyo: true, repeat: 5, ease: "power1.inOut" }, 2.0);
+    tl.to("#chaos-mouth", { attr: { d: "M95 126 Q110 138 125 126" }, duration: 0.2 }, 2.0);
+    tl.to("#chaos-arm", { attr: { d: "M70 155 Q30 170 48 210" }, duration: 0.25, ease: "power2.out" }, 2.1);
+    tl.to(["#b1", "#b2", "#b3", "#b4"], { y: "-=18", duration: 0.7, yoyo: true, repeat: 3, ease: "sine.inOut", stagger: 0.1 }, 2.4);
+    window.__timelines["chaos"] = tl;
+  </script>
+</template>

@@ -1,0 +1,134 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "Noto Sans Arabic";
+      src: url("assets/fonts/NotoSansArabic.ttf") format("truetype");
+      font-weight: 100 900;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: radial-gradient(ellipse at 30% 20%, #fff6e8 0%, #f2e6d4 45%, #e8d5b8 100%);
+      font-family: "Noto Sans Arabic", sans-serif;
+      direction: rtl;
+    }
+    .desk {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 38%;
+      background: linear-gradient(180deg, #c4a574 0%, #a67c52 100%);
+    }
+    .lamp-glow {
+      position: absolute;
+      left: 58%;
+      top: 8%;
+      width: 420px;
+      height: 420px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 196, 110, 0.45) 0%, transparent 70%);
+      transform: translate(-50%, 0);
+    }
+    .laptop {
+      position: absolute;
+      left: 50%;
+      bottom: 28%;
+      width: 520px;
+      height: 320px;
+      transform: translateX(-50%);
+    }
+    .screen {
+      position: absolute;
+      inset: 0 40px 48px 40px;
+      background: #1e2430;
+      border-radius: 12px 12px 0 0;
+      border: 4px solid #2a3140;
+      overflow: hidden;
+    }
+    .cursor-blink {
+      position: absolute;
+      left: 36px;
+      top: 48px;
+      width: 10px;
+      height: 28px;
+      background: #7dffa3;
+    }
+    .base {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 48px;
+      background: #3a4254;
+      border-radius: 0 0 18px 18px;
+    }
+    .char {
+      position: absolute;
+      left: 50%;
+      bottom: 34%;
+      width: 280px;
+      height: 340px;
+      transform: translateX(-50%);
+      transform-origin: 50% 100%;
+    }
+    .title {
+      position: absolute;
+      top: 72px;
+      left: 96px;
+      right: 96px;
+      text-align: center;
+      font-size: 64px;
+      font-weight: 800;
+      color: #1a1a1a;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+    .accent {
+      color: #9a3f00;
+    }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1920" data-height="1080" data-layout-allow-overflow>
+    <div class="lamp-glow" id="hook-glow"></div>
+    <div class="desk"></div>
+    <svg class="char" id="hook-char" viewBox="0 0 280 340" aria-hidden="true">
+      <ellipse cx="140" cy="310" rx="70" ry="16" fill="rgba(0,0,0,0.12)" />
+      <path d="M70 200 Q140 240 210 200 L220 300 Q140 320 60 300 Z" fill="#5b6b3a" />
+      <circle cx="140" cy="120" r="58" fill="#f0c9a0" />
+      <path d="M82 95 Q140 40 198 95 Q180 70 140 68 Q100 70 82 95 Z" fill="#2b2b2b" />
+      <circle cx="118" cy="122" r="18" fill="none" stroke="#1a1a1a" stroke-width="5" />
+      <circle cx="162" cy="122" r="18" fill="none" stroke="#1a1a1a" stroke-width="5" />
+      <line x1="136" y1="122" x2="144" y2="122" stroke="#1a1a1a" stroke-width="4" />
+      <circle cx="118" cy="122" r="6" fill="#1a1a1a" id="hook-eye-l" />
+      <circle cx="162" cy="122" r="6" fill="#1a1a1a" id="hook-eye-r" />
+      <path d="M125 150 Q140 158 155 150" fill="none" stroke="#c47a5a" stroke-width="4" stroke-linecap="round" id="hook-mouth" />
+      <path d="M95 190 Q70 230 85 270" fill="none" stroke="#5b6b3a" stroke-width="22" stroke-linecap="round" id="hook-arm-l" />
+      <path d="M185 190 Q210 230 195 270" fill="none" stroke="#5b6b3a" stroke-width="22" stroke-linecap="round" id="hook-arm-r" />
+    </svg>
+    <div class="laptop" id="hook-laptop">
+      <div class="screen">
+        <div class="cursor-blink" id="hook-cursor"></div>
+      </div>
+      <div class="base"></div>
+    </div>
+    <h1 class="title clip" id="hook-title" data-start="0" data-duration="4.8" data-track-index="2">
+      كل مبرمج يعرف <span class="accent">اللحظة</span>
+    </h1>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    gsap.set("#hook-char", { y: 0, opacity: 1 });
+    gsap.set("#hook-laptop", { y: 0, opacity: 1 });
+    gsap.set("#hook-title", { opacity: 1, filter: "blur(0px)" });
+    gsap.set("#hook-glow", { opacity: 0.85, scale: 1 });
+    tl.fromTo("#hook-glow", { opacity: 0.85, scale: 0.96 }, { opacity: 1, scale: 1, duration: 1.1, ease: "power2.out" }, 0);
+    tl.fromTo("#hook-char", { scale: 0.98 }, { scale: 1, duration: 0.55, ease: "back.out(1.2)" }, 0.05);
+    tl.to("#hook-eye-l", { attr: { r: 9 }, duration: 0.18, ease: "power2.out" }, 1.4);
+    tl.to("#hook-eye-r", { attr: { r: 9 }, duration: 0.18, ease: "power2.out" }, 1.4);
+    tl.to("#hook-mouth", { attr: { d: "M122 152 Q140 168 158 152" }, duration: 0.25, ease: "power2.out" }, 1.45);
+    tl.fromTo("#hook-cursor", { opacity: 1 }, { opacity: 0.15, duration: 0.35, yoyo: true, repeat: 8, ease: "steps(1)" }, 0.8);
+    tl.to("#hook-char", { scaleY: 0.97, scaleX: 1.02, duration: 0.9, yoyo: true, repeat: 2, ease: "sine.inOut" }, 2.0);
+    window.__timelines["hook"] = tl;
+  </script>
+</template>
