@@ -1,0 +1,15 @@
+{
+  "name": "lof9x — Warith Al-Awadi",
+  "short_name": "lof9x",
+  "description": "Applied AI, educational systems, courses, and real projects by Warith Al-Awadi.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071014",
+  "theme_color": "#071014",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    { "src": "./assets/profile-placeholder.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

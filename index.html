@@ -28,6 +28,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./style.css?v=8">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <meta name="application-name" content="lof9x — Warith Al-Awadi">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -196,6 +198,20 @@
       <div class="split-feature-content"><p class="eyebrow" data-i18n="certificates.eyebrow"></p><h2 data-i18n="certificates.title"></h2><p data-i18n="certificates.subtitle"></p><div class="certificate-list"><span>✓ <b data-i18n="certificates.one"></b></span><span>✓ <b data-i18n="certificates.two"></b></span><span>✓ <b data-i18n="certificates.three"></b></span></div><a class="btn btn-primary" href="./cv.html" data-i18n="certificates.cta"></a></div>
     </section>
 
+    <section id="journey" class="platform-section reveal">
+      <div class="section-head"><p class="eyebrow" data-i18n="journey.eyebrow"></p><h2 data-i18n="journey.title"></h2><p data-i18n="journey.subtitle"></p></div>
+      <div class="journey-layout">
+        <article class="journey-dashboard glass">
+          <div class="journey-dashboard-head"><div><span class="assistant-kicker" data-i18n="journey.guest"></span><h3 data-i18n="journey.dashboardTitle"></h3></div><span class="journey-score" id="journeyScore">0%</span></div>
+          <div class="journey-progress"><span id="journeyProgress"></span></div>
+          <p class="journey-status" id="journeyStatus" data-i18n="journey.empty"></p>
+          <div class="journey-track-list"><button type="button" data-track="ai"><span>✦</span><b data-i18n="journey.trackAi"></b><small data-i18n="journey.trackAiNote"></small></button><button type="button" data-track="web"><span>⌗</span><b data-i18n="journey.trackWeb"></b><small data-i18n="journey.trackWebNote"></small></button><button type="button" data-track="systems"><span>▣</span><b data-i18n="journey.trackSystems"></b><small data-i18n="journey.trackSystemsNote"></small></button></div>
+          <button type="button" id="resetJourney" class="btn btn-ghost journey-reset" data-i18n="journey.reset"></button>
+        </article>
+        <div class="roadmap"><div class="roadmap-line"></div><article><span>01</span><div><b data-i18n="journey.stepOne"></b><p data-i18n="journey.stepOneNote"></p></div></article><article><span>02</span><div><b data-i18n="journey.stepTwo"></b><p data-i18n="journey.stepTwoNote"></p></div></article><article><span>03</span><div><b data-i18n="journey.stepThree"></b><p data-i18n="journey.stepThreeNote"></p></div></article><article><span>04</span><div><b data-i18n="journey.stepFour"></b><p data-i18n="journey.stepFourNote"></p></div></article></div>
+      </div>
+    </section>
+
     <section id="testimonials" class="platform-section reveal">
       <div class="section-head"><p class="eyebrow" data-i18n="testimonials.eyebrow"></p><h2 data-i18n="testimonials.title"></h2><p data-i18n="testimonials.subtitle"></p></div>
       <div class="testimonial-grid"><article class="testimonial-card"><span class="quote-mark">“</span><p data-i18n="testimonials.one.quote"></p><strong data-i18n="testimonials.one.name"></strong><small data-i18n="testimonials.one.role"></small></article><article class="testimonial-card"><span class="quote-mark">“</span><p data-i18n="testimonials.two.quote"></p><strong data-i18n="testimonials.two.name"></strong><small data-i18n="testimonials.two.role"></small></article><article class="testimonial-card"><span class="quote-mark">“</span><p data-i18n="testimonials.three.quote"></p><strong data-i18n="testimonials.three.name"></strong><small data-i18n="testimonials.three.role"></small></article></div>
@@ -320,6 +336,11 @@
       <div id="servicesGrid" class="grid grid-3"></div>
     </section>
 
+    <section id="start" class="platform-section reveal start-section">
+      <div class="start-copy"><p class="eyebrow" data-i18n="start.eyebrow"></p><h2 data-i18n="start.title"></h2><p data-i18n="start.subtitle"></p><div class="start-proof"><span>01</span><span>02</span><span>03</span><small data-i18n="start.proof"></small></div></div>
+      <form id="startForm" class="start-form glass"><label><span data-i18n="start.name"></span><input name="name" required autocomplete="name" data-i18n-placeholder="start.namePlaceholder"></label><label><span data-i18n="start.email"></span><input name="email" type="email" required autocomplete="email" data-i18n-placeholder="start.emailPlaceholder"></label><label><span data-i18n="start.need"></span><select name="need"><option value="platform" data-i18n="start.optionPlatform"></option><option value="automation" data-i18n="start.optionAutomation"></option><option value="course" data-i18n="start.optionCourse"></option><option value="consulting" data-i18n="start.optionConsulting"></option></select></label><label><span data-i18n="start.message"></span><textarea name="message" rows="3" data-i18n-placeholder="start.messagePlaceholder"></textarea></label><button class="btn btn-primary" type="submit" data-i18n="start.submit"></button><p class="form-note" data-i18n="start.note"></p></form>
+    </section>
+
     <section id="channels" class="platform-section reveal">
       <div class="section-head"><p class="eyebrow" data-i18n="channels.eyebrow"></p><h2 data-i18n="channels.title"></h2><p data-i18n="channels.subtitle"></p></div>
       <div class="channels-grid"><a class="channel-card channel-telegram" href="https://t.me/lof99" target="_blank" rel="noopener"><span>↗</span><b>Telegram</b><small>@lof99 · <span data-i18n="channels.telegram"></span></small></a><a class="channel-card channel-github" href="https://github.com/Warithh" target="_blank" rel="noopener"><span>↗</span><b>GitHub</b><small>Warithh · <span data-i18n="channels.github"></span></small></a><a class="channel-card channel-shlon" href="https://www.instagram.com/shlon.tech" target="_blank" rel="noopener"><span>↗</span><b>shlon.tech</b><small>@shlon.tech · <span data-i18n="channels.shlon"></span></small></a></div>
@@ -421,5 +442,6 @@
 
   <script src="./tool-guides.js" defer></script>
   <script src="./script.js?v=10" defer></script>
+  <script>if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));</script>
 </body>
 </html>

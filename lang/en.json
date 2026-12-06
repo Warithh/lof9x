@@ -65,6 +65,20 @@
     "subtitle": "Courses are not just videos: small projects, practice, and a record of what you built.",
     "one": "Practical work you can show", "two": "Clear Arabic-first paths", "three": "Guidance from idea to product", "cta": "Open professional CV"
   },
+  "journey": {
+    "eyebrow": "A platform that remembers your progress",
+    "title": "Build your journey, one step at a time",
+    "subtitle": "Choose a path and save progress on this device. No account needed yet; it can connect to a real account later.",
+    "guest": "Local profile", "dashboardTitle": "My learning journey", "empty": "You have not started a path yet. Choose what you want to build today.",
+    "trackAi": "Applied AI path", "trackAiNote": "AI from idea to useful tool", "trackWeb": "Web building path", "trackWebNote": "Beautiful UI and shippable product", "trackSystems": "Systems path", "trackSystemsNote": "Data, roles, and workflows", "reset": "Reset journey",
+    "stepOne": "Choose a goal", "stepOneNote": "Start with the problem, not the tools.", "stepTwo": "Learn the basics", "stepTwoNote": "Short lessons tied to real work.", "stepThree": "Build a first version", "stepThreeNote": "Turn the idea into something testable.", "stepFour": "Show the impact", "stepFourNote": "Document and share what you made."
+  },
+  "start": {
+    "eyebrow": "Let us build the right thing",
+    "title": "Have an idea or a problem?",
+    "subtitle": "Send the first details and I will suggest the right route: platform, automation, course, or consulting.",
+    "proof": "Idea → plan → build", "name": "Name", "namePlaceholder": "What should I call you?", "email": "Email", "emailPlaceholder": "you@example.com", "need": "What do you need?", "optionPlatform": "Build a platform", "optionAutomation": "Automate work", "optionCourse": "Course and learning", "optionConsulting": "AI consulting", "message": "Message", "messagePlaceholder": "Describe the idea briefly...", "submit": "Start the conversation", "note": "Nothing is sent automatically; email opens after confirmation."
+  },
   "testimonials": {
     "eyebrow": "Community voice", "title": "Technology gets better when it serves people", "subtitle": "Impact is measured by what changes after launch.",
     "one": { "quote": "A clear platform removed many steps from our daily work.", "name": "IT Division team", "role": "Al-Najaf Engineering Technical College" },
