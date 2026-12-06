@@ -2,6 +2,12 @@
 
 الحالة المشتركة بين Claude وCodex وCursor. حدّثه بعد كل مهمة.
 
+## آخر عمل: Codex، 2026-12-06 (ربط Render API)
+
+- زوّد المستخدم رابط الـAPI المنشور: `https://lof9x-api.onrender.com`.
+- فحصت `https://lof9x-api.onrender.com/api/health` بنجاح؛ الخدمة ترجع `ok: true` واسم `lof9x-api`.
+- ربطت الرابط في `api-config.js`، لذلك ستستخدم الواجهة الحسابات والرحلة والطلبات عبر Render بدلاً من الوضع المحلي.
+
 ## آخر عمل: Codex، 2026-12-06 (تجهيز النشر وإصلاح الوضع المحلي)
 
 - أضيف `render.yaml` لنشر `backend` كـRender Web Service مع health check ومتغيرات سرية، ورفعت الإعداد والكود إلى `origin/main`.
