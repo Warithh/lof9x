@@ -2,6 +2,15 @@
 
 الحالة المشتركة بين Claude وCodex وCursor. حدّثه بعد كل مهمة.
 
+## آخر عمل: Codex، 2026-12-06 (بدء Backend حقيقي)
+
+- أضيف `backend/` بخادم Node.js بلا اعتماديات خارجية: health، courses، register/login/logout، جلسات Bearer، `/api/me`، حفظ رحلة المتعلم، استقبال inquiries، وقائمة inquiries للمشرف.
+- كلمات المرور لا تحفظ خاماً؛ تستخدم `scrypt` مع salt، والجلسات تحفظ hash للتوكن مع انتهاء صلاحية، وهناك CORS محدود وrate limit وحجم request محدود والتحقق من المدخلات.
+- أضيف `api-client.js` و`api-config.js` لربط الموقع اختيارياً بالخادم؛ عند بقاء `LOF9X_API_BASE` فارغاً يستمر الوضع المحلي، وعند ضبطه تعمل الحسابات والرحلة والطلبات عبر API.
+- أضيفت واجهة حساب بسيطة في الموقع (إنشاء/دخول) مع إخفاء الخادم غير المضبوط، دون ادعاء أن الوضع المحلي حساب حقيقي.
+- الاختبار الفعلي نجح: `/api/health`، إنشاء مستخدم، PUT/GET journey، وPOST inquiry. تم حذف `backend/data/test-store.json` بعد الاختبار.
+- تشغيل الخادم: راجع `backend/README.md` و`backend/.env.example`. لا تنشر `ADMIN_PASSWORD` أو تخزن `backend/data/store.json` في Git.
+
 ## آخر عمل: Codex، 2026-12-06 (إعادة تصميم المنتج والـPWA)
 
 - أضيفت «رحلة المتعلم» مع ثلاثة مسارات، تقدم محفوظ في `localStorage`، خطوات roadmap، وإعادة ضبط؛ هذا يعمل حالياً كملف محلي/ضيف ويمكن ربطه لاحقاً بحساب Backend حقيقي.

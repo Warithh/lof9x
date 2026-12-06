@@ -16,3 +16,7 @@ videos/**/.cache/
 # Local agent/editor folders
 .cursor/
 work/
+
+# lof9x API local state and secrets
+backend/.env
+backend/data/store.json
