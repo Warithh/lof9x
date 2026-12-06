@@ -383,6 +383,18 @@
   </footer>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+  <button id="scrollTopButton" class="scroll-top-button" type="button" aria-label="Back to top">↑</button>
+  <button id="assistantLauncher" class="assistant-launcher" type="button" aria-controls="assistantPanel" aria-expanded="false">
+    <span class="assistant-orb">✦</span><span data-i18n="assistant.launcher">مساعد وارث</span><i></i>
+  </button>
+  <section id="assistantPanel" class="assistant-panel glass" aria-label="Assistant" hidden>
+    <header class="assistant-header"><div><span class="assistant-kicker" data-i18n="assistant.kicker"></span><h2 data-i18n="assistant.name"></h2></div><button id="assistantClose" class="assistant-close" type="button" aria-label="Close">×</button></header>
+    <div id="assistantMessages" class="assistant-messages" aria-live="polite"></div>
+    <div class="assistant-quick"><button type="button" data-assistant-prompt="courses" data-i18n="assistant.quickCourses"></button><button type="button" data-assistant-prompt="projects" data-i18n="assistant.quickProjects"></button><button type="button" data-assistant-prompt="contact" data-i18n="assistant.quickContact"></button></div>
+    <form id="assistantForm" class="assistant-form"><input id="assistantInput" type="text" autocomplete="off" data-i18n-placeholder="assistant.placeholder"><button type="submit" aria-label="Send">↗</button></form>
+    <p class="assistant-footnote" data-i18n="assistant.footnote"></p>
+  </section>
   <div class="status-bar"><span><i class="signal-dot"></i><span data-i18n="status.online"></span></span><span>·</span><span data-i18n="status.build"></span><span class="status-time" id="liveClock"></span></div>
 
   <section id="toolDetailsModal" class="palette hidden" aria-modal="true" role="dialog">
