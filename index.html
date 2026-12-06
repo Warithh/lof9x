@@ -74,8 +74,13 @@
   </script>
 </head>
 <body>
+  <div id="introCurtain" class="intro-curtain" aria-hidden="true">
+    <div class="intro-mark"><span>9x</span><i></i></div>
+    <p>WARITH / SYSTEMS</p>
+  </div>
   <canvas id="bgCanvas" aria-hidden="true"></canvas>
   <div class="noise"></div>
+  <div id="cursorGlow" aria-hidden="true"></div>
 
   <header class="site-header glass reveal">
     <a href="#home" class="brand" aria-label="lof9x — Warith Al-Awadi">
@@ -87,6 +92,8 @@
     </a>
 
     <nav class="nav-links">
+      <a href="#explore" data-i18n="nav.explore"></a>
+      <a href="#courses" data-i18n="nav.courses"></a>
       <a href="#projects" data-i18n="nav.projects"></a>
       <a href="#impact" data-i18n="nav.impact"></a>
       <a href="#now" data-i18n="nav.now"></a>
@@ -146,6 +153,52 @@
           </div>
         </aside>
       </div>
+    </section>
+
+    <section id="explore" class="platform-section reveal">
+      <div class="platform-section-head">
+        <div>
+          <p class="eyebrow" data-i18n="explore.eyebrow"></p>
+          <h2 data-i18n="explore.title"></h2>
+        </div>
+        <p data-i18n="explore.subtitle"></p>
+      </div>
+      <div class="explore-grid">
+        <a class="explore-tile tile-primary magnetic" data-magnetic href="#courses"><span class="tile-icon">✦</span><strong data-i18n="explore.courses"></strong><small data-i18n="explore.coursesNote"></small><b>↗</b></a>
+        <a class="explore-tile magnetic" data-magnetic href="#services"><span class="tile-icon">⌘</span><strong data-i18n="explore.services"></strong><small data-i18n="explore.servicesNote"></small><b>↗</b></a>
+        <a class="explore-tile magnetic" data-magnetic href="#faq"><span class="tile-icon">?</span><strong data-i18n="explore.faq"></strong><small data-i18n="explore.faqNote"></small><b>↗</b></a>
+        <a class="explore-tile magnetic" data-magnetic href="#contact"><span class="tile-icon">◎</span><strong data-i18n="explore.contact"></strong><small data-i18n="explore.contactNote"></small><b>↗</b></a>
+        <a class="explore-tile magnetic" data-magnetic href="#certificates"><span class="tile-icon">◇</span><strong data-i18n="explore.certificates"></strong><small data-i18n="explore.certificatesNote"></small><b>↗</b></a>
+        <a class="explore-tile magnetic" data-magnetic href="#testimonials"><span class="tile-icon">★</span><strong data-i18n="explore.testimonials"></strong><small data-i18n="explore.testimonialsNote"></small><b>↗</b></a>
+        <a class="explore-tile magnetic" data-magnetic href="#projects"><span class="tile-icon">⌁</span><strong data-i18n="explore.projects"></strong><small data-i18n="explore.projectsNote"></small><b>↗</b></a>
+        <a class="explore-tile magnetic" data-magnetic href="#channels"><span class="tile-icon">◉</span><strong data-i18n="explore.channels"></strong><small data-i18n="explore.channelsNote"></small><b>↗</b></a>
+      </div>
+    </section>
+
+    <section id="courses" class="platform-section reveal">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="courses.eyebrow"></p>
+        <h2 data-i18n="courses.title"></h2>
+        <p data-i18n="courses.subtitle"></p>
+      </div>
+      <div class="courses-grid">
+        <article class="course-card course-featured magnetic" data-magnetic><div class="course-number">01</div><span class="course-icon">⌘</span><h3 data-i18n="courses.ai.title"></h3><p data-i18n="courses.ai.description"></p><a href="#tools" data-i18n="courses.details"></a></article>
+        <article class="course-card magnetic" data-magnetic><div class="course-number">02</div><span class="course-icon">{ }</span><h3 data-i18n="courses.python.title"></h3><p data-i18n="courses.python.description"></p><a href="#projects" data-i18n="courses.details"></a></article>
+        <article class="course-card magnetic" data-magnetic><div class="course-number">03</div><span class="course-icon">⌗</span><h3 data-i18n="courses.web.title"></h3><p data-i18n="courses.web.description"></p><a href="#projects" data-i18n="courses.details"></a></article>
+        <article class="course-card magnetic" data-magnetic><div class="course-number">04</div><span class="course-icon">▣</span><h3 data-i18n="courses.flutter.title"></h3><p data-i18n="courses.flutter.description"></p><a href="#projects" data-i18n="courses.details"></a></article>
+        <article class="course-card magnetic" data-magnetic><div class="course-number">05</div><span class="course-icon">◌</span><h3 data-i18n="courses.automation.title"></h3><p data-i18n="courses.automation.description"></p><a href="#services" data-i18n="courses.details"></a></article>
+        <article class="course-card magnetic" data-magnetic><div class="course-number">06</div><span class="course-icon">⌁</span><h3 data-i18n="courses.exams.title"></h3><p data-i18n="courses.exams.description"></p><a href="#projects" data-i18n="courses.details"></a></article>
+      </div>
+    </section>
+
+    <section id="certificates" class="platform-section reveal split-feature">
+      <div class="certificate-art"><div class="certificate-seal">9x</div><span>WARITH<br>AL-AWADI</span></div>
+      <div class="split-feature-content"><p class="eyebrow" data-i18n="certificates.eyebrow"></p><h2 data-i18n="certificates.title"></h2><p data-i18n="certificates.subtitle"></p><div class="certificate-list"><span>✓ <b data-i18n="certificates.one"></b></span><span>✓ <b data-i18n="certificates.two"></b></span><span>✓ <b data-i18n="certificates.three"></b></span></div><a class="btn btn-primary" href="./cv.html" data-i18n="certificates.cta"></a></div>
+    </section>
+
+    <section id="testimonials" class="platform-section reveal">
+      <div class="section-head"><p class="eyebrow" data-i18n="testimonials.eyebrow"></p><h2 data-i18n="testimonials.title"></h2><p data-i18n="testimonials.subtitle"></p></div>
+      <div class="testimonial-grid"><article class="testimonial-card"><span class="quote-mark">“</span><p data-i18n="testimonials.one.quote"></p><strong data-i18n="testimonials.one.name"></strong><small data-i18n="testimonials.one.role"></small></article><article class="testimonial-card"><span class="quote-mark">“</span><p data-i18n="testimonials.two.quote"></p><strong data-i18n="testimonials.two.name"></strong><small data-i18n="testimonials.two.role"></small></article><article class="testimonial-card"><span class="quote-mark">“</span><p data-i18n="testimonials.three.quote"></p><strong data-i18n="testimonials.three.name"></strong><small data-i18n="testimonials.three.role"></small></article></div>
     </section>
 
     <section id="projects" class="section reveal">
@@ -267,6 +320,16 @@
       <div id="servicesGrid" class="grid grid-3"></div>
     </section>
 
+    <section id="channels" class="platform-section reveal">
+      <div class="section-head"><p class="eyebrow" data-i18n="channels.eyebrow"></p><h2 data-i18n="channels.title"></h2><p data-i18n="channels.subtitle"></p></div>
+      <div class="channels-grid"><a class="channel-card channel-telegram" href="https://t.me/lof99" target="_blank" rel="noopener"><span>↗</span><b>Telegram</b><small>@lof99 · <span data-i18n="channels.telegram"></span></small></a><a class="channel-card channel-github" href="https://github.com/Warithh" target="_blank" rel="noopener"><span>↗</span><b>GitHub</b><small>Warithh · <span data-i18n="channels.github"></span></small></a><a class="channel-card channel-shlon" href="https://www.instagram.com/shlon.tech" target="_blank" rel="noopener"><span>↗</span><b>shlon.tech</b><small>@shlon.tech · <span data-i18n="channels.shlon"></span></small></a></div>
+    </section>
+
+    <section id="faq" class="platform-section reveal">
+      <div class="section-head"><p class="eyebrow" data-i18n="faq.eyebrow"></p><h2 data-i18n="faq.title"></h2><p data-i18n="faq.subtitle"></p></div>
+      <div class="faq-list"><details><summary data-i18n="faq.one.q"></summary><p data-i18n="faq.one.a"></p></details><details><summary data-i18n="faq.two.q"></summary><p data-i18n="faq.two.a"></p></details><details><summary data-i18n="faq.three.q"></summary><p data-i18n="faq.three.a"></p></details><details><summary data-i18n="faq.four.q"></summary><p data-i18n="faq.four.a"></p></details></div>
+    </section>
+
     <section id="blog" class="section reveal">
       <div class="section-head">
         <h2 data-i18n="blog.title"></h2>
@@ -320,6 +383,7 @@
   </footer>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div class="status-bar"><span><i class="signal-dot"></i><span data-i18n="status.online"></span></span><span>·</span><span data-i18n="status.build"></span><span class="status-time" id="liveClock"></span></div>
 
   <section id="toolDetailsModal" class="palette hidden" aria-modal="true" role="dialog">
     <article class="palette-box glass tool-modal">
