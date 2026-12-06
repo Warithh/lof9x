@@ -106,7 +106,8 @@
   <main class="container" id="home">
     <section class="hero reveal">
       <div class="hero-plane" aria-hidden="true"></div>
-      <div class="hero-main">
+      <div class="hero-grid">
+        <div class="hero-main">
         <p class="hero-brand">lof9x</p>
         <p class="eyebrow" data-i18n="hero.eyebrow"></p>
         <h1 data-i18n="hero.title"></h1>
@@ -115,6 +116,35 @@
           <a href="#projects" class="btn btn-primary" data-i18n="hero.ctaProjects"></a>
           <a href="#updates" class="btn btn-ghost" data-i18n="hero.ctaUpdates"></a>
         </div>
+        <div class="hero-trust-row">
+          <span><i class="signal-dot"></i><span data-i18n="hero.availability"></span></span>
+          <span class="hero-trust-divider"></span>
+          <span data-i18n="hero.location"></span>
+        </div>
+        </div>
+        <aside class="hero-profile glass">
+          <div class="hero-profile-top">
+            <div class="hero-avatar-wrap">
+              <div class="avatar-ring"></div>
+              <img src="./assets/profile.jpg" alt="Warith Al-Awadi" class="hero-avatar" onerror="this.onerror=null;this.src='./assets/profile-placeholder.svg';">
+              <span class="avatar-status" aria-label="Online"></span>
+            </div>
+            <div>
+              <p class="profile-label" data-i18n="hero.profileLabel"></p>
+              <h2>وارث العوادي</h2>
+              <p class="profile-role" data-i18n="hero.profileRole"></p>
+            </div>
+          </div>
+          <p class="profile-note" data-i18n="hero.profileNote"></p>
+          <div class="hero-metrics">
+            <div><strong>06+</strong><span data-i18n="hero.projectsMetric"></span></div>
+            <div><strong>03</strong><span data-i18n="hero.domainsMetric"></span></div>
+            <div><strong>AR↔EN</strong><span data-i18n="hero.languageMetric"></span></div>
+          </div>
+          <div class="hero-stack" aria-label="Technology stack">
+            <span>Flutter</span><span>Firebase</span><span>AI</span><span>Web</span>
+          </div>
+        </aside>
       </div>
     </section>
 
