@@ -1157,3 +1157,10 @@ body.motion-ready #cursorGlow { opacity: 1; }
 .start-form .btn { justify-self: start; }
 .form-note { margin: -.25rem 0 0; color: var(--muted); font-size: .64rem; }
 @media (max-width: 820px) { .journey-layout, .start-section { grid-template-columns: 1fr; } .roadmap { padding-top: 0; } }
+.account-modal { width: min(500px, calc(100vw - 2rem)); }
+.account-status { margin: 0 0 1rem; padding: .7rem .8rem; border: 1px solid rgba(110,231,216,.2); border-radius: 12px; color: var(--muted); font-size: .75rem; line-height: 1.6; }
+.account-form { display: grid; gap: .8rem; }
+.account-form label { display: grid; gap: .35rem; color: var(--muted); font-size: .75rem; }
+.account-form input { border: 1px solid var(--line); border-radius: 12px; padding: .72rem .8rem; background: rgba(0,0,0,.16); color: var(--text); font: inherit; outline: none; }
+.account-form input:focus { border-color: var(--platform-cyan); }
+.account-mode-toggle { margin-top: 1rem; padding: 0; border: 0; background: transparent; color: var(--accent); font: inherit; font-size: .75rem; cursor: pointer; }

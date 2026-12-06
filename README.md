@@ -18,6 +18,11 @@ AI updates feed: [feed.xml](https://warithh.github.io/lof9x/feed.xml) — regene
 - Professional CV, bilingual (Arabic and English)
 - Local learning journey with saved progress
 - Private on-page assistant, project inquiry flow, and PWA shell
+- Optional Node.js API for accounts, learner journeys, and inquiries (`backend/`)
+
+## API
+
+The public page works without a server. To enable real accounts and server-side journeys, run `backend/server.mjs` and set the public HTTPS URL in `api-config.js`. See [`backend/README.md`](backend/README.md).
 
 ## Accounts
 

@@ -2,6 +2,7 @@
   "nav": {
     "explore": "Explore",
     "courses": "Courses",
+    "account": "My account",
     "impact": "Impact",
     "now": "Now",
     "updates": "AI Updates",
@@ -110,6 +111,21 @@
     "servicesAnswer": "I help with workflow automation, Flutter and Firebase platforms, exam systems, and educational AI consulting.",
     "cvAnswer": "The professional CV is available from the certificates section or the profile card above.",
     "fallback": "I can help with projects, courses, services, the CV, or contact. Try: what are the courses?"
+  },
+  "account": {
+    "eyebrow": "Your journey, saved safely",
+    "registerTitle": "Create your account",
+    "loginTitle": "Sign in",
+    "localMode": "The API is not configured yet; you can continue locally or connect it later.",
+    "name": "Name",
+    "email": "Email",
+    "password": "Password (8+ characters)",
+    "submitRegister": "Create account",
+    "submitLogin": "Sign in",
+    "haveAccount": "I already have an account",
+    "needAccount": "Create a new account",
+    "success": "Signed in. Your journey is now saved on the server.",
+    "error": "The operation failed. Check the API and your details."
   },
   "about": {
     "title": "About Warith Al-Awadi",

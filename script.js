@@ -842,7 +842,14 @@ const elements = {
   journeyProgress: document.getElementById("journeyProgress"),
   journeyStatus: document.getElementById("journeyStatus"),
   resetJourney: document.getElementById("resetJourney"),
-  startForm: document.getElementById("startForm")
+  startForm: document.getElementById("startForm"),
+  accountButton: document.getElementById("accountButton"),
+  accountModal: document.getElementById("accountModal"),
+  closeAccount: document.getElementById("closeAccount"),
+  accountForm: document.getElementById("accountForm"),
+  accountTitle: document.getElementById("accountTitle"),
+  accountStatus: document.getElementById("accountStatus"),
+  accountModeToggle: document.getElementById("accountModeToggle")
 };
 
 function escapeHtml(value) {
@@ -996,12 +1003,19 @@ function renderJourney() {
   });
 }
 
+async function syncJourneyToApi(journey) {
+  if (!window.lof9xApi?.enabled || !localStorage.getItem("lof9x_api_token")) return;
+  try { await window.lof9xApi.saveJourney(journey); } catch (error) { /* local progress remains the fallback */ }
+}
+
 function setupLearningJourney() {
   document.querySelectorAll("[data-track]").forEach((button) => {
     button.addEventListener("click", () => {
       const journey = readJourney();
       const next = journey.track === button.dataset.track ? Math.min(4, journey.step + 1) : 1;
-      localStorage.setItem(JOURNEY_KEY, JSON.stringify({ track: button.dataset.track, step: next }));
+      const updated = { track: button.dataset.track, step: next };
+      localStorage.setItem(JOURNEY_KEY, JSON.stringify(updated));
+      syncJourneyToApi(updated);
       renderJourney();
       showToast(state.lang === "ar" ? "تم حفظ رحلتك على هذا الجهاز" : "Your journey is saved on this device");
     });
@@ -1011,6 +1025,14 @@ function setupLearningJourney() {
     renderJourney();
   });
   renderJourney();
+  if (window.lof9xApi?.enabled && localStorage.getItem("lof9x_api_token")) {
+    window.lof9xApi.getJourney().then((result) => {
+      if (result?.journey) {
+        localStorage.setItem(JOURNEY_KEY, JSON.stringify(result.journey));
+        renderJourney();
+      }
+    }).catch(() => {});
+  }
 }
 
 function setupStartForm() {
@@ -1018,11 +1040,48 @@ function setupStartForm() {
     event.preventDefault();
     const data = Object.fromEntries(new FormData(elements.startForm).entries());
     localStorage.setItem("lof9x_last_inquiry", JSON.stringify({ ...data, createdAt: new Date().toISOString() }));
+    if (window.lof9xApi?.enabled) {
+      window.lof9xApi.submitInquiry(data).then(() => showToast(state.lang === "ar" ? "تم استلام طلبك" : "Your inquiry was received")).catch(() => showToast(t("account.error")));
+      return;
+    }
     const subject = encodeURIComponent(`lof9x · ${data.need || "New inquiry"}`);
     const body = encodeURIComponent(`Name: ${data.name}\nEmail: ${data.email}\nNeed: ${data.need}\n\n${data.message || ""}`);
     showToast(state.lang === "ar" ? "تم حفظ الطلب، سيتم فتح البريد الآن" : "Saved — opening your email now");
     window.setTimeout(() => { window.location.href = `mailto:${EMAIL}?subject=${subject}&body=${body}`; }, 350);
   });
+}
+
+function openAccount() {
+  elements.accountModal?.classList.remove("hidden");
+  elements.accountForm?.querySelector("input")?.focus();
+}
+
+function closeAccount() { elements.accountModal?.classList.add("hidden"); }
+
+function setupAccount() {
+  let loginMode = false;
+  const syncMode = () => {
+    if (!elements.accountForm) return;
+    elements.accountForm.querySelector("#accountName").closest("label").hidden = loginMode;
+    elements.accountTitle.textContent = t(loginMode ? "account.loginTitle" : "account.registerTitle");
+    elements.accountForm.querySelector("button[type=submit]").textContent = t(loginMode ? "account.submitLogin" : "account.submitRegister");
+    elements.accountModeToggle.textContent = t(loginMode ? "account.needAccount" : "account.haveAccount");
+    elements.accountStatus.textContent = window.lof9xApi?.enabled ? "API connected" : t("account.localMode");
+  };
+  elements.accountButton?.addEventListener("click", openAccount);
+  elements.closeAccount?.addEventListener("click", closeAccount);
+  elements.accountModal?.addEventListener("click", (event) => { if (event.target === elements.accountModal) closeAccount(); });
+  elements.accountModeToggle?.addEventListener("click", () => { loginMode = !loginMode; syncMode(); });
+  elements.accountForm?.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    if (!window.lof9xApi?.enabled) { showToast(t("account.localMode")); return; }
+    const data = Object.fromEntries(new FormData(elements.accountForm).entries());
+    try {
+      const result = loginMode ? await window.lof9xApi.login(data) : await window.lof9xApi.register(data);
+      if (result?.user) { showToast(t("account.success")); closeAccount(); }
+    } catch (error) { showToast(t("account.error")); }
+  });
+  syncMode();
 }
 
 function setupAssistant() {
@@ -1972,6 +2031,7 @@ async function init() {
     setupAssistant();
     setupLearningJourney();
     setupStartForm();
+    setupAccount();
     revealObserver();
   } catch (error) {
     renderProjects();
@@ -1981,6 +2041,7 @@ async function init() {
     setupAssistant();
     setupLearningJourney();
     setupStartForm();
+    setupAccount();
     revealObserver();
     showToast("Loaded in safe mode.");
   }
