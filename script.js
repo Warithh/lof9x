@@ -1636,6 +1636,43 @@ function setupHeroParallax() {
   });
 }
 
+function setupPlatformMotion() {
+  document.body.classList.add("motion-ready");
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const cursorGlow = document.getElementById("cursorGlow");
+  const clock = document.getElementById("liveClock");
+
+  const updateClock = () => {
+    if (!clock) return;
+    clock.textContent = new Intl.DateTimeFormat(state.lang === "ar" ? "ar-IQ" : "en-US", {
+      hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false
+    }).format(new Date());
+  };
+  updateClock();
+  window.setInterval(updateClock, 1000);
+
+  if (reduceMotion) return;
+
+  window.addEventListener("pointermove", (event) => {
+    if (cursorGlow) {
+      cursorGlow.style.left = `${event.clientX}px`;
+      cursorGlow.style.top = `${event.clientY}px`;
+    }
+  }, { passive: true });
+
+  document.querySelectorAll("[data-magnetic]").forEach((tile) => {
+    tile.addEventListener("pointermove", (event) => {
+      const rect = tile.getBoundingClientRect();
+      const x = ((event.clientX - rect.left) / rect.width - 0.5) * 5;
+      const y = ((event.clientY - rect.top) / rect.height - 0.5) * -5;
+      tile.style.transform = `perspective(700px) rotateX(${y}deg) rotateY(${x}deg) translateY(-5px)`;
+    });
+    tile.addEventListener("pointerleave", () => {
+      tile.style.transform = "";
+    });
+  });
+}
+
 function getCommands() {
   return [
     { label: t("commandPalette.commands.now"), run: () => document.getElementById("now")?.scrollIntoView({ behavior: "smooth" }) },
@@ -1777,11 +1814,13 @@ async function init() {
     renderServices();
     setupGradientBackground();
     setupHeroParallax();
+    setupPlatformMotion();
     bindEvents();
     revealObserver();
   } catch (error) {
     renderProjects();
     renderServices();
+    setupPlatformMotion();
     bindEvents();
     revealObserver();
     showToast("Loaded in safe mode.");

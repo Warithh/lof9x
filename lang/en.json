@@ -1,5 +1,7 @@
 {
   "nav": {
+    "explore": "Explore",
+    "courses": "Courses",
     "impact": "Impact",
     "now": "Now",
     "updates": "AI Updates",
@@ -33,6 +35,51 @@
       "four": "Flutter + Firebase + automation"
     }
   },
+  "explore": {
+    "eyebrow": "Your gateway to Warith's world",
+    "title": "Everything you need in one place",
+    "subtitle": "Learn, build, try, and connect with ideas designed for real life.",
+    "courses": "Courses", "coursesNote": "Learn future skills",
+    "services": "Services", "servicesNote": "Solutions built for you",
+    "faq": "Questions", "faqNote": "Clear, quick answers",
+    "contact": "Contact me", "contactNote": "Start a new idea",
+    "certificates": "Certificates", "certificatesNote": "Proof of learning",
+    "testimonials": "Student voices", "testimonialsNote": "Stories from reality",
+    "projects": "My projects", "projectsNote": "Products that work",
+    "channels": "My channels", "channelsNote": "Follow what is new"
+  },
+  "courses": {
+    "eyebrow": "Learn by doing",
+    "title": "Courses that build your future",
+    "subtitle": "Short, direct paths from programming to AI and educational systems.",
+    "details": "Explore path →",
+    "ai": { "title": "AI Makers", "description": "Understand AI and build practical solutions for study and work." },
+    "python": { "title": "Python Programming", "description": "From zero to real tools and daily workflow automation." },
+    "web": { "title": "Web Design", "description": "Turn an idea into a fast, beautiful, responsive website." },
+    "flutter": { "title": "Flutter & Dart", "description": "Build cross-platform apps with one codebase and a polished experience." },
+    "automation": { "title": "Smart Automation", "description": "Connect your tools and save time in academic and admin work." },
+    "exams": { "title": "Exam Systems", "description": "Design practice and assessment experiences that build confidence." }
+  },
+  "certificates": {
+    "eyebrow": "Proof of learning", "title": "Finish the path. Carry the impact.",
+    "subtitle": "Courses are not just videos: small projects, practice, and a record of what you built.",
+    "one": "Practical work you can show", "two": "Clear Arabic-first paths", "three": "Guidance from idea to product", "cta": "Open professional CV"
+  },
+  "testimonials": {
+    "eyebrow": "Community voice", "title": "Technology gets better when it serves people", "subtitle": "Impact is measured by what changes after launch.",
+    "one": { "quote": "A clear platform removed many steps from our daily work.", "name": "IT Division team", "role": "Al-Najaf Engineering Technical College" },
+    "two": { "quote": "Practice became closer to students and easier to share.", "name": "Platform students", "role": "Learning and assessment" },
+    "three": { "quote": "I liked that the idea became a working system, not just a presentation.", "name": "Implementation partner", "role": "Automation and EdTech" }
+  },
+  "channels": { "eyebrow": "Stay close", "title": "Open channels", "subtitle": "Updates, projects, and technical content without the noise.", "telegram": "Live updates", "github": "Code and projects", "shlon": "Tech made simple" },
+  "faq": {
+    "eyebrow": "Have a question?", "title": "Frequently asked", "subtitle": "If you cannot find what you need, send a direct message.",
+    "one": { "q": "What do you build?", "a": "Educational platforms, exam systems, automation workflows, and applied AI tools for real use." },
+    "two": { "q": "Do you work with students and colleges?", "a": "Yes. I build solutions for students, staff, and daily academic operations." },
+    "three": { "q": "Are the courses beginner-friendly?", "a": "Yes. Paths start with fundamentals and grow through small practical projects." },
+    "four": { "q": "How can I contact you?", "a": "Reach me by email, Telegram, or Instagram and I will follow up with the right details." }
+  },
+  "status": { "online": "Systems online", "build": "Warith personal build" },
   "about": {
     "title": "About Warith Al-Awadi",
     "subtitle": "University lecturer · AI solutions · Educational software",
