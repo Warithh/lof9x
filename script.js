@@ -828,7 +828,15 @@ const elements = {
   palette: document.getElementById("commandPalette"),
   paletteInput: document.getElementById("paletteInput"),
   paletteList: document.getElementById("paletteList"),
-  cmdButton: document.getElementById("cmdButton")
+  cmdButton: document.getElementById("cmdButton"),
+  assistantLauncher: document.getElementById("assistantLauncher"),
+  assistantPanel: document.getElementById("assistantPanel"),
+  assistantClose: document.getElementById("assistantClose"),
+  assistantMessages: document.getElementById("assistantMessages"),
+  assistantForm: document.getElementById("assistantForm"),
+  assistantInput: document.getElementById("assistantInput"),
+  scrollTopButton: document.getElementById("scrollTopButton"),
+  readingProgress: document.getElementById("readingProgress")
 };
 
 function escapeHtml(value) {
@@ -895,6 +903,92 @@ function showToast(message) {
   showToast.timer = setTimeout(() => {
     elements.toast.classList.remove("show");
   }, 1600);
+}
+
+function addAssistantMessage(message, role = "bot") {
+  if (!elements.assistantMessages) return;
+  const bubble = document.createElement("div");
+  bubble.className = `assistant-message ${role}`;
+  bubble.textContent = message;
+  elements.assistantMessages.appendChild(bubble);
+  elements.assistantMessages.scrollTop = elements.assistantMessages.scrollHeight;
+}
+
+function assistantAnswer(input) {
+  const value = String(input || "").trim().toLowerCase();
+  if (!value) return t("assistant.fallback");
+  if (/(دور|course|تعلم|learn|python|flutter|بايثون)/i.test(value)) {
+    document.getElementById("courses")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    return t("assistant.coursesAnswer");
+  }
+  if (/(مشروع|project|بنيت|built|منصة|platform)/i.test(value)) {
+    document.getElementById("projects")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    return t("assistant.projectsAnswer");
+  }
+  if (/(تواصل|contact|email|بريد|تيلي|telegram|github|انستا|instagram)/i.test(value)) {
+    document.getElementById("contact")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    return t("assistant.contactAnswer");
+  }
+  if (/(خدم|service|استشار|consult|أتمت|automation)/i.test(value)) {
+    document.getElementById("services")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    return t("assistant.servicesAnswer");
+  }
+  if (/(سير|cv|resume|خبر|من أنت|who)/i.test(value)) {
+    document.getElementById("about")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    return t("assistant.cvAnswer");
+  }
+  return t("assistant.fallback");
+}
+
+function openAssistant() {
+  if (!elements.assistantPanel) return;
+  elements.assistantPanel.hidden = false;
+  elements.assistantPanel.classList.add("is-open");
+  elements.assistantLauncher?.setAttribute("aria-expanded", "true");
+  if (!elements.assistantMessages?.children.length) addAssistantMessage(t("assistant.welcome"));
+  elements.assistantInput?.focus();
+}
+
+function closeAssistant() {
+  if (!elements.assistantPanel) return;
+  elements.assistantPanel.classList.remove("is-open");
+  elements.assistantPanel.hidden = true;
+  elements.assistantLauncher?.setAttribute("aria-expanded", "false");
+}
+
+function setupReadingProgress() {
+  const update = () => {
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    const progress = max > 0 ? (window.scrollY / max) * 100 : 0;
+    if (elements.readingProgress) elements.readingProgress.style.width = `${progress}%`;
+    elements.scrollTopButton?.classList.toggle("is-visible", window.scrollY > 520);
+  };
+  update();
+  window.addEventListener("scroll", update, { passive: true });
+}
+
+function setupAssistant() {
+  elements.assistantLauncher?.addEventListener("click", openAssistant);
+  elements.assistantClose?.addEventListener("click", closeAssistant);
+  elements.assistantForm?.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const value = elements.assistantInput.value.trim();
+    if (!value) return;
+    addAssistantMessage(value, "user");
+    elements.assistantInput.value = "";
+    window.setTimeout(() => addAssistantMessage(assistantAnswer(value)), 180);
+  });
+  document.querySelectorAll("[data-assistant-prompt]").forEach((button) => {
+    button.addEventListener("click", () => {
+      openAssistant();
+      const prompt = button.dataset.assistantPrompt;
+      const labels = { courses: t("assistant.quickCourses"), projects: t("assistant.quickProjects"), contact: t("assistant.quickContact") };
+      addAssistantMessage(labels[prompt] || prompt, "user");
+      window.setTimeout(() => addAssistantMessage(assistantAnswer(prompt)), 180);
+    });
+  });
+  elements.scrollTopButton?.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+  setupReadingProgress();
 }
 
 function applyTranslations() {
@@ -1816,12 +1910,14 @@ async function init() {
     setupHeroParallax();
     setupPlatformMotion();
     bindEvents();
+    setupAssistant();
     revealObserver();
   } catch (error) {
     renderProjects();
     renderServices();
     setupPlatformMotion();
     bindEvents();
+    setupAssistant();
     revealObserver();
     showToast("Loaded in safe mode.");
   }

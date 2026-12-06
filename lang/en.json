@@ -80,6 +80,23 @@
     "four": { "q": "How can I contact you?", "a": "Reach me by email, Telegram, or Instagram and I will follow up with the right details." }
   },
   "status": { "online": "Systems online", "build": "Warith personal build" },
+  "assistant": {
+    "launcher": "Warith assistant",
+    "kicker": "Local assistant · fast and private",
+    "name": "Warith's Rafiq",
+    "placeholder": "Ask about projects or courses...",
+    "quickCourses": "What are the courses?",
+    "quickProjects": "What have you built?",
+    "quickContact": "How can I contact you?",
+    "footnote": "Local answers from this site — your data is not sent.",
+    "welcome": "Hi! I am Warith's Rafiq. I can guide you to projects, courses, services, or contact options.",
+    "coursesAnswer": "Find practical paths in AI, Python, web design, Flutter, automation, and exam systems.",
+    "projectsAnswer": "Highlights include the IT Division platform, Graduate Studies system, exam platforms, AI tools desk, and real automation work.",
+    "contactAnswer": "Reach Warith by email, Telegram @lof99, GitHub Warithh, or Instagram @shlon.tech.",
+    "servicesAnswer": "I help with workflow automation, Flutter and Firebase platforms, exam systems, and educational AI consulting.",
+    "cvAnswer": "The professional CV is available from the certificates section or the profile card above.",
+    "fallback": "I can help with projects, courses, services, the CV, or contact. Try: what are the courses?"
+  },
   "about": {
     "title": "About Warith Al-Awadi",
     "subtitle": "University lecturer · AI solutions · Educational software",
