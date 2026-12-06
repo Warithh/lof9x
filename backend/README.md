@@ -33,4 +33,8 @@ window.LOF9X_API_BASE = "https://api.example.com";
 
 عند بقاء القيمة فارغة تستمر المنصة في وضعها المحلي: تقدم الرحلة في `localStorage` وطلبات المشاريع عبر البريد.
 
+## نشر سريع على Render
+
+الملف `../render.yaml` يجهّز Web Service من مجلد `backend`. بعد ربط مستودع GitHub، اختر Blueprint وأدخل قيم `ALLOWED_ORIGINS` و`ADMIN_EMAIL` و`ADMIN_PASSWORD` كمتغيرات سرية. بعد ظهور رابط `onrender.com` ضعه في `api-config.js` ثم انشر الواجهة.
+
 البيانات تحفظ في `backend/data/store.json` محلياً، ولا تُضاف إلى Git. قبل النشر الإنتاجي يُفضّل نقل التخزين إلى PostgreSQL أو Firebase وإضافة HTTPS/Reverse Proxy ومراقبة مركزية.
