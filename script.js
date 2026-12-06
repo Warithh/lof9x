@@ -2,6 +2,7 @@ const EMAIL = "warthmohamed99@gmail.com";
 const DEFAULT_LANG = "ar";
 const LANGUAGE_KEY = "lof9x_lang";
 const THEME_KEY = "lof9x_theme";
+const JOURNEY_KEY = "lof9x_journey";
 document.documentElement.classList.add("js");
 
 const fallbackI18nByLang = {
@@ -836,7 +837,12 @@ const elements = {
   assistantForm: document.getElementById("assistantForm"),
   assistantInput: document.getElementById("assistantInput"),
   scrollTopButton: document.getElementById("scrollTopButton"),
-  readingProgress: document.getElementById("readingProgress")
+  readingProgress: document.getElementById("readingProgress"),
+  journeyScore: document.getElementById("journeyScore"),
+  journeyProgress: document.getElementById("journeyProgress"),
+  journeyStatus: document.getElementById("journeyStatus"),
+  resetJourney: document.getElementById("resetJourney"),
+  startForm: document.getElementById("startForm")
 };
 
 function escapeHtml(value) {
@@ -965,6 +971,58 @@ function setupReadingProgress() {
   };
   update();
   window.addEventListener("scroll", update, { passive: true });
+}
+
+function readJourney() {
+  try {
+    return JSON.parse(localStorage.getItem(JOURNEY_KEY)) || { track: null, step: 0 };
+  } catch (error) {
+    return { track: null, step: 0 };
+  }
+}
+
+function renderJourney() {
+  const journey = readJourney();
+  const score = Math.max(0, Math.min(100, journey.step * 25));
+  if (elements.journeyScore) elements.journeyScore.textContent = `${score}%`;
+  if (elements.journeyProgress) elements.journeyProgress.style.width = `${score}%`;
+  if (elements.journeyStatus) {
+    elements.journeyStatus.textContent = journey.track
+      ? `${journey.track} · ${score}% — ${state.lang === "ar" ? "استمر، أنت تبني شيئاً حقيقياً." : "Keep going — you are building something real."}`
+      : t("journey.empty");
+  }
+  document.querySelectorAll("[data-track]").forEach((button) => {
+    button.classList.toggle("is-selected", button.dataset.track === journey.track);
+  });
+}
+
+function setupLearningJourney() {
+  document.querySelectorAll("[data-track]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const journey = readJourney();
+      const next = journey.track === button.dataset.track ? Math.min(4, journey.step + 1) : 1;
+      localStorage.setItem(JOURNEY_KEY, JSON.stringify({ track: button.dataset.track, step: next }));
+      renderJourney();
+      showToast(state.lang === "ar" ? "تم حفظ رحلتك على هذا الجهاز" : "Your journey is saved on this device");
+    });
+  });
+  elements.resetJourney?.addEventListener("click", () => {
+    localStorage.removeItem(JOURNEY_KEY);
+    renderJourney();
+  });
+  renderJourney();
+}
+
+function setupStartForm() {
+  elements.startForm?.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const data = Object.fromEntries(new FormData(elements.startForm).entries());
+    localStorage.setItem("lof9x_last_inquiry", JSON.stringify({ ...data, createdAt: new Date().toISOString() }));
+    const subject = encodeURIComponent(`lof9x · ${data.need || "New inquiry"}`);
+    const body = encodeURIComponent(`Name: ${data.name}\nEmail: ${data.email}\nNeed: ${data.need}\n\n${data.message || ""}`);
+    showToast(state.lang === "ar" ? "تم حفظ الطلب، سيتم فتح البريد الآن" : "Saved — opening your email now");
+    window.setTimeout(() => { window.location.href = `mailto:${EMAIL}?subject=${subject}&body=${body}`; }, 350);
+  });
 }
 
 function setupAssistant() {
@@ -1850,6 +1908,7 @@ async function toggleLanguage(forceLang) {
   renderProjects();
   renderServices();
   renderBlogCards();
+  renderJourney();
 }
 
 function bindEvents() {
@@ -1911,6 +1970,8 @@ async function init() {
     setupPlatformMotion();
     bindEvents();
     setupAssistant();
+    setupLearningJourney();
+    setupStartForm();
     revealObserver();
   } catch (error) {
     renderProjects();
@@ -1918,6 +1979,8 @@ async function init() {
     setupPlatformMotion();
     bindEvents();
     setupAssistant();
+    setupLearningJourney();
+    setupStartForm();
     revealObserver();
     showToast("Loaded in safe mode.");
   }

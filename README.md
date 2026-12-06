@@ -16,6 +16,8 @@ AI updates feed: [feed.xml](https://warithh.github.io/lof9x/feed.xml) — regene
 - A curated directory of AI tools
 - Dated AI releases with links to the original announcements
 - Professional CV, bilingual (Arabic and English)
+- Local learning journey with saved progress
+- Private on-page assistant, project inquiry flow, and PWA shell
 
 ## Accounts
 
