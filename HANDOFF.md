@@ -2,6 +2,12 @@
 
 الحالة المشتركة بين Claude وCodex وCursor. حدّثه بعد كل مهمة.
 
+## آخر عمل: Codex، 2026-12-06 (تجهيز النشر وإصلاح الوضع المحلي)
+
+- أضيف `render.yaml` لنشر `backend` كـRender Web Service مع health check ومتغيرات سرية، ورفعت الإعداد والكود إلى `origin/main`.
+- أصلحت fallback الترجمة في `script.js`: عند فتح `index.html` مباشرة من `file://` تظهر النصوص العربية/الإنجليزية الجديدة بدلاً من مفاتيح مثل `courses.title`.
+- فحصت Render كخيار نشر مجاني للتجربة؛ النشر الخارجي لم يكتمل لأن جهاز العمل لا يملك جلسة Render أو CLI/API token.
+
 ## آخر عمل: Codex، 2026-12-06 (بدء Backend حقيقي)
 
 - أضيف `backend/` بخادم Node.js بلا اعتماديات خارجية: health، courses، register/login/logout، جلسات Bearer، `/api/me`، حفظ رحلة المتعلم، استقبال inquiries، وقائمة inquiries للمشرف.
