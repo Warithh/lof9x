@@ -1909,6 +1909,36 @@ function setupPlatformMotion() {
     }
   }, { passive: true });
 
+  const nav = document.getElementById("primaryNavigation");
+  const navToggle = document.getElementById("mobileNavToggle");
+  const closeNav = () => {
+    nav?.classList.remove("is-open");
+    navToggle?.setAttribute("aria-expanded", "false");
+  };
+  navToggle?.addEventListener("click", () => {
+    const isOpen = nav?.classList.toggle("is-open") || false;
+    navToggle.setAttribute("aria-expanded", String(isOpen));
+  });
+  nav?.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeNav));
+
+  if ("IntersectionObserver" in window && nav) {
+    const sectionObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        nav.querySelectorAll("a").forEach((link) => {
+          const active = link.hash === `#${entry.target.id}`;
+          link.classList.toggle("active", active);
+          if (active) link.setAttribute("aria-current", "location");
+          else link.removeAttribute("aria-current");
+        });
+      });
+    }, { rootMargin: "-25% 0px -65% 0px" });
+    nav.querySelectorAll("a[href^='#']").forEach((link) => {
+      const section = document.querySelector(link.hash);
+      if (section) sectionObserver.observe(section);
+    });
+  }
+
   document.querySelectorAll("[data-magnetic]").forEach((tile) => {
     tile.addEventListener("pointermove", (event) => {
       const rect = tile.getBoundingClientRect();
