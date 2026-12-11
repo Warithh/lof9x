@@ -38,6 +38,32 @@ html {
   scroll-behavior: smooth;
 }
 
+.profile-header { position: sticky; top: 1rem; z-index: 20; width: min(1200px, calc(100% - 2rem)); margin: 1rem auto 0; }
+.profile-page { padding-bottom: 3rem; }
+.profile-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, 340px); align-items: center; gap: clamp(2rem, 7vw, 6rem); min-height: 55vh; }
+.profile-copy h1 { max-width: 18ch; font-size: clamp(2.4rem, 6vw, 5rem); line-height: 1.16; }
+.profile-copy h1 span { display: block; margin-top: .3em; color: var(--accent); font-size: .58em; }
+.profile-photo { display: block; width: min(100%, 320px); aspect-ratio: 1; object-fit: cover; border: 1px solid var(--line-strong); border-radius: 32px; box-shadow: 0 24px 80px rgba(0,0,0,.28); }
+.profile-section { padding-top: clamp(3rem, 7vw, 6rem); }
+.profile-work-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.profile-work-card { display: flex; flex-direction: column; gap: .8rem; min-height: 260px; padding: 1.4rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.profile-work-card h3 { margin: .2rem 0 0; }
+.profile-work-card p, .profile-note { color: var(--muted); line-height: 1.85; }
+.profile-work-card a { width: fit-content; color: var(--accent); text-decoration: none; }
+.profile-work-card a:hover { text-decoration: underline; }
+.profile-more { margin-top: 1.25rem; }
+.profile-tags { display: flex; flex-wrap: wrap; gap: .7rem; }
+.profile-tags span { padding: .65rem 1rem; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); }
+.profile-note { margin: 1.5rem 0; }
+.profile-footer { padding: 2rem 1rem; color: var(--muted); text-align: center; }
+.profile-footer a { color: var(--accent); }
+@media (max-width: 760px) {
+  .profile-header { position: relative; top: auto; }
+  .profile-hero { grid-template-columns: 1fr; min-height: 0; padding-top: 4rem; }
+  .profile-photo { grid-row: 1; width: min(68vw, 260px); }
+  .profile-work-grid { grid-template-columns: 1fr; }
+}
+
 html,
 body {
   margin: 0;

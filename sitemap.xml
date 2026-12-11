@@ -1,57 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://warithh.github.io/lof9x/</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://warithh.github.io/lof9x/cases/</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://warithh.github.io/lof9x/cases/view.html?id=it-division</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://warithh.github.io/lof9x/cases/view.html?id=graduate-studies</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://warithh.github.io/lof9x/cases/view.html?id=exam-platforms</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://warithh.github.io/lof9x/cv.html</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://warithh.github.io/lof9x/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://warithh.github.io/lof9x/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://warithh.github.io/lof9x/en/" />
   </url>
   <url>
     <loc>https://warithh.github.io/lof9x/en/</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://warithh.github.io/lof9x/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://warithh.github.io/lof9x/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://warithh.github.io/lof9x/en/" />
   </url>
   <url>
-    <loc>https://warithh.github.io/lof9x/blog/november-2026-models.html</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://warithh.github.io/lof9x/profile.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://warithh.github.io/lof9x/profile.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://warithh.github.io/lof9x/en/profile.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://warithh.github.io/lof9x/en/profile.html" />
   </url>
   <url>
-    <loc>https://warithh.github.io/lof9x/feed.xml</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
+    <loc>https://warithh.github.io/lof9x/en/profile.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://warithh.github.io/lof9x/profile.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://warithh.github.io/lof9x/en/profile.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://warithh.github.io/lof9x/en/profile.html" />
   </url>
+  <url><loc>https://warithh.github.io/lof9x/cases/</loc></url>
+  <url><loc>https://warithh.github.io/lof9x/cv.html</loc></url>
+  <url><loc>https://warithh.github.io/lof9x/blog/decision-vs-review.html</loc></url>
+  <url><loc>https://warithh.github.io/lof9x/blog/november-2026-models.html</loc></url>
 </urlset>
