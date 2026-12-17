@@ -3,8 +3,11 @@
 > Public profile of Warith Al-Awadi (وارث محمد العوادي), university lecturer and AI solutions engineer. The site is bilingual: Arabic and English.
 
 Site: https://warithh.github.io/lof9x/
-English: https://warithh.github.io/lof9x/?lang=en
-Arabic: https://warithh.github.io/lof9x/?lang=ar
+Arabic home: https://warithh.github.io/lof9x/
+English home: https://warithh.github.io/lof9x/en/
+Profile: https://warithh.github.io/lof9x/profile.html (Arabic), https://warithh.github.io/lof9x/en/profile.html (English)
+AI tools and updates hub: https://warithh.github.io/lof9x/hub.html
+LinkedIn: https://www.linkedin.com/in/%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D8%AF%D9%8A-835836319
 CV: https://warithh.github.io/lof9x/cv.html
 GitHub: https://github.com/Warithh
 

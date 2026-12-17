@@ -1,15 +1,17 @@
 {
-  "name": "lof9x — Warith Al-Awadi",
-  "short_name": "lof9x",
-  "description": "Applied AI, educational systems, courses, and real projects by Warith Al-Awadi.",
+  "name": "Warith Al-Awadi — وارث العوادي",
+  "short_name": "Warith",
+  "description": "Warith Al-Awadi (وارث محمد العوادي): AI engineer and university lecturer in Najaf, Iraq.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#071014",
-  "theme_color": "#071014",
+  "background_color": "#06080f",
+  "theme_color": "#06080f",
   "dir": "rtl",
   "lang": "ar",
   "icons": [
-    { "src": "./assets/profile-placeholder.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+    { "src": "./assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./assets/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./assets/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
   ]
 }
