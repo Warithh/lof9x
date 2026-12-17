@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://warithh.github.io/lof9x/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://warithh.github.io/lof9x/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://warithh.github.io/lof9x/en/" />
@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://warithh.github.io/lof9x/en/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ar" href="https://warithh.github.io/lof9x/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://warithh.github.io/lof9x/en/" />
@@ -33,6 +33,25 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://warithh.github.io/lof9x/profile.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://warithh.github.io/lof9x/en/profile.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://warithh.github.io/lof9x/en/profile.html" />
+  </url>
+  <url>
+    <loc>https://warithh.github.io/lof9x/projects.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://warithh.github.io/lof9x/projects.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://warithh.github.io/lof9x/en/projects.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://warithh.github.io/lof9x/projects.html" />
+    <image:image><image:loc>https://warithh.github.io/lof9x/assets/p/it-attendance.webp</image:loc></image:image>
+    <image:image><image:loc>https://warithh.github.io/lof9x/assets/p/it-quiz.webp</image:loc></image:image>
+    <image:image><image:loc>https://warithh.github.io/lof9x/assets/p/rafiq.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://warithh.github.io/lof9x/en/projects.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://warithh.github.io/lof9x/projects.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://warithh.github.io/lof9x/en/projects.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://warithh.github.io/lof9x/projects.html" />
   </url>
   <url><loc>https://warithh.github.io/lof9x/hub.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://warithh.github.io/lof9x/cases/</loc></url>
