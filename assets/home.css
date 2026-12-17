@@ -460,3 +460,15 @@ footer { border-top: 1px solid var(--line); padding: 56px 0 40px; position: rela
   *, *::before, *::after { animation-duration: .001s !important; animation-iteration-count: 1 !important; transition-duration: .001s !important; scroll-behavior: auto !important; }
   .rv { opacity: 1; transform: none; }
 }
+
+/* v2: link to all projects */
+.work-media { display: block; }
+.work h3 small { display: block; font-size: 14px; margin-top: 2px; }
+.work.wide-all { grid-column: span 4; display: flex; background: linear-gradient(135deg, color-mix(in srgb, var(--gold) 14%, transparent), transparent 60%), var(--surface); }
+.all-proj { padding: 34px; display: flex; flex-direction: column; justify-content: center; gap: 14px; width: 100%; }
+.all-proj b { font-size: clamp(64px, 8vw, 110px); line-height: .9; font-weight: 800; color: var(--gold); letter-spacing: -.04em; }
+.all-proj span { color: var(--ink-2); font-size: 17px; max-width: 34ch; }
+.all-proj em { font-style: normal; font-weight: 700; display: inline-flex; gap: 10px; align-items: center; }
+.all-proj em svg { width: 18px; height: 18px; }
+@media (max-width: 1080px) { .work.wide-all { grid-column: span 3; } }
+@media (max-width: 620px) { .work.wide-all { grid-column: 1 / -1; } }

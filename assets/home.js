@@ -13,7 +13,7 @@
     ar: {
       copied: "نُسخ البريد ✓", dark: "داكن", light: "فاتح", search: "اكتب أمرًا أو قسمًا…",
       cmds: [
-        ["work", "الأعمال المختارة", "#work"], ["expertise", "مجالات الخبرة", "#expertise"],
+        ["work", "الأعمال المختارة", "#work"], ["projects", "كل المشاريع (19)", "./projects.html"], ["ideas", "مختبر الأفكار", "./projects.html#ideas"], ["expertise", "مجالات الخبرة", "#expertise"],
         ["process", "طريقة العمل", "#process"], ["about", "عن وارث", "#about"],
         ["writing", "الكتابات والتحديثات", "#writing"], ["contact", "تواصل", "#contact"],
         ["copy", "نسخ البريد الإلكتروني", "copy"], ["theme", "تبديل الوضع الفاتح/الداكن", "theme"],
@@ -26,7 +26,7 @@
     en: {
       copied: "Email copied ✓", dark: "Dark", light: "Light", search: "Type a command or section…",
       cmds: [
-        ["work", "Selected work", "#work"], ["expertise", "Expertise", "#expertise"],
+        ["work", "Selected work", "#work"], ["projects", "All projects (19)", "./projects.html"], ["ideas", "Ideas lab", "./projects.html#ideas"], ["expertise", "Expertise", "#expertise"],
         ["process", "How I work", "#process"], ["about", "About Warith", "#about"],
         ["writing", "Writing & updates", "#writing"], ["contact", "Contact", "#contact"],
         ["copy", "Copy email address", "copy"], ["theme", "Toggle light / dark", "theme"],
@@ -146,7 +146,7 @@
     const act = c[2];
     if (act === "copy") return copyEmail();
     if (act === "theme") return toggleTheme();
-    if (act.startsWith("#")) { const t = $(act); t && t.scrollIntoView({ behavior: reduce ? "auto" : "smooth" }); return; }
+    if (act.startsWith("#")) { const t = $(act); if (t) { t.scrollIntoView({ behavior: reduce ? "auto" : "smooth" }); return; } location.href = "./" + act; return; }
     if (act.startsWith("http")) window.open(act, "_blank", "noopener"); else location.href = act;
   };
   const render = () => {
