@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مركز lof9x — أدوات وتحديثات الذكاء الاصطناعي | وارث العوادي</title>
+  <meta name="description" content="Warith Al-Awadi (وارث محمد العوادي) — university lecturer and AI engineer. Bilingual hub for applied AI tools, exam platforms, and college systems.">
+  <meta name="author" content="Warith Al-Awadi">
+  <meta name="theme-color" content="#07111a">
+  <meta property="og:title" content="وارث محمد العوادي | Warith Al-Awadi — lof9x">
+  <meta property="og:description" content="Applied AI, exam platforms, and college systems by Warith Al-Awadi. Arabic and English.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_IQ">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://warithh.github.io/lof9x/hub.html">
+  <meta property="og:image" content="https://warithh.github.io/lof9x/assets/og/og-ar.png">
+  <meta property="og:site_name" content="lof9x">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="وارث محمد العوادي | Warith Al-Awadi — lof9x">
+  <meta name="twitter:description" content="Applied AI, exam platforms, and college systems. Arabic and English.">
+  <link rel="canonical" href="https://warithh.github.io/lof9x/hub.html">
+  <link rel="alternate" type="application/rss+xml" title="Warith Al-Awadi — AI updates" href="https://warithh.github.io/lof9x/feed.xml">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="./sitemap.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css?v=8">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <meta name="application-name" content="lof9x — Warith Al-Awadi">
+</head>
+<body>
+  <div id="introCurtain" class="intro-curtain" aria-hidden="true">
+    <div class="intro-mark"><span>9x</span><i></i></div>
+    <p>WARITH / SYSTEMS</p>
+  </div>
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
+  <div class="noise"></div>
+  <div id="cursorGlow" aria-hidden="true"></div>
+
+  <header class="site-header glass reveal">
+    <a href="./" class="brand" aria-label="lof9x — Warith Al-Awadi">
+      <span class="brand-mark">9x</span>
+      <span class="brand-text">
+        <span>lof9x</span>
+        <small data-i18n="brand.personalTag">Personal</small>
+      </span>
+    </a>
+
+    <nav id="primaryNavigation" class="nav-links">
+      <a href="#explore" data-i18n="nav.explore"></a>
+      <a href="#projects" data-i18n="nav.projects"></a>
+      <a href="#courses" data-i18n="nav.courses"></a>
+      <a href="#journey" data-i18n="journey.title"></a>
+      <a href="#tools" data-i18n="nav.tools"></a>
+      <a href="#about" data-i18n="about.title"></a>
+      <a href="#contact" data-i18n="nav.contact"></a>
+    </nav>
+
+    <div class="nav-actions">
+      <button id="mobileNavToggle" class="btn btn-ghost mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="primaryNavigation" aria-label="Open navigation">☰</button>
+      <button id="accountButton" class="btn btn-ghost" data-i18n="nav.account"></button>
+      <button id="cmdButton" class="btn btn-ghost" data-i18n="nav.commandPalette"></button>
+      <button id="themeToggle" class="btn btn-ghost" data-i18n="nav.theme"></button>
+      <button id="langToggle" class="btn btn-glass" aria-label="Toggle language">EN</button>
+    </div>
+  </header>
+
+  <main class="container" id="home">
+    <section class="hero reveal">
+      <div class="hero-plane" aria-hidden="true"></div>
+      <div class="hero-grid">
+        <div class="hero-main">
+        <p class="hero-brand">lof9x</p>
+        <p class="eyebrow" data-i18n="hero.eyebrow"></p>
+        <h1 data-i18n="hero.title"></h1>
+        <p class="hero-sub" data-i18n="hero.subtitle"></p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary" data-i18n="hero.ctaProjects"></a>
+          <a href="#updates" class="btn btn-ghost" data-i18n="hero.ctaUpdates"></a>
+        </div>
+        <div class="hero-trust-row">
+          <span><i class="signal-dot"></i><span data-i18n="hero.availability"></span></span>
+          <span class="hero-trust-divider"></span>
+          <span data-i18n="hero.location"></span>
+        </div>
+        </div>
+        <aside class="hero-profile glass">
+          <div class="hero-profile-top">
+            <div class="hero-avatar-wrap">
+              <div class="avatar-ring"></div>
+              <img src="./assets/profile.jpg" alt="Warith Al-Awadi" class="hero-avatar" onerror="this.onerror=null;this.src='./assets/profile-placeholder.svg';">
+              <span class="avatar-status" aria-label="Online"></span>
+            </div>
+            <div>
+              <p class="profile-label" data-i18n="hero.profileLabel"></p>
+              <h2>وارث العوادي</h2>
+              <p class="profile-role" data-i18n="hero.profileRole"></p>
+            </div>
+          </div>
+          <p class="profile-note" data-i18n="hero.profileNote"></p>
+          <div class="hero-metrics">
+            <div><strong>06+</strong><span data-i18n="hero.projectsMetric"></span></div>
+            <div><strong>03</strong><span data-i18n="hero.domainsMetric"></span></div>
+            <div><strong>AR↔EN</strong><span data-i18n="hero.languageMetric"></span></div>
+          </div>
+          <div class="hero-stack" aria-label="Technology stack">
+            <span>Flutter</span><span>Firebase</span><span>AI</span><span>Web</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="explore" class="platform-section reveal">
+      <div class="platform-section-head">
+        <div>
+          <p class="eyebrow" data-i18n="explore.eyebrow"></p>
+          <h2 data-i18n="explore.title"></h2>
+        </div>
+        <p data-i18n="explore.subtitle"></p>
+      </div>
+      <div class="explore-grid">
+        <a class="explore-tile tile-primary magnetic" data-magnetic href="#courses"><span class="tile-icon">✦</span><strong data-i18n="explore.courses"></strong><small data-i18n="explore.coursesNote"></small><b>↗</b></a>
+        <a class="explore-tile magnetic" data-magnetic href="#services"><span class="tile-icon">⌘</span><strong data-i18n="explore.services"></strong><small data-i18n="explore.servicesNote"></small><b>↗</b></a>
+        <a class="explore-tile magnetic" data-magnetic href="#faq"><span class="tile-icon">?</span><strong data-i18n="explore.faq"></strong><small data-i18n="explore.faqNote"></small><b>↗</b></a>
+        <a class="explore-tile magnetic" data-magnetic href="#contact"><span class="tile-icon">◎</span><strong data-i18n="explore.contact"></strong><small data-i18n="explore.contactNote"></small><b>↗</b></a>
+        <a class="explore-tile magnetic" data-magnetic href="#certificates"><span class="tile-icon">◇</span><strong data-i18n="explore.certificates"></strong><small data-i18n="explore.certificatesNote"></small><b>↗</b></a>
+        <a class="explore-tile magnetic" data-magnetic href="#testimonials"><span class="tile-icon">★</span><strong data-i18n="explore.testimonials"></strong><small data-i18n="explore.testimonialsNote"></small><b>↗</b></a>
+        <a class="explore-tile magnetic" data-magnetic href="#projects"><span class="tile-icon">⌁</span><strong data-i18n="explore.projects"></strong><small data-i18n="explore.projectsNote"></small><b>↗</b></a>
+        <a class="explore-tile magnetic" data-magnetic href="#channels"><span class="tile-icon">◉</span><strong data-i18n="explore.channels"></strong><small data-i18n="explore.channelsNote"></small><b>↗</b></a>
+      </div>
+    </section>
+
+    <section id="courses" class="platform-section reveal">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="courses.eyebrow"></p>
+        <h2 data-i18n="courses.title"></h2>
+        <p data-i18n="courses.subtitle"></p>
+      </div>
+      <div class="courses-grid">
+        <article class="course-card course-featured magnetic" data-magnetic><div class="course-number">01</div><span class="course-icon">⌘</span><h3 data-i18n="courses.ai.title"></h3><p data-i18n="courses.ai.description"></p><a href="#tools" data-i18n="courses.details"></a></article>
+        <article class="course-card magnetic" data-magnetic><div class="course-number">02</div><span class="course-icon">{ }</span><h3 data-i18n="courses.python.title"></h3><p data-i18n="courses.python.description"></p><a href="#projects" data-i18n="courses.details"></a></article>
+        <article class="course-card magnetic" data-magnetic><div class="course-number">03</div><span class="course-icon">⌗</span><h3 data-i18n="courses.web.title"></h3><p data-i18n="courses.web.description"></p><a href="#projects" data-i18n="courses.details"></a></article>
+        <article class="course-card magnetic" data-magnetic><div class="course-number">04</div><span class="course-icon">▣</span><h3 data-i18n="courses.flutter.title"></h3><p data-i18n="courses.flutter.description"></p><a href="#projects" data-i18n="courses.details"></a></article>
+        <article class="course-card magnetic" data-magnetic><div class="course-number">05</div><span class="course-icon">◌</span><h3 data-i18n="courses.automation.title"></h3><p data-i18n="courses.automation.description"></p><a href="#services" data-i18n="courses.details"></a></article>
+        <article class="course-card magnetic" data-magnetic><div class="course-number">06</div><span class="course-icon">⌁</span><h3 data-i18n="courses.exams.title"></h3><p data-i18n="courses.exams.description"></p><a href="#projects" data-i18n="courses.details"></a></article>
+      </div>
+    </section>
+
+    <section id="certificates" class="platform-section reveal split-feature">
+      <div class="certificate-art"><div class="certificate-seal">9x</div><span>WARITH<br>AL-AWADI</span></div>
+      <div class="split-feature-content"><p class="eyebrow" data-i18n="certificates.eyebrow"></p><h2 data-i18n="certificates.title"></h2><p data-i18n="certificates.subtitle"></p><div class="certificate-list"><span>✓ <b data-i18n="certificates.one"></b></span><span>✓ <b data-i18n="certificates.two"></b></span><span>✓ <b data-i18n="certificates.three"></b></span></div><a class="btn btn-primary" href="./cv.html" data-i18n="certificates.cta"></a></div>
+    </section>
+
+    <section id="journey" class="platform-section reveal">
+      <div class="section-head"><p class="eyebrow" data-i18n="journey.eyebrow"></p><h2 data-i18n="journey.title"></h2><p data-i18n="journey.subtitle"></p></div>
+      <div class="journey-layout">
+        <article class="journey-dashboard glass">
+          <div class="journey-dashboard-head"><div><span class="assistant-kicker" data-i18n="journey.guest"></span><h3 data-i18n="journey.dashboardTitle"></h3></div><span class="journey-score" id="journeyScore">0%</span></div>
+          <div class="journey-progress"><span id="journeyProgress"></span></div>
+          <p class="journey-status" id="journeyStatus" data-i18n="journey.empty"></p>
+          <div class="journey-track-list"><button type="button" data-track="ai"><span>✦</span><b data-i18n="journey.trackAi"></b><small data-i18n="journey.trackAiNote"></small></button><button type="button" data-track="web"><span>⌗</span><b data-i18n="journey.trackWeb"></b><small data-i18n="journey.trackWebNote"></small></button><button type="button" data-track="systems"><span>▣</span><b data-i18n="journey.trackSystems"></b><small data-i18n="journey.trackSystemsNote"></small></button></div>
+          <button type="button" id="resetJourney" class="btn btn-ghost journey-reset" data-i18n="journey.reset"></button>
+        </article>
+        <div class="roadmap"><div class="roadmap-line"></div><article><span>01</span><div><b data-i18n="journey.stepOne"></b><p data-i18n="journey.stepOneNote"></p></div></article><article><span>02</span><div><b data-i18n="journey.stepTwo"></b><p data-i18n="journey.stepTwoNote"></p></div></article><article><span>03</span><div><b data-i18n="journey.stepThree"></b><p data-i18n="journey.stepThreeNote"></p></div></article><article><span>04</span><div><b data-i18n="journey.stepFour"></b><p data-i18n="journey.stepFourNote"></p></div></article></div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="platform-section reveal">
+      <div class="section-head"><p class="eyebrow" data-i18n="testimonials.eyebrow"></p><h2 data-i18n="testimonials.title"></h2><p data-i18n="testimonials.subtitle"></p></div>
+      <div class="testimonial-grid"><article class="testimonial-card"><span class="quote-mark">“</span><p data-i18n="testimonials.one.quote"></p><strong data-i18n="testimonials.one.name"></strong><small data-i18n="testimonials.one.role"></small></article><article class="testimonial-card"><span class="quote-mark">“</span><p data-i18n="testimonials.two.quote"></p><strong data-i18n="testimonials.two.name"></strong><small data-i18n="testimonials.two.role"></small></article><article class="testimonial-card"><span class="quote-mark">“</span><p data-i18n="testimonials.three.quote"></p><strong data-i18n="testimonials.three.name"></strong><small data-i18n="testimonials.three.role"></small></article></div>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <div class="section-head">
+        <h2 data-i18n="projects.title"></h2>
+        <p data-i18n="projects.subtitle"></p>
+      </div>
+      <div id="projectsGrid" class="projects-board"></div>
+    </section>
+
+    <section id="impact" class="section reveal">
+      <div class="section-head">
+        <h2 data-i18n="impact.title"></h2>
+        <p data-i18n="impact.subtitle"></p>
+      </div>
+      <div id="impactGrid" class="grid grid-3"></div>
+      <div class="hero-actions" style="margin-top:1rem">
+        <a class="btn btn-ghost" href="./cases/index.html" data-i18n="impact.allCases"></a>
+      </div>
+    </section>
+
+    <section class="section reveal" id="about">
+      <div class="about-card glass">
+        <div class="about-media">
+          <img
+            src="./assets/profile.jpg"
+            alt="Warith Al-Awadi"
+            width="900"
+            height="1200"
+            decoding="async"
+            fetchpriority="high"
+            onerror="this.onerror=null;this.src='./assets/profile-placeholder.svg';"
+          >
+        </div>
+        <div class="about-content">
+          <div class="section-head">
+            <h2 data-i18n="about.title"></h2>
+            <p data-i18n="about.subtitle"></p>
+          </div>
+          <p class="about-bio" data-i18n="about.bio"></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="./cv.html" data-i18n="about.cvButton"></a>
+            <a class="btn btn-ghost" href="./profile.html">الملف المهني</a>
+            <a class="btn btn-ghost" href="https://github.com/Warithh" target="_blank" rel="noopener">GitHub</a>
+          </div>
+          <div class="meta">
+            <span class="tag" data-i18n="about.tags.aiEngineering"></span>
+            <span class="tag" data-i18n="about.tags.automation"></span>
+            <span class="tag" data-i18n="about.tags.software"></span>
+            <span class="tag" data-i18n="about.tags.energy"></span>
+          </div>
+          <div class="about-stats">
+            <div class="card">
+              <h3 data-i18n="about.stats.focusValue"></h3>
+              <p data-i18n="about.stats.focusLabel"></p>
+            </div>
+            <div class="card">
+              <h3 data-i18n="about.stats.audienceValue"></h3>
+              <p data-i18n="about.stats.audienceLabel"></p>
+            </div>
+            <div class="card">
+              <h3 data-i18n="about.stats.missionValue"></h3>
+              <p data-i18n="about.stats.missionLabel"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="now" class="section reveal">
+      <div class="section-head">
+        <h2 data-i18n="now.title"></h2>
+        <p data-i18n="now.subtitle"></p>
+      </div>
+      <p id="nowWeek" class="eyebrow" style="margin-bottom:1rem"></p>
+      <div id="nowGrid" class="grid grid-3"></div>
+      <div class="hero-actions" style="margin-top:1rem">
+        <a class="btn btn-ghost" href="./blog/decision-vs-review.html" data-i18n="now.collegeNote"></a>
+      </div>
+    </section>
+
+    <section id="updates" class="section reveal">
+      <div class="section-head">
+        <h2 data-i18n="updates.title"></h2>
+        <p data-i18n="updates.subtitle"></p>
+      </div>
+      <div id="updatesGrid" class="grid grid-3"></div>
+    </section>
+
+    <section id="tools" class="section">
+      <div class="section-head">
+        <h2 data-i18n="tools.title"></h2>
+        <p data-i18n="tools.subtitle"></p>
+      </div>
+      <div class="toolbar glass">
+        <input id="toolSearch" type="search" data-i18n-placeholder="tools.searchPlaceholder" autocomplete="off">
+        <div class="tools-controls">
+          <label for="toolSort" data-i18n="tools.sortLabel"></label>
+          <select id="toolSort" aria-label="Tool sort">
+            <option value="relevance" data-i18n="tools.sortRelevance"></option>
+            <option value="popular" data-i18n="tools.sortPopular"></option>
+            <option value="newest" data-i18n="tools.sortNewest"></option>
+            <option value="name" data-i18n="tools.sortName"></option>
+          </select>
+        </div>
+        <div id="toolCategories" class="category-chips"></div>
+        <div id="toolBadges" class="category-chips"></div>
+      </div>
+      <div id="toolsGrid" class="grid grid-3"></div>
+      <div class="hero-actions" style="margin-top:1rem;justify-content:center">
+        <button id="toolsShowMore" class="btn btn-ghost" type="button" hidden></button>
+      </div>
+    </section>
+
+    <section id="services" class="section reveal">
+      <div class="section-head">
+        <h2 data-i18n="services.title"></h2>
+        <p data-i18n="services.subtitle"></p>
+      </div>
+      <div id="servicesGrid" class="grid grid-3"></div>
+    </section>
+
+    <section id="start" class="platform-section reveal start-section">
+      <div class="start-copy"><p class="eyebrow" data-i18n="start.eyebrow"></p><h2 data-i18n="start.title"></h2><p data-i18n="start.subtitle"></p><div class="start-proof"><span>01</span><span>02</span><span>03</span><small data-i18n="start.proof"></small></div></div>
+      <form id="startForm" class="start-form glass"><label><span data-i18n="start.name"></span><input name="name" required autocomplete="name" data-i18n-placeholder="start.namePlaceholder"></label><label><span data-i18n="start.email"></span><input name="email" type="email" required autocomplete="email" data-i18n-placeholder="start.emailPlaceholder"></label><label><span data-i18n="start.need"></span><select name="need"><option value="platform" data-i18n="start.optionPlatform"></option><option value="automation" data-i18n="start.optionAutomation"></option><option value="course" data-i18n="start.optionCourse"></option><option value="consulting" data-i18n="start.optionConsulting"></option></select></label><label><span data-i18n="start.message"></span><textarea name="message" rows="3" data-i18n-placeholder="start.messagePlaceholder"></textarea></label><button class="btn btn-primary" type="submit" data-i18n="start.submit"></button><p class="form-note" data-i18n="start.note"></p></form>
+    </section>
+
+    <section id="channels" class="platform-section reveal">
+      <div class="section-head"><p class="eyebrow" data-i18n="channels.eyebrow"></p><h2 data-i18n="channels.title"></h2><p data-i18n="channels.subtitle"></p></div>
+      <div class="channels-grid"><a class="channel-card channel-telegram" href="https://t.me/lof99" target="_blank" rel="noopener"><span>↗</span><b>Telegram</b><small>@lof99 · <span data-i18n="channels.telegram"></span></small></a><a class="channel-card channel-github" href="https://github.com/Warithh" target="_blank" rel="noopener"><span>↗</span><b>GitHub</b><small>Warithh · <span data-i18n="channels.github"></span></small></a><a class="channel-card channel-shlon" href="https://www.instagram.com/shlon.tech" target="_blank" rel="noopener"><span>↗</span><b>shlon.tech</b><small>@shlon.tech · <span data-i18n="channels.shlon"></span></small></a></div>
+    </section>
+
+    <section id="faq" class="platform-section reveal">
+      <div class="section-head"><p class="eyebrow" data-i18n="faq.eyebrow"></p><h2 data-i18n="faq.title"></h2><p data-i18n="faq.subtitle"></p></div>
+      <div class="faq-list"><details><summary data-i18n="faq.one.q"></summary><p data-i18n="faq.one.a"></p></details><details><summary data-i18n="faq.two.q"></summary><p data-i18n="faq.two.a"></p></details><details><summary data-i18n="faq.three.q"></summary><p data-i18n="faq.three.a"></p></details><details><summary data-i18n="faq.four.q"></summary><p data-i18n="faq.four.a"></p></details></div>
+    </section>
+
+    <section id="blog" class="section reveal">
+      <div class="section-head">
+        <h2 data-i18n="blog.title"></h2>
+        <p data-i18n="blog.subtitle"></p>
+      </div>
+      <div id="blogGrid" class="grid grid-2"></div>
+      <article id="blogViewer" class="blog-viewer glass hidden">
+        <button id="closePost" class="btn btn-ghost" data-i18n="blog.close"></button>
+        <div id="blogContent"></div>
+      </article>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <div class="section-head">
+        <h2 data-i18n="contact.title"></h2>
+        <p data-i18n="contact.subtitle"></p>
+      </div>
+      <div class="contact-grid contact-grid-3">
+        <div class="glass contact-card">
+          <h3 data-i18n="contact.emailTitle"></h3>
+          <p class="contact-email" id="emailText">warthmohamed99@gmail.com</p>
+          <button id="copyEmail" class="btn btn-primary" data-i18n="contact.copyEmail"></button>
+        </div>
+        <div class="glass contact-card">
+          <p class="account-kicker" data-i18n="contact.personalLabel"></p>
+          <h3>lof9x</h3>
+          <p class="account-note" data-i18n="contact.personalNote"></p>
+          <div class="socials">
+            <a href="https://instagram.com/lof9x" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://t.me/lof99" target="_blank" rel="noopener">Telegram</a>
+            <a href="https://github.com/Warithh" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D8%AF%D9%8A-835836319" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+        <div class="glass contact-card">
+          <p class="account-kicker" data-i18n="contact.eduLabel"></p>
+          <h3>shlon.tech</h3>
+          <p class="account-note" data-i18n="contact.eduNote"></p>
+          <div class="socials">
+            <a href="https://www.instagram.com/shlon.tech" target="_blank" rel="noopener">Instagram · shlon.tech</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>© <span id="year"></span> Warith Al-Awadi · <span data-i18n="footer.accounts"></span></p>
+    <p><a href="./en/">English page</a> · <a href="./blog/november-2026-models.html">November note</a> · <a href="./feed.xml">RSS</a></p>
+    <p id="lastBuild"></p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+  <button id="scrollTopButton" class="scroll-top-button" type="button" aria-label="Back to top">↑</button>
+  <button id="assistantLauncher" class="assistant-launcher" type="button" aria-controls="assistantPanel" aria-expanded="false">
+    <span class="assistant-orb">✦</span><span data-i18n="assistant.launcher">مساعد وارث</span><i></i>
+  </button>
+  <section id="assistantPanel" class="assistant-panel glass" aria-label="Assistant" hidden>
+    <header class="assistant-header"><div><span class="assistant-kicker" data-i18n="assistant.kicker"></span><h2 data-i18n="assistant.name"></h2></div><button id="assistantClose" class="assistant-close" type="button" aria-label="Close">×</button></header>
+    <div id="assistantMessages" class="assistant-messages" aria-live="polite"></div>
+    <div class="assistant-quick"><button type="button" data-assistant-prompt="courses" data-i18n="assistant.quickCourses"></button><button type="button" data-assistant-prompt="projects" data-i18n="assistant.quickProjects"></button><button type="button" data-assistant-prompt="contact" data-i18n="assistant.quickContact"></button></div>
+    <form id="assistantForm" class="assistant-form"><input id="assistantInput" type="text" autocomplete="off" data-i18n-placeholder="assistant.placeholder"><button type="submit" aria-label="Send">↗</button></form>
+    <p class="assistant-footnote" data-i18n="assistant.footnote"></p>
+  </section>
+  <div class="status-bar"><span><i class="signal-dot"></i><span data-i18n="status.online"></span></span><span>·</span><span data-i18n="status.build"></span><span class="status-time" id="liveClock"></span></div>
+
+  <section id="toolDetailsModal" class="palette hidden" aria-modal="true" role="dialog">
+    <article class="palette-box glass tool-modal">
+      <div class="card-top">
+        <h3 id="toolDetailsTitle"></h3>
+        <button id="closeToolDetails" class="btn btn-ghost" data-i18n="tools.closeDetails"></button>
+      </div>
+      <p id="toolDetailsDescription"></p>
+      <div id="toolDetailsDeep"></div>
+      <div id="toolDetailsMeta" class="meta"></div>
+      <div class="meta">
+        <a id="toolDetailsVisit" class="card-link" target="_blank" rel="noopener">Visit</a>
+      </div>
+    </article>
+  </section>
+
+  <section id="commandPalette" class="palette hidden" aria-modal="true" role="dialog">
+    <div class="palette-box glass">
+      <input id="paletteInput" type="text" placeholder="Type a command...">
+      <ul id="paletteList"></ul>
+    </div>
+  </section>
+
+  <section id="accountModal" class="palette hidden" aria-modal="true" role="dialog">
+    <article class="palette-box glass account-modal">
+      <div class="card-top"><div><p class="eyebrow" data-i18n="account.eyebrow"></p><h2 id="accountTitle" data-i18n="account.registerTitle"></h2></div><button id="closeAccount" class="btn btn-ghost" type="button">×</button></div>
+      <p id="accountStatus" class="account-status" data-i18n="account.localMode"></p>
+      <form id="accountForm" class="account-form"><label><span data-i18n="account.name"></span><input id="accountName" name="name" autocomplete="name" required></label><label><span data-i18n="account.email"></span><input name="email" type="email" autocomplete="email" required></label><label><span data-i18n="account.password"></span><input name="password" type="password" minlength="8" autocomplete="new-password" required></label><button class="btn btn-primary" type="submit" data-i18n="account.submitRegister"></button></form>
+      <button id="accountModeToggle" class="account-mode-toggle" type="button" data-i18n="account.haveAccount"></button>
+    </article>
+  </section>
+
+  <script src="./api-config.js" defer></script>
+  <script src="./api-client.js" defer></script>
+  <script src="./tool-guides.js" defer></script>
+  <script src="./script.js?v=10" defer></script>
+  <script>if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));</script>
+</body>
+</html>
