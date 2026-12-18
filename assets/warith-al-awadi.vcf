@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N;CHARSET=UTF-8:العوادي;وارث محمد;;;
+FN;CHARSET=UTF-8:وارث محمد العوادي (Warith Al-Awadi)
+ORG;CHARSET=UTF-8:الكلية التقنية الهندسية النجف — Al-Najaf Engineering Technical College
+TITLE;CHARSET=UTF-8:أستاذ جامعي ومهندس حلول ذكاء اصطناعي — Lecturer & AI Solutions Engineer
+EMAIL;TYPE=INTERNET:warthmohamed99@gmail.com
+URL:https://warithh.github.io/lof9x/
+X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D8%AF%D9%8A-835836319
+X-SOCIALPROFILE;TYPE=github:https://github.com/Warithh
+X-SOCIALPROFILE;TYPE=telegram:https://t.me/lof99
+ADR;TYPE=WORK;CHARSET=UTF-8:;;;Najaf;;;Iraq
+END:VCARD

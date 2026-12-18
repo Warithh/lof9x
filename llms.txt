@@ -11,6 +11,28 @@ LinkedIn: https://www.linkedin.com/in/%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D8%AD%D9%8
 CV: https://warithh.github.io/lof9x/cv.html
 GitHub: https://github.com/Warithh
 
+Projects (19, with technical details): https://warithh.github.io/lof9x/projects.html (Arabic), https://warithh.github.io/lof9x/en/projects.html (English)
+One page per project:
+- IT Attendance — Attendance & exams platform: https://warithh.github.io/lof9x/en/p/it-attendance.html
+- IT Quiz — Live quiz competitions: https://warithh.github.io/lof9x/en/p/it-quiz.html
+- IT Division Platform — IT Division platform: https://warithh.github.io/lof9x/en/p/it-division.html
+- Postgraduate System — Postgraduate studies system: https://warithh.github.io/lof9x/en/p/postgraduate.html
+- IT Lab Keys — Lab key handover: https://warithh.github.io/lof9x/en/p/lab-keys.html
+- IT Toolkit — Lab maintenance toolkit: https://warithh.github.io/lof9x/en/p/it-toolkit.html
+- IT Circuits — Analog & digital circuit simulator: https://warithh.github.io/lof9x/en/p/it-circuits.html
+- IT 8085 — Intel 8085 lab: https://warithh.github.io/lof9x/en/p/it-8085.html
+- IT Arduino — Interactive Arduino lab: https://warithh.github.io/lof9x/en/p/it-arduino.html
+- Rafiq — Arabic desktop AI companion: https://warithh.github.io/lof9x/en/p/rafiq.html
+- Nabd — On-device care assistant: https://warithh.github.io/lof9x/en/p/nabd.html
+- Speako — Voice-first English speaking coach: https://warithh.github.io/lof9x/en/p/speako.html
+- Shlon Tech Office — A digital AI company: https://warithh.github.io/lof9x/en/p/shlon-company.html
+- Wi-Fi Analyzer — Wi-Fi analyzer: https://warithh.github.io/lof9x/en/p/wifi-analyzer.html
+- Exam Prep Platforms — Exam preparation platforms: https://warithh.github.io/lof9x/en/p/exam-prep.html
+- Digital Rescuer — Safety game for kids: https://warithh.github.io/lof9x/en/p/digital-rescuer.html
+- Scratch Adventures — Scratch adventures with Badee: https://warithh.github.io/lof9x/en/p/scratch-booklet.html
+- Morning Unit Planner — Daily duty roster: https://warithh.github.io/lof9x/en/p/morning-unit.html
+- AI Telegram Assistant — AI assistant on Telegram: https://warithh.github.io/lof9x/en/p/telegram-bot.html
+
 Warith builds college software (IT Division, graduate studies, and exam platforms) and publishes a curated list of AI tools plus dated notes on model releases (through 29 November 2026: GPT-6.2 in Chat/Work, Claude Ship, GLM-5.4, Liquid d1.3-ultra, Gemini file slicing, Workspace MCP GA, Gemini 4 family, Claude Fable 5.2, Qwen4-Max, Inkling 2 Mini, Grok Bot 1.0). The site has a weekly "What I use now" section (three picks) and a note on decision models vs review agents for college systems. Education content is published separately as shlon.tech.
 
 Preferred name in English: Warith Al-Awadi.
