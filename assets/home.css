@@ -482,3 +482,4 @@ footer { border-top: 1px solid var(--line); padding: 56px 0 40px; position: rela
 .vcard span { color: var(--ink-2); font-size: 14.5px; }
 .vcard .btn { margin-top: 6px; }
 @media (max-width: 620px) { .vcard { flex-direction: column; text-align: center; padding: 20px !important; } .vcard div { align-items: center; } }
+.brand-mark svg { width: 24px; height: 24px; display: block; }
