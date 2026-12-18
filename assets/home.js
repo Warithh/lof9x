@@ -3,6 +3,8 @@
   "use strict";
   const doc = document.documentElement;
   const lang = doc.lang === "en" ? "en" : "ar";
+  const ROOT = new URL("../", (document.currentScript && document.currentScript.src) || location.href);
+  const LROOT = lang === "en" ? new URL("en/", ROOT) : ROOT;
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const fine = matchMedia("(pointer: fine)").matches;
   const $ = (s, r = document) => r.querySelector(s);
@@ -38,6 +40,9 @@
     }
   }[lang];
   const EMAIL = "warthmohamed99@gmail.com";
+  /* every project is one keystroke away in the palette */
+  const PJ = [["it-attendance", "IT Attendance", "منصة الحضور والامتحانات", "IT Attendance", "Attendance & exams platform"], ["it-quiz", "IT Quiz", "بنك المعلومات — مسابقات حيّة", "IT Quiz", "Live quiz competitions"], ["it-division", "IT Division Platform", "منصة شعبة تكنولوجيا المعلومات", "IT Division Platform", "IT Division platform"], ["postgraduate", "Postgraduate System", "منظومة إدارة الدراسات العليا", "Postgraduate System", "Postgraduate studies system"], ["lab-keys", "IT Lab Keys", "مفاتيح المختبرات", "IT Lab Keys", "Lab key handover"], ["it-toolkit", "IT Toolkit", "عُدّة مختبرات الحاسوب", "IT Toolkit", "Lab maintenance toolkit"], ["it-circuits", "IT Circuits", "محاكي الدوائر التماثلية والرقمية", "IT Circuits", "Analog & digital circuit simulator"], ["it-8085", "IT 8085", "مختبر المعالج 8085", "IT 8085", "Intel 8085 lab"], ["it-arduino", "IT Arduino", "مختبر أردوينو التفاعلي", "IT Arduino", "Interactive Arduino lab"], ["rafiq", "Rafiq", "رفيق — مساعد ويندوز العربي", "Rafiq", "Arabic desktop AI companion"], ["nabd", "Nabd", "نبض — مساعد رعاية بالكاميرا", "Nabd", "On-device care assistant"], ["speako", "Speako", "سبيكو — محادثة إنجليزية بالصوت", "Speako", "Voice-first English speaking coach"], ["shlon-company", "Shlon Tech Office", "شركة شلون تك الرقمية", "Shlon Tech Office", "A digital AI company"], ["wifi-analyzer", "Wi-Fi Analyzer", "محلل الواي فاي", "Wi-Fi Analyzer", "Wi-Fi analyzer"], ["exam-prep", "Exam Prep Platforms", "منصات التحضير للامتحانات", "Exam Prep Platforms", "Exam preparation platforms"], ["digital-rescuer", "Digital Rescuer", "المنقذ الرقمي", "Digital Rescuer", "Safety game for kids"], ["scratch-booklet", "Scratch Adventures", "كتيب مغامرات سكراتش مع بديع", "Scratch Adventures", "Scratch adventures with Badee"], ["morning-unit", "Morning Unit Planner", "خدّام الوحدة الصباحية", "Morning Unit Planner", "Daily duty roster"], ["telegram-bot", "AI Telegram Assistant", "مساعد ذكاء اصطناعي على تيليجرام", "AI Telegram Assistant", "AI assistant on Telegram"]];
+  PJ.forEach((p) => T.cmds.push([p[0] + " " + p[3].toLowerCase() + " " + p[1], lang === "ar" ? `مشروع · ${p[1]} — ${p[2]}` : `Project · ${p[3]} — ${p[4]}`, "./p/" + p[0] + ".html"]));
 
   /* toast */
   const toast = $(".toast");
@@ -146,12 +151,12 @@
     const act = c[2];
     if (act === "copy") return copyEmail();
     if (act === "theme") return toggleTheme();
-    if (act.startsWith("#")) { const t = $(act); if (t) { t.scrollIntoView({ behavior: reduce ? "auto" : "smooth" }); return; } location.href = "./" + act; return; }
-    if (act.startsWith("http")) window.open(act, "_blank", "noopener"); else location.href = act;
+    if (act.startsWith("#")) { const t = $(act); if (t) { t.scrollIntoView({ behavior: reduce ? "auto" : "smooth" }); return; } location.href = new URL(act, LROOT).href; return; }
+    if (act.startsWith("http")) window.open(act, "_blank", "noopener"); else location.href = new URL(act, LROOT).href;
   };
   const render = () => {
     const q = input.value.trim().toLowerCase();
-    shown = T.cmds.filter((c) => !q || c[1].toLowerCase().includes(q) || c[0].includes(q));
+    shown = T.cmds.filter((c) => !q || c[1].toLowerCase().includes(q) || c[0].toLowerCase().includes(q));
     sel = Math.min(sel, Math.max(0, shown.length - 1));
     list.innerHTML = "";
     shown.forEach((c, i) => {
@@ -159,6 +164,7 @@
       li.textContent = c[1]; const s = document.createElement("small"); s.textContent = c[2].startsWith("http") ? "↗" : c[2].startsWith("#") ? c[2] : "⏎"; li.appendChild(s);
       li.addEventListener("click", () => run(c)); li.addEventListener("pointermove", () => { if (sel !== i) { sel = i; render(); } });
       list.appendChild(li);
+      if (i === sel) li.scrollIntoView({ block: "nearest" });
     });
   };
   const open = () => { if (!pal) return; pal.classList.add("open"); input.value = ""; sel = 0; render(); setTimeout(() => input.focus(), 20); };

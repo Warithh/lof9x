@@ -472,3 +472,13 @@ footer { border-top: 1px solid var(--line); padding: 56px 0 40px; position: rela
 .all-proj em svg { width: 18px; height: 18px; }
 @media (max-width: 1080px) { .work.wide-all { grid-column: span 3; } }
 @media (max-width: 620px) { .work.wide-all { grid-column: 1 / -1; } }
+
+/* v3 — digital card in contact */
+.vcard { position: relative; display: flex; align-items: center; gap: 22px; width: fit-content; max-width: 100%; margin: 46px auto 0; padding: 18px 26px 18px 18px; border: 1px solid var(--line-2); border-radius: 22px; background: var(--surface); backdrop-filter: blur(10px); text-align: start; }
+[dir="rtl"] .vcard { padding: 18px 18px 18px 26px; }
+.vcard img { width: 132px; height: 132px; border-radius: 14px; background: #fff; padding: 6px; flex: 0 0 auto; }
+.vcard div { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; max-width: 34ch; }
+.vcard b { font-size: 19px; }
+.vcard span { color: var(--ink-2); font-size: 14.5px; }
+.vcard .btn { margin-top: 6px; }
+@media (max-width: 620px) { .vcard { flex-direction: column; text-align: center; padding: 20px !important; } .vcard div { align-items: center; } }
