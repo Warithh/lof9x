@@ -53,7 +53,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://warithh.github.io/lof9x/en/projects.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://warithh.github.io/lof9x/projects.html" />
   </url>
-  <url><loc>https://warithh.github.io/lof9x/hub.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://warithh.github.io/lof9x/hub.html</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://warithh.github.io/lof9x/cases/</loc></url>
   <url><loc>https://warithh.github.io/lof9x/cv.html</loc></url>
   <url><loc>https://warithh.github.io/lof9x/blog/decision-vs-review.html</loc></url>
@@ -361,5 +361,12 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://warithh.github.io/lof9x/p/telegram-bot.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://warithh.github.io/lof9x/en/p/telegram-bot.html"/>
     <image:image><image:loc>https://warithh.github.io/lof9x/assets/p/telegram-bot.webp</image:loc><image:title>AI Telegram Assistant — AI assistant on Telegram</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://warithh.github.io/lof9x/en/hub.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://warithh.github.io/lof9x/hub.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://warithh.github.io/lof9x/en/hub.html"/>
   </url>
 </urlset>

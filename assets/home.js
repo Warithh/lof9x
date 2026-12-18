@@ -32,7 +32,7 @@
         ["process", "How I work", "#process"], ["about", "About Warith", "#about"],
         ["writing", "Writing & updates", "#writing"], ["contact", "Contact", "#contact"],
         ["copy", "Copy email address", "copy"], ["theme", "Toggle light / dark", "theme"],
-        ["cv", "Résumé / CV", "../cv.html"], ["hub", "AI tools & updates hub", "../hub.html"],
+        ["cv", "Résumé / CV", "../cv.html"], ["hub", "AI tools & updates hub", "./hub.html"],
         ["ar", "النسخة العربية", "../"], ["github", "GitHub", "https://github.com/Warithh"],
         ["linkedin", "LinkedIn", "https://www.linkedin.com/in/%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D8%AF%D9%8A-835836319"]
       ],
