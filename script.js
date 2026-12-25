@@ -767,16 +767,16 @@ const fallbackProjects = [
       "Assessment"
     ],
     "image": "./assets/projects/real/exam-ar.png",
-    "github": "https://github.com/Warithh/WARITHARABICEXAM"
+    "github": "https://github.com/Warithh/national-arabic-exam"
   },
   {
     "name": {
-      "en": "Engineering Exam Hub",
-      "ar": "مركز امتحانات هندسية"
+      "en": "English Proficiency Forms",
+      "ar": "نماذج الكفاءة الإنجليزية"
     },
     "description": {
-      "en": "Exam-oriented learning hub for engineering students with practical assessment routes.",
-      "ar": "مركز تعلّم موجّه للامتحانات لطلبة الهندسة بمسارات تقييم عملية."
+      "en": "Six timed forms of 40 questions each for the national English exam.",
+      "ar": "ستة نماذج بمؤقت، في كل نموذج 40 سؤالاً للامتحان الوطني الإنجليزي."
     },
     "tech": [
       "Web",
@@ -784,7 +784,7 @@ const fallbackProjects = [
       "Assessment"
     ],
     "image": "./assets/projects/real/exam-eng.png",
-    "github": "https://github.com/Warithh/engeaxam"
+    "github": "https://github.com/Warithh/english-proficiency-forms"
   },
   {
     "name": {

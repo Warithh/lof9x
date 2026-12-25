@@ -58,23 +58,23 @@
     },
     "tech": ["Web", "Education", "Assessment"],
     "image": "./assets/projects/real/exam-ar.png",
-    "demo": "https://warithh.github.io/WARITHARABICEXAM/",
-    "github": "https://github.com/Warithh/WARITHARABICEXAM"
+    "demo": "https://warithh.github.io/national-arabic-exam/",
+    "github": "https://github.com/Warithh/national-arabic-exam"
   },
   {
     "status": { "en": "Public", "ar": "متاح للعامة" },
     "name": {
-      "en": "Engineering Exam Hub",
-      "ar": "مركز امتحانات هندسية"
+      "en": "English Proficiency Forms",
+      "ar": "نماذج الكفاءة الإنجليزية"
     },
     "description": {
-      "en": "Exam-oriented learning hub for engineering students with practical assessment routes.",
-      "ar": "مركز تعلّم موجّه للامتحانات لطلبة الهندسة بمسارات تقييم عملية."
+      "en": "Six timed forms of 40 questions each for the national English exam.",
+      "ar": "ستة نماذج بمؤقت، في كل نموذج 40 سؤالاً للامتحان الوطني الإنجليزي."
     },
-    "tech": ["Web", "Engineering", "Assessment"],
+    "tech": ["Web", "English", "Assessment"],
     "image": "./assets/projects/real/exam-eng.png",
-    "demo": "https://warithh.github.io/engeaxam/",
-    "github": "https://github.com/Warithh/engeaxam"
+    "demo": "https://warithh.github.io/english-proficiency-forms/",
+    "github": "https://github.com/Warithh/english-proficiency-forms"
   },
   {
     "status": { "en": "Live", "ar": "مباشر" },

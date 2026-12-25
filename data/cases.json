@@ -120,8 +120,8 @@
       "ar": "منصات الامتحانات والتدريب"
     },
     "subtitle": {
-      "en": "National English prep, Arabic practice, and engineering exam hubs — lightweight, public, and student-ready.",
-      "ar": "تحضير الامتحان الوطني الإنجليزي، تدريب عربي، ومراكز امتحانات هندسية — خفيفة وعامة وجاهزة للطالب."
+      "en": "National English prep, Arabic practice, and six timed English forms — lightweight, public, and student-ready.",
+      "ar": "تحضير الامتحان الوطني الإنجليزي، تدريب عربي، وستة نماذج إنجليزية بمؤقت — خفيفة وعامة وجاهزة للطالب."
     },
     "cover": "./assets/projects/real/exam-en.png",
     "coverFallback": "./assets/cases/exam-platforms.svg",
