@@ -20,3 +20,9 @@ work/
 # lof9x API local state and secrets
 backend/.env
 backend/data/store.json
+
+# Local working notes
+HANDOFF.md
+جلسات.md
+videos/**/AGENTS.md
+videos/**/CLAUDE.md
