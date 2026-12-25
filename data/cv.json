@@ -1,0 +1,128 @@
+{
+ "ar": {
+  "role": "أستاذ جامعي، ومطوّر برمجيات وحلول ذكاء اصطناعي",
+  "summary": "أستاذ في الكلية التقنية الهندسية في النجف. أبني أنظمة تعمل بها الكلية، مثل منصة شعبة تكنولوجيا المعلومات ونظام الدراسات العليا، ومنصات امتحانات ومحاكيات وأدوات أتمتة للطلبة والكادر.",
+  "sections": [
+   {
+    "title": "الخبرة",
+    "entries": [
+     {
+      "title": "أستاذ جامعي، الكلية التقنية الهندسية النجف",
+      "meta": "التعليم العالي والتدريب الهندسي",
+      "items": [
+       "تدريس مواد تقنية وهندسية وربط الجانب الأكاديمي بالتطبيق العملي.",
+       "تطوير محتوى تدريسي حديث مدعوم بأدوات الذكاء الاصطناعي.",
+       "بناء تجارب تعلّم وامتحانات رقمية تساعد الطلبة على التطبيق الحقيقي."
+      ]
+     },
+     {
+      "title": "مطوّر أنظمة الكلية وحلول الذكاء الاصطناعي",
+      "meta": "Python, Flask, FastAPI, TypeScript, React, Flutter, Firebase",
+      "items": [
+       "منصة الحضور والامتحانات: حضور بالـQR، وتصحيح ورقي بكاميرا الهاتف، دون إنترنت.",
+       "منصة شعبة تكنولوجيا المعلومات: مختبرات، حضور، امتحانات، حجوزات، تذاكر.",
+       "نظام الدراسات العليا: سجلات الطلبة، المراحل البحثية، أدوار الكادر.",
+       "محاكيات هندسية: الدوائر، وأردوينو، ومعالج 8085."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "مشاريع منشورة",
+    "items": [
+     "<a href=\"https://warithh.github.io/watani-exam/\">تدريب الوطني</a>: العربية والإنكليزية والحاسوب، بمصدر لكل جواب.",
+     "<a href=\"https://warithh.github.io/warith-8085/\">IT 8085</a>: مختبر معالج 8085 في المتصفح.",
+     "<a href=\"https://warithh.github.io/takleef/\">تكليف</a>: جدول عمل يومي بتوزيع عادل وتقرير جاهز لواتساب.",
+     "<a href=\"https://warithh.github.io/lof9x/hub.html\">مركز lof9x</a>: دليل أدوات وتحديثات الذكاء الاصطناعي."
+    ]
+   },
+   {
+    "title": "التعليم",
+    "items": [
+     "بكالوريوس هندسة تقنيات شبكات الحاسوب."
+    ]
+   },
+   {
+    "title": "المهارات",
+    "text": "Python، Flask، FastAPI، TypeScript، React، Flutter، Firebase، الذكاء الاصطناعي التطبيقي، أنظمة الامتحانات، الصلاحيات والأدوار، الأتمتة، تصميم المناهج."
+   },
+   {
+    "title": "المحتوى",
+    "items": [
+     "شروحات عملية لتبسيط الذكاء الاصطناعي والأتمتة.",
+     "توجيه الطلبة نحو استخدام الذكاء الاصطناعي بمهنية."
+    ]
+   },
+   {
+    "title": "اللغات",
+    "items": [
+     "العربية: لغة أم.",
+     "الإنجليزية: جيدة جدًا، تقنيًا ومهنيًا."
+    ]
+   }
+  ]
+ },
+ "en": {
+  "role": "University lecturer, software and AI solutions developer",
+  "summary": "Lecturer at the Engineering Technical College in Najaf. I build the systems the college runs on, such as the IT Division platform and the graduate studies system, plus exam platforms, simulators and automation for students and staff.",
+  "sections": [
+   {
+    "title": "Experience",
+    "entries": [
+     {
+      "title": "Lecturer, Al-Najaf Engineering Technical College",
+      "meta": "Higher education and engineering training",
+      "items": [
+       "Teach technical and engineering subjects with an implementation-first approach.",
+       "Develop modern learning content supported by AI tools.",
+       "Build digital learning and exam experiences for real student practice."
+      ]
+     },
+     {
+      "title": "College systems and AI solutions developer",
+      "meta": "Python, Flask, FastAPI, TypeScript, React, Flutter, Firebase",
+      "items": [
+       "Attendance and exams platform: QR attendance and paper exams graded by a phone camera, offline.",
+       "IT Division platform: labs, attendance, exams, bookings, tickets.",
+       "Graduate studies system: student records, research stages, staff roles.",
+       "Engineering simulators: circuits, Arduino and the 8085 processor."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Public projects",
+    "items": [
+     "<a href=\"https://warithh.github.io/watani-exam/\">National Exam Practice</a>: Arabic, English and computer skills, with a source for every answer.",
+     "<a href=\"https://warithh.github.io/warith-8085/\">IT 8085</a>: an 8085 processor lab in the browser.",
+     "<a href=\"https://warithh.github.io/takleef/\">Takleef</a>: a daily duty roster with fair rotation and a report ready for WhatsApp.",
+     "<a href=\"https://warithh.github.io/lof9x/en/hub.html\">lof9x hub</a>: a directory of AI tools and updates."
+    ]
+   },
+   {
+    "title": "Education",
+    "items": [
+     "Bachelor's degree in computer network technology engineering."
+    ]
+   },
+   {
+    "title": "Skills",
+    "text": "Python, Flask, FastAPI, TypeScript, React, Flutter, Firebase, applied AI, exam systems, roles and permissions, automation, curriculum design."
+   },
+   {
+    "title": "Content",
+    "items": [
+     "Practical explainers for AI and automation.",
+     "Guiding students toward professional use of AI."
+    ]
+   },
+   {
+    "title": "Languages",
+    "items": [
+     "Arabic: native.",
+     "English: very good, technical and professional."
+    ]
+   }
+  ]
+ }
+}

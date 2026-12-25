@@ -1,187 +1,64 @@
 <!doctype html>
-<html lang="ar" dir="rtl" class="no-js" data-theme="dark">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Postgraduate System — منظومة إدارة الدراسات العليا | وارث العوادي</title>
+<title>Postgraduate System، منظومة إدارة الدراسات العليا | وارث العوادي</title>
 <meta name="description" content="سجلات الطلبة والمناقشات والممتحنين والمالية لقسم الدراسات العليا، بنسخة تنصيب. مكتب الدراسات العليا يدير الرحلة البحثية والمالية بملفات متفرقة.">
-<meta name="author" content="Warith Al-Awadi — وارث محمد العوادي">
+<meta name="author" content="Warith Al-Awadi, وارث محمد العوادي">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<meta name="keywords" content="Postgraduate System, منظومة إدارة الدراسات العليا, Flask 3.1, waitress, SQLite WAL, cryptography, openpyxl, pystray, وارث العوادي, Warith Al-Awadi">
-<meta name="theme-color" content="#06080f">
+<meta name="theme-color" content="#ff6238">
 <link rel="canonical" href="https://warithh.github.io/lof9x/p/postgraduate.html">
 <link rel="alternate" hreflang="ar" href="https://warithh.github.io/lof9x/p/postgraduate.html">
 <link rel="alternate" hreflang="en" href="https://warithh.github.io/lof9x/en/p/postgraduate.html">
 <link rel="alternate" hreflang="x-default" href="https://warithh.github.io/lof9x/p/postgraduate.html">
-<link rel="alternate" type="application/rss+xml" title="Warith Al-Awadi — AI updates" href="https://warithh.github.io/lof9x/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Warith Al-Awadi, AI updates" href="https://warithh.github.io/lof9x/feed.xml">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="Warith Al-Awadi — lof9x">
-<meta property="og:title" content="Postgraduate System — منظومة إدارة الدراسات العليا | وارث العوادي">
+<meta property="og:site_name" content="Warith Al-Awadi">
+<meta property="og:title" content="Postgraduate System، منظومة إدارة الدراسات العليا | وارث العوادي">
 <meta property="og:description" content="سجلات الطلبة والمناقشات والممتحنين والمالية لقسم الدراسات العليا، بنسخة تنصيب. مكتب الدراسات العليا يدير الرحلة البحثية والمالية بملفات متفرقة.">
 <meta property="og:url" content="https://warithh.github.io/lof9x/p/postgraduate.html">
 <meta property="og:image" content="https://warithh.github.io/lof9x/assets/p/og/postgraduate.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Postgraduate System — منظومة إدارة الدراسات العليا">
 <meta property="og:locale" content="ar_IQ">
-<meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Postgraduate System — منظومة إدارة الدراسات العليا | وارث العوادي">
-<meta name="twitter:description" content="سجلات الطلبة والمناقشات والممتحنين والمالية لقسم الدراسات العليا، بنسخة تنصيب. مكتب الدراسات العليا يدير الرحلة البحثية والمالية بملفات متفرقة.">
-<meta name="twitter:image" content="https://warithh.github.io/lof9x/assets/p/og/postgraduate.jpg">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="me" href="https://github.com/Warithh"><link rel="me" href="https://www.linkedin.com/in/%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D8%AF%D9%8A-835836319">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600;700&display=swap">
-<link rel="preload" as="image" href="../assets/p/postgraduate.webp" type="image/webp">
-<link rel="stylesheet" href="../assets/home.css?v=4"><link rel="stylesheet" href="../assets/projects.css?v=2">
+<link rel="preload" href="../assets/fonts/rubik-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=8">
 <script>try{var t=localStorage.getItem("lof9x-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "WebPage",
-   "@id": "https://warithh.github.io/lof9x/p/postgraduate.html#page",
-   "url": "https://warithh.github.io/lof9x/p/postgraduate.html",
-   "name": "Postgraduate System — منظومة إدارة الدراسات العليا | وارث العوادي",
-   "description": "سجلات الطلبة والمناقشات والممتحنين والمالية لقسم الدراسات العليا، بنسخة تنصيب. مكتب الدراسات العليا يدير الرحلة البحثية والمالية بملفات متفرقة.",
-   "inLanguage": "ar",
-   "isPartOf": {
-    "@id": "https://warithh.github.io/lof9x/#website"
-   },
-   "about": {
-    "@id": "https://warithh.github.io/lof9x/p/postgraduate.html#app"
-   },
-   "primaryImageOfPage": "https://warithh.github.io/lof9x/assets/p/postgraduate.webp",
-   "dateModified": "2026-12-17"
-  },
-  {
-   "@type": "SoftwareApplication",
-   "@id": "https://warithh.github.io/lof9x/p/postgraduate.html#app",
-   "name": "Postgraduate System — منظومة إدارة الدراسات العليا",
-   "alternateName": "Postgraduate System",
-   "description": "سجلات الطلبة والمناقشات والممتحنين والمالية لقسم الدراسات العليا، بنسخة تنصيب.",
-   "abstract": "مكتب الدراسات العليا يدير الرحلة البحثية والمالية بملفات متفرقة.",
-   "url": "https://warithh.github.io/lof9x/p/postgraduate.html",
-   "image": [
-    "https://warithh.github.io/lof9x/assets/p/postgraduate.webp",
-    "https://warithh.github.io/lof9x/assets/p/og/postgraduate.jpg"
-   ],
-   "inLanguage": "ar",
-   "author": {
-    "@id": "https://warithh.github.io/lof9x/#person"
-   },
-   "creator": {
-    "@id": "https://warithh.github.io/lof9x/#person"
-   },
-   "keywords": "Flask 3.1, waitress, SQLite WAL, cryptography, openpyxl, pystray",
-   "featureList": [
-    "رحلة الطالب وتبويب الخريجين",
-    "الممتحنون وملفاتهم",
-    "المالية والإيصالات",
-    "كتب شكر بصيغة Word",
-    "استيراد Excel وتقارير",
-    "سجل تدقيق وتحديثات موقّعة"
-   ],
-   "applicationCategory": "BusinessApplication",
-   "operatingSystem": "Windows, Web"
-  },
-  {
-   "@type": "Person",
-   "@id": "https://warithh.github.io/lof9x/#person",
-   "name": "وارث محمد العوادي",
-   "url": "https://warithh.github.io/lof9x/"
-  },
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
-    {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "وارث العوادي",
-     "item": "https://warithh.github.io/lof9x/"
-    },
-    {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "المشاريع",
-     "item": "https://warithh.github.io/lof9x/projects.html"
-    },
-    {
-     "@type": "ListItem",
-     "position": 3,
-     "name": "Postgraduate System",
-     "item": "https://warithh.github.io/lof9x/p/postgraduate.html"
-    }
-   ]
-  }
- ]
-}
-</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://warithh.github.io/lof9x/p/postgraduate.html#app","name":"Postgraduate System","description":"سجلات الطلبة والمناقشات والممتحنين والمالية لقسم الدراسات العليا، بنسخة تنصيب.","url":"https://warithh.github.io/lof9x/p/postgraduate.html","image":"https://warithh.github.io/lof9x/assets/w/postgraduate.webp","inLanguage":"ar","author":{"@id":"https://warithh.github.io/lof9x/#person"},"creator":{"@id":"https://warithh.github.io/lof9x/#person"},"keywords":"Flask 3.1, waitress, SQLite WAL, cryptography, openpyxl, pystray","applicationCategory":"BusinessApplication","operatingSystem":"Windows, Web","featureList":["رحلة الطالب وتبويب الخريجين","الممتحنون وملفاتهم","المالية والإيصالات","كتب شكر بصيغة Word","استيراد Excel وتقارير","سجل تدقيق وتحديثات موقّعة"]},{"@type":"Person","@id":"https://warithh.github.io/lof9x/#person","name":"وارث محمد العوادي","url":"https://warithh.github.io/lof9x/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"وارث العوادي","item":"https://warithh.github.io/lof9x/"},{"@type":"ListItem","position":2,"name":"المشاريع","item":"https://warithh.github.io/lof9x/projects.html"},{"@type":"ListItem","position":3,"name":"Postgraduate System","item":"https://warithh.github.io/lof9x/p/postgraduate.html"}]}]}</script>
 </head>
 <body>
-<a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
-<div class="progress" aria-hidden="true"></div>
-<div class="grain" aria-hidden="true"></div>
-
-<header class="nav">
-  <div class="nav-inner">
-    <a class="brand" href="../" aria-label="Warith Al-Awadi — lof9x"><span class="brand-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="24" height="24" aria-hidden="true"><path d="M30 102 L22 66 L48 40" fill="none" stroke="#10131c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/><circle cx="66" cy="40" r="20" fill="none" stroke="#10131c" stroke-width="14"/><path d="M86 40 C86 80 68 100 30 102" fill="none" stroke="#10131c" stroke-width="14" stroke-linecap="round"/><circle cx="66" cy="40" r="5.5" fill="#10131c"/><circle cx="22" cy="66" r="5.5" fill="#10131c"/><circle cx="48" cy="40" r="4.5" fill="#10131c"/></svg></span><span><b>وارث العوادي</b><small>lof9x · النجف</small></span></a>
-    <nav class="nav-links" id="navLinks" aria-label="القائمة"><a href="../#work">الأعمال</a><a href="../#expertise">الخبرة</a><a href="../#about">نبذة</a><a href="../#writing">كتابات</a><a href="../#contact">تواصل</a><a href="../projects.html">كل المشاريع</a><a href="../hub.html">مركز AI</a></nav>
-    <div class="nav-tools">
-      <button class="icon-btn" type="button" data-palette aria-label="بحث"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="kbd">⌘K</span></button>
-      <button class="icon-btn" type="button" id="themeBtn" aria-label="تبديل الوضع"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/></svg></button>
-      <a class="icon-btn" href="../en/p/postgraduate.html" hreflang="en" lang="en" aria-label="English">EN</a>
-      <button class="icon-btn menu-btn" type="button" id="menuBtn" aria-controls="navLinks" aria-expanded="false" aria-label="القائمة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
-    </div>
-  </div>
-</header>
-
-<main id="main" class="pd" style="--pa:#c9a7ff;--pb:#5b6cff">
-  <section class="pd-hero">
-    <div class="pd-glow" aria-hidden="true"></div>
-    <div class="wrap">
-      <nav class="crumbs rv" aria-label="breadcrumb"><a href="../">الرئيسية</a><span>/</span><a href="../projects.html">المشاريع</a><span>/</span><b>Postgraduate System</b></nav>
-      <div class="proj-top rv"><span class="proj-n">04 / 18</span><span class="proj-cat">أنظمة الكلية</span><span class="status" style="position:static">سُلّم للكلية</span></div>
-      <h1 class="rv" style="--d:.05s">Postgraduate System<small>منظومة إدارة الدراسات العليا</small></h1>
-      <p class="lede rv" style="--d:.1s">سجلات الطلبة والمناقشات والممتحنين والمالية لقسم الدراسات العليا، بنسخة تنصيب.</p>
-      <div class="proj-metrics rv" style="--d:.15s"><div><b>v2.2</b><span>نسخة تنصيب</span></div><div><b>14</b><span>نسخة احتياطية موثّقة</span></div></div>
-      <div class="cta rv pd-cta" style="--d:.2s"><a class="btn btn-primary" href="../cases/view.html?id=graduate-studies">دراسة الحالة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></a><button type="button" class="btn btn-ghost" data-print>حفظ كـ PDF ↓</button></div>
-    </div>
-  </section>
-  <div class="wrap"><a class="pd-cover rv" href="../assets/p/postgraduate.webp" data-lb="Postgraduate System — منظومة إدارة الدراسات العليا" aria-label="تكبير الصورة"><img src="../assets/p/postgraduate.webp" alt="Postgraduate System — منظومة إدارة الدراسات العليا" width="1600" height="1000" fetchpriority="high"></a></div>
-  <section class="block pd-body"><div class="wrap pd-grid">
-    <div>
-      <h2>المشكلة</h2><p class="pd-prob">مكتب الدراسات العليا يدير الرحلة البحثية والمالية بملفات متفرقة.</p>
-      <h2>ما يفعله</h2><ul class="ticks"><li>رحلة الطالب وتبويب الخريجين</li><li>الممتحنون وملفاتهم</li><li>المالية والإيصالات</li><li>كتب شكر بصيغة Word</li><li>استيراد Excel وتقارير</li><li>سجل تدقيق وتحديثات موقّعة</li></ul>
-    </div>
-    <div>
-      <h2>من الداخل</h2><ul class="tech"><li>يستمع على 127.0.0.1 فقط</li><li>لا كلمات مرور افتراضية: التشغيل الأول يفرض كلمة مدير ≥ 10 أحرف</li><li>خروج تلقائي بعد 15 دقيقة خمول مع شاشة قفل</li><li>نسخ احتياطي يومي (14 نسخة) يُتحقق منه بـintegrity_check ومقارنة الصفوف، ومرآة USB بتنبيه بعد 7 أيام</li><li>التحديثات تُتحقق بمفتاح عام</li></ul>
-      <h2>التقنيات</h2><div class="chips"><a class="tchip" href="../projects.html?tech=Flask%203.1">Flask 3.1</a><a class="tchip" href="../projects.html?tech=waitress">waitress</a><a class="tchip" href="../projects.html?tech=SQLite%20WAL">SQLite WAL</a><a class="tchip" href="../projects.html?tech=cryptography">cryptography</a><a class="tchip" href="../projects.html?tech=openpyxl">openpyxl</a><a class="tchip" href="../projects.html?tech=pystray">pystray</a></div><p class="techhint">اضغط تقنية لرؤية المشاريع الأخرى التي تستخدمها</p>
-      <div class="share"><h2>شارك المشروع</h2><div class="share-row"><a href="https://wa.me/?text=Postgraduate%20System%20%E2%80%94%20%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D8%A7%20https%3A%2F%2Fwarithh.github.io%2Flof9x%2Fp%2Fpostgraduate.html" target="_blank" rel="noopener">WhatsApp</a><a href="https://t.me/share/url?url=https%3A%2F%2Fwarithh.github.io%2Flof9x%2Fp%2Fpostgraduate.html&text=Postgraduate%20System%20%E2%80%94%20%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D8%A7" target="_blank" rel="noopener">Telegram</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwarithh.github.io%2Flof9x%2Fp%2Fpostgraduate.html" target="_blank" rel="noopener">LinkedIn</a><a href="https://x.com/intent/post?url=https%3A%2F%2Fwarithh.github.io%2Flof9x%2Fp%2Fpostgraduate.html&text=Postgraduate%20System%20%E2%80%94%20%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D8%A7" target="_blank" rel="noopener">X</a><button type="button" data-copy-link="https://warithh.github.io/lof9x/p/postgraduate.html">نسخ الرابط</button></div></div>
-    </div>
-  </div></section>
-  <section class="block" style="padding-top:0"><div class="wrap">
-    <div class="pager"><a class="pg prev" href="it-division.html"><small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg> السابق</small><b>IT Division Platform</b></a><a class="pg all" href="../projects.html">كل المشاريع · 18</a><a class="pg next" href="lab-keys.html"><small>التالي <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></small><b>IT Lab Keys</b></a></div>
-    <h2 class="rel-h">مشاريع قريبة</h2><div class="rel"><a class="card relc" href="it-division.html" style="--pa:#7ee2a8"><img src="../assets/p/it-division-800.webp" alt="" loading="lazy" width="800" height="500"><div><small>أنظمة الكلية</small><b>IT Division Platform</b><span>منصة شعبة تكنولوجيا المعلومات</span></div></a><a class="card relc" href="lab-keys.html" style="--pa:#f0c36d"><img src="../assets/p/lab-keys-800.webp" alt="" loading="lazy" width="800" height="500"><div><small>أنظمة الكلية</small><b>IT Lab Keys</b><span>مفاتيح المختبرات</span></div></a><a class="card relc" href="it-attendance.html" style="--pa:#f0c36d"><img src="../assets/p/it-attendance-800.webp" alt="" loading="lazy" width="800" height="500"><div><small>التعليم والامتحانات</small><b>IT Attendance</b><span>منصة الحضور والامتحانات</span></div></a></div>
-    <div class="cta rv" style="justify-content:center;margin-top:56px"><span style="align-self:center;color:var(--ink-2)">هل تريد نظامًا مثل هذا لمؤسستك؟</span><a class="btn btn-primary" href="../#contact">لنتحدث <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></a></div>
-  </div></section>
+<a class="skip" href="#main">إلى المحتوى</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../"><svg class="waw" viewBox="0 0 120 120" aria-hidden="true"><circle cx="66" cy="40" r="22" fill="none" stroke="currentColor" stroke-width="16"/><path d="M88 40C88 84 66 102 28 104" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round"/></svg><span>وارث العوادي</span></a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="nav">القائمة</button>
+<nav id="nav" aria-label="القائمة"><a href="../projects.html">المشاريع</a><a href="../#about">نبذة</a><a href="../hub.html">مركز AI</a><a href="../cv.html">السيرة</a><a href="../#contact">تواصل</a><a class="swap" href="../en/p/postgraduate.html" lang="en" hreflang="en">English</a></nav>
+<button class="theme" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg><span class="sr">المظهر الداكن</span></button>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="wrap page project">
+<nav class="crumbs" aria-label="breadcrumb"><a href="../projects.html">المشاريع</a><span aria-hidden="true">/</span><a href="../projects.html?cat=college">أنظمة الكلية</a></nav>
+<div class="head"><div><h1>Postgraduate System</h1><p class="sub">منظومة إدارة الدراسات العليا</p><p class="lead">سجلات الطلبة والمناقشات والممتحنين والمالية لقسم الدراسات العليا، بنسخة تنصيب.</p>
+<p class="acts"><a class="btn line" href="../cases/#graduate-studies">دراسة الحالة</a><a class="btn" href="../#contact">اطلب عرضًا</a></p></div>
+<img src="../assets/w/postgraduate.webp" alt="Postgraduate System، منظومة إدارة الدراسات العليا" width="1000" height="900" decoding="async" fetchpriority="high"></div>
+<dl class="facts"><div><dt>الحالة</dt><dd>سُلّم للكلية</dd></div><div><dt>الكود</dt><dd>خاص، ويُعرض عند الطلب</dd></div><div><dt>نسخة تنصيب</dt><dd><bdi>v2.2</bdi></dd></div><div><dt>نسخة احتياطية موثّقة</dt><dd><bdi>14</bdi></dd></div></dl>
+<div class="read"><section><h2>المشكلة</h2><p class="big">مكتب الدراسات العليا يدير الرحلة البحثية والمالية بملفات متفرقة.</p></section>
+<section><h2>ما يفعله</h2><ul><li>رحلة الطالب وتبويب الخريجين</li><li>الممتحنون وملفاتهم</li><li>المالية والإيصالات</li><li>كتب شكر بصيغة Word</li><li>استيراد Excel وتقارير</li><li>سجل تدقيق وتحديثات موقّعة</li></ul></section>
+<section><h2>من الداخل</h2><ul><li>يستمع على 127.0.0.1 فقط</li><li>لا كلمات مرور افتراضية: التشغيل الأول يفرض كلمة مدير ≥ 10 أحرف</li><li>خروج تلقائي بعد 15 دقيقة خمول مع شاشة قفل</li><li>نسخ احتياطي يومي (14 نسخة) يُتحقق منه بـintegrity_check ومقارنة الصفوف، ومرآة USB بتنبيه بعد 7 أيام</li><li>التحديثات تُتحقق بمفتاح عام</li></ul></section>
+<section><h2>التقنيات</h2><p class="techs"><a href="../projects.html?tech=Flask%203.1"><bdi>Flask 3.1</bdi></a><a href="../projects.html?tech=waitress"><bdi>waitress</bdi></a><a href="../projects.html?tech=SQLite%20WAL"><bdi>SQLite WAL</bdi></a><a href="../projects.html?tech=cryptography"><bdi>cryptography</bdi></a><a href="../projects.html?tech=openpyxl"><bdi>openpyxl</bdi></a><a href="../projects.html?tech=pystray"><bdi>pystray</bdi></a></p></section></div>
+<p class="share">شارك: <a href="https://wa.me/?text=Postgraduate%20System%D8%8C%20%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D8%A7%20https%3A%2F%2Fwarithh.github.io%2Flof9x%2Fp%2Fpostgraduate.html">WhatsApp</a><a href="https://t.me/share/url?url=https%3A%2F%2Fwarithh.github.io%2Flof9x%2Fp%2Fpostgraduate.html&amp;text=Postgraduate%20System%D8%8C%20%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D8%A7">Telegram</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwarithh.github.io%2Flof9x%2Fp%2Fpostgraduate.html">LinkedIn</a><button type="button" data-copy="https://warithh.github.io/lof9x/p/postgraduate.html" data-done="نُسخ">نسخ الرابط</button></p>
+<section class="near"><h2>مشاريع قريبة</h2><div class="grid"><article><a href="it-division.html"><img src="../assets/w/it-division.webp" alt="" width="1000" height="900" decoding="async" loading="lazy"><h3>IT Division Platform</h3></a><p>منصة شعبة تكنولوجيا المعلومات</p></article><article><a href="lab-keys.html"><img src="../assets/w/lab-keys.webp" alt="" width="1000" height="900" decoding="async" loading="lazy"><h3>IT Lab Keys</h3></a><p>مفاتيح المختبرات</p></article><article><a href="it-attendance.html"><img src="../assets/w/it-attendance.webp" alt="" width="1000" height="900" decoding="async" loading="lazy"><h3>IT Attendance</h3></a><p>منصة الحضور والامتحانات</p></article></div></section>
+<nav class="pager" aria-label="السابق / التالي"><a href="it-division.html"><span>السابق</span>IT Division Platform</a><a href="lab-keys.html"><span>التالي</span>IT Lab Keys</a></nav>
+<maker-card lang="ar"></maker-card></div>
 </main>
-
-<footer>
-  <div class="wrap">
-    <p class="signature" aria-hidden="true">وارث العوادي</p>
-    <div class="foot"><span>© 2026 وارث محمد العوادي · صُنع في النجف</span><nav aria-label="footer"><a href="../cv.html">السيرة</a><a href="../profile.html">الملف المهني</a><a href="../cases/">دراسات الحالة</a><a href="../hub.html">مركز AI</a><a href="../feed.xml">RSS</a></nav></div>
-  </div>
-</footer>
-
-<div class="palette" role="dialog" aria-modal="true" aria-label="بحث"><div class="palette-box"><input type="text" aria-label="بحث" autocomplete="off"><ul role="listbox"></ul><div class="palette-foot"></div></div></div>
+<footer class="foot"><div class="wrap"><p>© 2026 وارث محمد العوادي، النجف</p><nav aria-label="footer"><a href="../cv.html">السيرة</a><a href="../profile.html">الملف المهني</a><a href="../cases/">دراسات الحالة</a><a href="../hub.html">مركز AI</a><a href="../feed.xml">RSS</a></nav></div></footer>
 <div class="toast" role="status" aria-live="polite"></div>
-<script src="../assets/home.js?v=5" defer></script><script src="../assets/projects.js?v=2" defer></script>
+<script src="../assets/site.js?v=8" defer></script><script src="../assets/maker-card.js" defer></script>
 </body>
 </html>

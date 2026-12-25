@@ -1,189 +1,64 @@
 <!doctype html>
-<html lang="en" dir="ltr" class="no-js" data-theme="dark">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>IT 8085 — Intel 8085 lab | Warith Al-Awadi</title>
-<meta name="description" content="An Intel 8085 lab in the browser and on desktop, with trainer-kit emulation, working offline. Trainer kits are few and students can&#x27;t take them home.">
-<meta name="author" content="Warith Al-Awadi — وارث محمد العوادي">
+<title>IT 8085, Intel 8085 lab | Warith Al-Awadi</title>
+<meta name="description" content="An Intel 8085 lab in the browser and on desktop, with trainer-kit emulation, working offline. Trainer kits are few and students can't take them home.">
+<meta name="author" content="Warith Al-Awadi, وارث محمد العوادي">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<meta name="keywords" content="IT 8085, Intel 8085 lab, Vanilla JS, Service Worker PWA, Electron 45, NSIS, وارث العوادي, Warith Al-Awadi">
-<meta name="theme-color" content="#06080f">
+<meta name="theme-color" content="#ff6238">
 <link rel="canonical" href="https://warithh.github.io/lof9x/en/p/it-8085.html">
 <link rel="alternate" hreflang="ar" href="https://warithh.github.io/lof9x/p/it-8085.html">
 <link rel="alternate" hreflang="en" href="https://warithh.github.io/lof9x/en/p/it-8085.html">
 <link rel="alternate" hreflang="x-default" href="https://warithh.github.io/lof9x/p/it-8085.html">
-<link rel="alternate" type="application/rss+xml" title="Warith Al-Awadi — AI updates" href="https://warithh.github.io/lof9x/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Warith Al-Awadi, AI updates" href="https://warithh.github.io/lof9x/feed.xml">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="Warith Al-Awadi — lof9x">
-<meta property="og:title" content="IT 8085 — Intel 8085 lab | Warith Al-Awadi">
-<meta property="og:description" content="An Intel 8085 lab in the browser and on desktop, with trainer-kit emulation, working offline. Trainer kits are few and students can&#x27;t take them home.">
+<meta property="og:site_name" content="Warith Al-Awadi">
+<meta property="og:title" content="IT 8085, Intel 8085 lab | Warith Al-Awadi">
+<meta property="og:description" content="An Intel 8085 lab in the browser and on desktop, with trainer-kit emulation, working offline. Trainer kits are few and students can't take them home.">
 <meta property="og:url" content="https://warithh.github.io/lof9x/en/p/it-8085.html">
 <meta property="og:image" content="https://warithh.github.io/lof9x/assets/p/og/it-8085.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="IT 8085 — Intel 8085 lab">
 <meta property="og:locale" content="en_US">
-<meta property="og:locale:alternate" content="ar_IQ">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="IT 8085 — Intel 8085 lab | Warith Al-Awadi">
-<meta name="twitter:description" content="An Intel 8085 lab in the browser and on desktop, with trainer-kit emulation, working offline. Trainer kits are few and students can&#x27;t take them home.">
-<meta name="twitter:image" content="https://warithh.github.io/lof9x/assets/p/og/it-8085.jpg">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../../assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
 <link rel="manifest" href="../../manifest.webmanifest">
 <link rel="me" href="https://github.com/Warithh"><link rel="me" href="https://www.linkedin.com/in/%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B9%D9%88%D8%A7%D8%AF%D9%8A-835836319">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600;700&display=swap">
-<link rel="preload" as="image" href="../../assets/p/it-8085.webp" type="image/webp">
-<link rel="stylesheet" href="../../assets/home.css?v=4"><link rel="stylesheet" href="../../assets/projects.css?v=2">
+<link rel="preload" href="../../assets/fonts/rubik-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/site.css?v=8">
 <script>try{var t=localStorage.getItem("lof9x-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "WebPage",
-   "@id": "https://warithh.github.io/lof9x/en/p/it-8085.html#page",
-   "url": "https://warithh.github.io/lof9x/en/p/it-8085.html",
-   "name": "IT 8085 — Intel 8085 lab | Warith Al-Awadi",
-   "description": "An Intel 8085 lab in the browser and on desktop, with trainer-kit emulation, working offline. Trainer kits are few and students can't take them home.",
-   "inLanguage": "en",
-   "isPartOf": {
-    "@id": "https://warithh.github.io/lof9x/#website"
-   },
-   "about": {
-    "@id": "https://warithh.github.io/lof9x/en/p/it-8085.html#app"
-   },
-   "primaryImageOfPage": "https://warithh.github.io/lof9x/assets/p/it-8085.webp",
-   "dateModified": "2026-12-17"
-  },
-  {
-   "@type": "SoftwareApplication",
-   "@id": "https://warithh.github.io/lof9x/en/p/it-8085.html#app",
-   "name": "IT 8085 — Intel 8085 lab",
-   "alternateName": "IT 8085",
-   "description": "An Intel 8085 lab in the browser and on desktop, with trainer-kit emulation, working offline.",
-   "abstract": "Trainer kits are few and students can't take them home.",
-   "url": "https://warithh.github.io/lof9x/en/p/it-8085.html",
-   "image": [
-    "https://warithh.github.io/lof9x/assets/p/it-8085.webp",
-    "https://warithh.github.io/lof9x/assets/p/og/it-8085.jpg"
-   ],
-   "inLanguage": "en",
-   "author": {
-    "@id": "https://warithh.github.io/lof9x/#person"
-   },
-   "creator": {
-    "@id": "https://warithh.github.io/lof9x/#person"
-   },
-   "keywords": "Vanilla JS, Service Worker PWA, Electron 45, NSIS",
-   "featureList": [
-    "Assembler with step/run/reset",
-    "Registers, memory and flow views",
-    "5585A trainer-kit emulation with the L command",
-    "Opcode table and one-byte calculator",
-    "Works on phones and offline"
-   ],
-   "applicationCategory": "EducationalApplication",
-   "operatingSystem": "Windows, Web",
-   "sameAs": [
-    "https://warithh.github.io/warith-8085/"
-   ]
-  },
-  {
-   "@type": "Person",
-   "@id": "https://warithh.github.io/lof9x/#person",
-   "name": "Warith Al-Awadi",
-   "url": "https://warithh.github.io/lof9x/"
-  },
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
-    {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Warith Al-Awadi",
-     "item": "https://warithh.github.io/lof9x/en/"
-    },
-    {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Projects",
-     "item": "https://warithh.github.io/lof9x/en/projects.html"
-    },
-    {
-     "@type": "ListItem",
-     "position": 3,
-     "name": "IT 8085",
-     "item": "https://warithh.github.io/lof9x/en/p/it-8085.html"
-    }
-   ]
-  }
- ]
-}
-</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://warithh.github.io/lof9x/en/p/it-8085.html#app","name":"IT 8085","description":"An Intel 8085 lab in the browser and on desktop, with trainer-kit emulation, working offline.","url":"https://warithh.github.io/warith-8085/","image":"https://warithh.github.io/lof9x/assets/w/it-8085.webp","inLanguage":"en","author":{"@id":"https://warithh.github.io/lof9x/#person"},"creator":{"@id":"https://warithh.github.io/lof9x/#person"},"keywords":"Vanilla JS, Service Worker PWA, Electron 45, NSIS","applicationCategory":"EducationalApplication","operatingSystem":"Windows, Web","featureList":["Assembler with step/run/reset","Registers, memory and flow views","5585A trainer-kit emulation with the L command","Opcode table and one-byte calculator","Works on phones and offline"]},{"@type":"Person","@id":"https://warithh.github.io/lof9x/#person","name":"Warith Mohammed Al-Awadi","url":"https://warithh.github.io/lof9x/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Warith Al-Awadi","item":"https://warithh.github.io/lof9x/en/"},{"@type":"ListItem","position":2,"name":"Projects","item":"https://warithh.github.io/lof9x/en/projects.html"},{"@type":"ListItem","position":3,"name":"IT 8085","item":"https://warithh.github.io/lof9x/en/p/it-8085.html"}]}]}</script>
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to content</a>
-<div class="progress" aria-hidden="true"></div>
-<div class="grain" aria-hidden="true"></div>
-
-<header class="nav">
-  <div class="nav-inner">
-    <a class="brand" href="../../en/" aria-label="Warith Al-Awadi — lof9x"><span class="brand-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="24" height="24" aria-hidden="true"><path d="M30 102 L22 66 L48 40" fill="none" stroke="#10131c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/><circle cx="66" cy="40" r="20" fill="none" stroke="#10131c" stroke-width="14"/><path d="M86 40 C86 80 68 100 30 102" fill="none" stroke="#10131c" stroke-width="14" stroke-linecap="round"/><circle cx="66" cy="40" r="5.5" fill="#10131c"/><circle cx="22" cy="66" r="5.5" fill="#10131c"/><circle cx="48" cy="40" r="4.5" fill="#10131c"/></svg></span><span><b>Warith Al-Awadi</b><small>lof9x · Najaf</small></span></a>
-    <nav class="nav-links" id="navLinks" aria-label="Menu"><a href="../../en/#work">Work</a><a href="../../en/#expertise">Expertise</a><a href="../../en/#about">About</a><a href="../../en/#writing">Writing</a><a href="../../en/#contact">Contact</a><a href="../../en/projects.html">All projects</a><a href="../../en/hub.html">AI hub</a></nav>
-    <div class="nav-tools">
-      <button class="icon-btn" type="button" data-palette aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="kbd">⌘K</span></button>
-      <button class="icon-btn" type="button" id="themeBtn" aria-label="Toggle theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z"/></svg></button>
-      <a class="icon-btn" href="../../p/it-8085.html" hreflang="ar" lang="ar" aria-label="العربية">ع</a>
-      <button class="icon-btn menu-btn" type="button" id="menuBtn" aria-controls="navLinks" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
-    </div>
-  </div>
-</header>
-
-<main id="main" class="pd" style="--pa:#ffb86b;--pb:#e05d5d">
-  <section class="pd-hero">
-    <div class="pd-glow" aria-hidden="true"></div>
-    <div class="wrap">
-      <nav class="crumbs rv" aria-label="breadcrumb"><a href="../../en/">Home</a><span>/</span><a href="../projects.html">Projects</a><span>/</span><b>IT 8085</b></nav>
-      <div class="proj-top rv"><span class="proj-n">08 / 18</span><span class="proj-cat">Simulators & labs</span><span class="status" style="position:static">Public</span></div>
-      <h1 class="rv" style="--d:.05s">IT 8085<small>Intel 8085 lab</small></h1>
-      <p class="lede rv" style="--d:.1s">An Intel 8085 lab in the browser and on desktop, with trainer-kit emulation, working offline.</p>
-      <div class="proj-metrics rv" style="--d:.15s"><div><b>0xD5</b><span>flag mask</span></div><div><b>21</b><span>tests</span></div></div>
-      <div class="cta rv pd-cta" style="--d:.2s"><a class="btn btn-primary" href="https://warithh.github.io/warith-8085/" target="_blank" rel="noopener">Live <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><button type="button" class="btn btn-ghost" data-print>Save as PDF ↓</button></div>
-    </div>
-  </section>
-  <div class="wrap"><a class="pd-cover rv" href="../../assets/p/it-8085.webp" data-lb="IT 8085 — Intel 8085 lab" aria-label="Zoom image"><img src="../../assets/p/it-8085.webp" alt="IT 8085 — Intel 8085 lab" width="1600" height="1000" fetchpriority="high"></a></div>
-  <section class="block pd-body"><div class="wrap pd-grid">
-    <div>
-      <h2>The problem</h2><p class="pd-prob">Trainer kits are few and students can&#x27;t take them home.</p>
-      <h2>What it does</h2><ul class="ticks"><li>Assembler with step/run/reset</li><li>Registers, memory and flow views</li><li>5585A trainer-kit emulation with the L command</li><li>Opcode table and one-byte calculator</li><li>Works on phones and offline</li></ul>
-    </div>
-    <div>
-      <h2>Under the hood</h2><ul class="tech"><li>core.js implements ALU flag rules (FLAG_MASK 0xD5, parity)</li><li>All 8 ALU operations plus their 8 immediate forms</li><li>Kit logic isolated in kit-monitor.js for testing</li><li>21 tests</li></ul>
-      <h2>Stack</h2><div class="chips"><a class="tchip" href="../projects.html?tech=Vanilla%20JS">Vanilla JS</a><a class="tchip" href="../projects.html?tech=Service%20Worker%20PWA">Service Worker PWA</a><a class="tchip" href="../projects.html?tech=Electron%2045">Electron 45</a><a class="tchip" href="../projects.html?tech=NSIS">NSIS</a></div><p class="techhint">Tap a technology to see other projects using it</p>
-      <div class="share"><h2>Share this project</h2><div class="share-row"><a href="https://wa.me/?text=IT%208085%20%E2%80%94%20Intel%208085%20lab%20https%3A%2F%2Fwarithh.github.io%2Flof9x%2Fen%2Fp%2Fit-8085.html" target="_blank" rel="noopener">WhatsApp</a><a href="https://t.me/share/url?url=https%3A%2F%2Fwarithh.github.io%2Flof9x%2Fen%2Fp%2Fit-8085.html&text=IT%208085%20%E2%80%94%20Intel%208085%20lab" target="_blank" rel="noopener">Telegram</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwarithh.github.io%2Flof9x%2Fen%2Fp%2Fit-8085.html" target="_blank" rel="noopener">LinkedIn</a><a href="https://x.com/intent/post?url=https%3A%2F%2Fwarithh.github.io%2Flof9x%2Fen%2Fp%2Fit-8085.html&text=IT%208085%20%E2%80%94%20Intel%208085%20lab" target="_blank" rel="noopener">X</a><button type="button" data-copy-link="https://warithh.github.io/lof9x/en/p/it-8085.html">Copy link</button></div></div>
-    </div>
-  </div></section>
-  <section class="block" style="padding-top:0"><div class="wrap">
-    <div class="pager"><a class="pg prev" href="it-circuits.html"><small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg> Previous</small><b>IT Circuits</b></a><a class="pg all" href="../projects.html">All projects · 18</a><a class="pg next" href="it-arduino.html"><small>Next <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></small><b>IT Arduino</b></a></div>
-    <h2 class="rel-h">Related projects</h2><div class="rel"><a class="card relc" href="it-circuits.html" style="--pa:#7cf0d0"><img src="../../assets/p/it-circuits-800.webp" alt="" loading="lazy" width="800" height="500"><div><small>Simulators & labs</small><b>IT Circuits</b><span>Analog &amp; digital circuit simulator</span></div></a><a class="card relc" href="it-arduino.html" style="--pa:#36d1c4"><img src="../../assets/p/it-arduino-800.webp" alt="" loading="lazy" width="800" height="500"><div><small>Simulators & labs</small><b>IT Arduino</b><span>Interactive Arduino lab</span></div></a><a class="card relc" href="it-attendance.html" style="--pa:#f0c36d"><img src="../../assets/p/it-attendance-800.webp" alt="" loading="lazy" width="800" height="500"><div><small>EdTech & exams</small><b>IT Attendance</b><span>Attendance &amp; exams platform</span></div></a></div>
-    <div class="cta rv" style="justify-content:center;margin-top:56px"><span style="align-self:center;color:var(--ink-2)">Want a system like this for your organisation?</span><a class="btn btn-primary" href="../../en/#contact">Let's talk <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
-  </div></section>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../../en/"><svg class="waw" viewBox="0 0 120 120" aria-hidden="true"><circle cx="66" cy="40" r="22" fill="none" stroke="currentColor" stroke-width="16"/><path d="M88 40C88 84 66 102 28 104" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round"/></svg><span>Warith Al-Awadi</span></a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Menu"><a href="../../en/projects.html">Projects</a><a href="../../en/#about">About</a><a href="../../en/hub.html">AI hub</a><a href="../../en/cv.html">CV</a><a href="../../en/#contact">Contact</a><a class="swap" href="../../p/it-8085.html" lang="ar" hreflang="ar">العربية</a></nav>
+<button class="theme" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg><span class="sr">Dark theme</span></button>
+</div></header>
+<main id="main" tabindex="-1">
+<div class="wrap page project">
+<nav class="crumbs" aria-label="breadcrumb"><a href="../../en/projects.html">Projects</a><span aria-hidden="true">/</span><a href="../../en/projects.html?cat=lab">Simulators and labs</a></nav>
+<div class="head"><div><h1>IT 8085</h1><p class="sub">Intel 8085 lab</p><p class="lead">An Intel 8085 lab in the browser and on desktop, with trainer-kit emulation, working offline.</p>
+<p class="acts"><a class="btn" href="https://warithh.github.io/warith-8085/">Open the site</a><a class="btn line" href="https://github.com/Warithh/warith-8085">Open on GitHub</a></p></div>
+<img src="../../assets/w/it-8085.webp" alt="IT 8085, Intel 8085 lab" width="1000" height="900" decoding="async" fetchpriority="high"></div>
+<dl class="facts"><div><dt>Status</dt><dd>Public</dd></div><div><dt>Code</dt><dd>Open on GitHub</dd></div><div><dt>automated tests</dt><dd><bdi>45</bdi></dd></div></dl>
+<div class="read"><section><h2>The problem</h2><p class="big">Trainer kits are few and students can't take them home.</p></section>
+<section><h2>What it does</h2><ul><li>Assembler with step/run/reset</li><li>Registers, memory and flow views</li><li>5585A trainer-kit emulation with the L command</li><li>Opcode table and one-byte calculator</li><li>Works on phones and offline</li></ul></section>
+<section><h2>Inside</h2><ul><li>core.js implements ALU flag rules (FLAG_MASK 0xD5, parity)</li><li>All 8 ALU operations plus their 8 immediate forms</li><li>Kit logic isolated in kit-monitor.js for testing</li><li>45 automated tests</li></ul></section>
+<section><h2>Built with</h2><p class="techs"><a href="../../en/projects.html?tech=Vanilla%20JS"><bdi>Vanilla JS</bdi></a><a href="../../en/projects.html?tech=Service%20Worker%20PWA"><bdi>Service Worker PWA</bdi></a><a href="../../en/projects.html?tech=Electron%2045"><bdi>Electron 45</bdi></a><a href="../../en/projects.html?tech=NSIS"><bdi>NSIS</bdi></a></p></section></div>
+<p class="share">Share: <a href="https://wa.me/?text=IT%208085%2C%20Intel%208085%20lab%20https%3A%2F%2Fwarithh.github.io%2Flof9x%2Fen%2Fp%2Fit-8085.html">WhatsApp</a><a href="https://t.me/share/url?url=https%3A%2F%2Fwarithh.github.io%2Flof9x%2Fen%2Fp%2Fit-8085.html&amp;text=IT%208085%2C%20Intel%208085%20lab">Telegram</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwarithh.github.io%2Flof9x%2Fen%2Fp%2Fit-8085.html">LinkedIn</a><button type="button" data-copy="https://warithh.github.io/lof9x/en/p/it-8085.html" data-done="Copied">Copy link</button></p>
+<section class="near"><h2>Related projects</h2><div class="grid"><article><a href="it-circuits.html"><img src="../../assets/w/it-circuits.webp" alt="" width="1000" height="900" decoding="async" loading="lazy"><h3>IT Circuits</h3></a><p>Analog &amp; digital circuit simulator</p></article><article><a href="it-arduino.html"><img src="../../assets/w/it-arduino.webp" alt="" width="1000" height="900" decoding="async" loading="lazy"><h3>IT Arduino</h3></a><p>Interactive Arduino lab</p></article><article><a href="it-attendance.html"><img src="../../assets/w/it-attendance.webp" alt="" width="1000" height="900" decoding="async" loading="lazy"><h3>IT Attendance</h3></a><p>Attendance &amp; exams platform</p></article></div></section>
+<nav class="pager" aria-label="Previous / Next"><a href="it-circuits.html"><span>Previous</span>IT Circuits</a><a href="it-arduino.html"><span>Next</span>IT Arduino</a></nav>
+<maker-card lang="en"></maker-card></div>
 </main>
-
-<footer>
-  <div class="wrap">
-    <p class="signature" aria-hidden="true">Warith</p>
-    <div class="foot"><span>© 2026 Warith Al-Awadi · Made in Najaf</span><nav aria-label="footer"><a href="../../cv.html">Résumé</a><a href="../../en/profile.html">Profile</a><a href="../../cases/">Case studies</a><a href="../../en/hub.html">AI hub</a><a href="../../feed.xml">RSS</a></nav></div>
-  </div>
-</footer>
-
-<div class="palette" role="dialog" aria-modal="true" aria-label="Search"><div class="palette-box"><input type="text" aria-label="Search" autocomplete="off"><ul role="listbox"></ul><div class="palette-foot"></div></div></div>
+<footer class="foot"><div class="wrap"><p>© 2026 Warith Mohammed Al-Awadi, Najaf</p><nav aria-label="footer"><a href="../../en/cv.html">CV</a><a href="../../en/profile.html">Profile</a><a href="../../en/cases/">Case studies</a><a href="../../en/hub.html">AI hub</a><a href="../../feed.xml">RSS</a></nav></div></footer>
 <div class="toast" role="status" aria-live="polite"></div>
-<script src="../../assets/home.js?v=5" defer></script><script src="../../assets/projects.js?v=2" defer></script>
+<script src="../../assets/site.js?v=8" defer></script><script src="../../assets/maker-card.js" defer></script>
 </body>
 </html>

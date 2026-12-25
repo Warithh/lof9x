@@ -1,32 +1,39 @@
-# lof9x — Warith Al-Awadi
+# lof9x
 
-Public site for **Warith Al-Awadi** (وارث محمد العوادي): applied AI, exam platforms, and college systems.
+The personal site of **Warith Al-Awadi** (وارث محمد العوادي), university lecturer and software developer at Al-Najaf Engineering Technical College.
 
-Live: [warithh.github.io/lof9x](https://warithh.github.io/lof9x/)
+**Live:** [Arabic](https://warithh.github.io/lof9x/) · [English](https://warithh.github.io/lof9x/en/)
 
-English page: [warithh.github.io/lof9x/en/](https://warithh.github.io/lof9x/en/) · Arabic: [warithh.github.io/lof9x](https://warithh.github.io/lof9x/)
+![The home page](assets/og/og-en.png)
 
-November note: [blog/november-2026-models.html](https://warithh.github.io/lof9x/blog/november-2026-models.html)
+## What is inside
 
-AI updates feed: [feed.xml](https://warithh.github.io/lof9x/feed.xml) — regenerate with `python scripts/build-feed.py` after editing `data/updates.json`.
+- 18 projects, each with its own page: the problem, what it does, and how it is built.
+- An AI hub: weekly picks, dated releases with their sources, and a searchable tools directory.
+- A CV that prints to PDF, case studies, and articles in both languages.
+- Light and dark themes, phone and desktop layouts, and offline reading after the first visit.
 
-## What is on the page
+## Editing
 
-- Real college projects and impact cases
-- A curated directory of AI tools
-- Dated AI releases with links to the original announcements
-- Professional CV, bilingual (Arabic and English)
-- Local learning journey with saved progress
-- Private on-page assistant, project inquiry flow, and PWA shell
-- Optional Node.js API for accounts, learner journeys, and inquiries (`backend/`)
+Every page is static and generated from the files in `data/` and `blog/`. There is nothing to install beyond Node.js.
 
-## API
+```
+node scripts/build-site.mjs
+python scripts/build-feed.py
+```
 
-The public page works without a server. To enable real accounts and server-side journeys, run `backend/server.mjs` and set the public HTTPS URL in `api-config.js`. See [`backend/README.md`](backend/README.md).
+| File | Holds |
+| --- | --- |
+| `data/site-projects.json` | The projects, in Arabic and English |
+| `data/updates.json`, `data/now.json`, `data/tools.json` | The AI hub |
+| `data/cv.json`, `data/cases.json`, `data/ideas.json` | CV, case studies and planned ideas |
+| `scripts/build-site.mjs` | Page templates and the home page text |
+| `assets/site.css`, `assets/site.js` | Design and behaviour |
 
-## Accounts
+After changing `site.css` or `site.js`, raise `V` in `build-site.mjs` and the cache name in `sw.js`.
 
-- GitHub: [github.com/Warithh](https://github.com/Warithh)
-- Instagram (personal): [@lof9x](https://www.instagram.com/lof9x)
-- Instagram (education): [@shlon.tech](https://www.instagram.com/shlon.tech)
-- Telegram: [t.me/lof99](https://t.me/lof99)
+`backend/` is an optional Node.js API and is not used by these pages.
+
+## Fonts
+
+[Rubik](https://github.com/googlefonts/rubik), under the SIL Open Font License (`assets/fonts/Rubik-OFL.txt`).

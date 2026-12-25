@@ -1,6 +1,6 @@
-// lof9x service worker v5: pages always come from the network first, so a new design is seen at once.
-const CACHE_NAME = "lof9x-v7-2026-12-26";
-const SHELL = ["./", "./en/", "./assets/home.css?v=4", "./assets/home.js?v=5", "./assets/portrait-800.webp", "./manifest.webmanifest"];
+// lof9x service worker v6: pages always come from the network first, so a new design is seen at once.
+const CACHE_NAME = "lof9x-v8-2026-12-26";
+const SHELL = ["./", "./en/", "./assets/site.css?v=8", "./assets/site.js?v=8", "./assets/fonts/rubik-arabic-wght-normal.woff2", "./assets/fonts/rubik-latin-wght-normal.woff2", "./assets/portrait-800.webp", "./manifest.webmanifest"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(SHELL)).catch(() => {}));

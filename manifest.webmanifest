@@ -1,12 +1,12 @@
 {
   "name": "Warith Al-Awadi — وارث العوادي",
   "short_name": "Warith",
-  "description": "Warith Al-Awadi (وارث محمد العوادي): AI engineer and university lecturer in Najaf, Iraq.",
+  "description": "Warith Al-Awadi (وارث محمد العوادي): university lecturer and software developer in Najaf, Iraq.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#06080f",
-  "theme_color": "#06080f",
+  "background_color": "#ff6238",
+  "theme_color": "#ff6238",
   "dir": "rtl",
   "lang": "ar",
   "icons": [

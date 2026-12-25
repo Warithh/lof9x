@@ -1,6 +1,6 @@
 # Warith Al-Awadi
 
-> Public profile of Warith Al-Awadi (وارث محمد العوادي), university lecturer and AI solutions engineer. The site is bilingual: Arabic and English.
+> Public profile of Warith Al-Awadi (وارث محمد العوادي), university lecturer, software and AI solutions developer. The site is bilingual: Arabic and English.
 
 Site: https://warithh.github.io/lof9x/
 Arabic home: https://warithh.github.io/lof9x/
@@ -11,7 +11,7 @@ LinkedIn: https://www.linkedin.com/in/%D9%88%D8%A7%D8%B1%D8%AB-%D9%85%D8%AD%D9%8
 CV: https://warithh.github.io/lof9x/cv.html
 GitHub: https://github.com/Warithh
 
-Projects (19, with technical details): https://warithh.github.io/lof9x/projects.html (Arabic), https://warithh.github.io/lof9x/en/projects.html (English)
+Projects (18, with technical details): https://warithh.github.io/lof9x/projects.html (Arabic), https://warithh.github.io/lof9x/en/projects.html (English)
 One page per project:
 - IT Attendance — Attendance & exams platform: https://warithh.github.io/lof9x/en/p/it-attendance.html
 - IT Quiz — Live quiz competitions: https://warithh.github.io/lof9x/en/p/it-quiz.html
@@ -28,7 +28,7 @@ One page per project:
 - Shlon Tech Office — A digital AI company: https://warithh.github.io/lof9x/en/p/shlon-company.html
 - Wi-Fi Analyzer — Wi-Fi analyzer: https://warithh.github.io/lof9x/en/p/wifi-analyzer.html
 - National Exam Practice — Arabic, English and computer skills: https://warithh.github.io/lof9x/en/p/exam-prep.html
-- Digital Rescuer — Safety game for kids: https://warithh.github.io/lof9x/en/p/digital-rescuer.html
+- Digital Rescuer — Safety game for kids, by Murtada Mustafa Al-Awadi: https://warithh.github.io/lof9x/en/p/digital-rescuer.html
 - Scratch Adventures — Scratch adventures with Badee: https://warithh.github.io/lof9x/en/p/scratch-booklet.html
 - Takleef — Daily duty roster: https://warithh.github.io/lof9x/en/p/takleef.html
 

@@ -1,0 +1,1562 @@
+[
+ {
+  "id": "it-attendance",
+  "cat": "edu",
+  "ar": {
+   "desc": "حضور بالـQR وامتحانات إلكترونية وورقية تُصحَّح بكاميرا الهاتف، على حاسوب الأستاذ ودون إنترنت. الأستاذ يضيع وقت المحاضرة في النداء والتصحيح، والإنترنت في القاعة غير مضمون.",
+   "name": "IT Attendance",
+   "sub": "منصة الحضور والامتحانات",
+   "status": "يُستخدم في الكلية",
+   "tag": "حضور بالـQR وامتحانات إلكترونية وورقية تُصحَّح بكاميرا الهاتف، على حاسوب الأستاذ ودون إنترنت.",
+   "metrics": [
+    [
+     "215",
+     "تعديلًا في git"
+    ],
+    [
+     "80",
+     "طالبًا متزامنًا"
+    ],
+    [
+     "v1.1.54",
+     "نسخة تنصيب"
+    ]
+   ],
+   "problem": "الأستاذ يضيع وقت المحاضرة في النداء والتصحيح، والإنترنت في القاعة غير مضمون.",
+   "does": [
+    "حضور عبر QR على هاتف الطالب مع قواعد تأخير زمنية",
+    "امتحانات من بنك أسئلة Excel بعدة نماذج تحت رمز واحد",
+    "تصحيح الامتحان الورقي بكاميرا الهاتف (OMR)",
+    "مراقبة حيّة وكشف خروج الطالب من صفحة الامتحان",
+    "عجلة أسماء وتقييم مشاركة",
+    "درجات نهائية بأوزان وأفضل N اختبارات وحدّ غياب"
+   ],
+   "inside": [
+    "قارئ OMR بـJavaScript خالص: عتبة تكيفية ← مكوّنات متصلة لأربع زوايا ← Homography من ملّيمترات A4 إلى بكسلات ← قراءة الفقاعات",
+    "شريط هوية 26 بت: 4 بدء + 16 معرّف + 6 تحقق",
+    "HTTPS محلي على المنفذ 5443 بشهادة CA خاصة بكل حاسوب تتجدد تلقائيًا عند تغيّر الـIP",
+    "SQLite WAL بمهلة 15 ثانية أنهى فشل ~7٪ من الحفظ مع 80 طالبًا متزامنين",
+    "هاتف واحد لكل طالب في الاتجاهين مع تنبيه انتحال",
+    "ترخيص بمفاتيح RSA مرتبطة بالجهاز، وCSRF على كل POST"
+   ]
+  },
+  "tech": [
+   "Python",
+   "Flask 3.1",
+   "SQLite WAL",
+   "segno QR",
+   "cryptography",
+   "PyInstaller",
+   "Inno Setup",
+   "Playwright"
+  ],
+  "related": [
+   "it-quiz",
+   "exam-prep",
+   "it-division"
+  ],
+  "app": {
+   "type": "SoftwareApplication",
+   "category": "EducationalApplication",
+   "os": "Windows, Web"
+  },
+  "en": {
+   "desc": "QR attendance plus online and paper exams graded by a phone camera, running on the lecturer's laptop with no internet. Lecturers lose class time to roll calls and grading, and classroom internet is unreliable.",
+   "name": "IT Attendance",
+   "sub": "Attendance & exams platform",
+   "status": "In use at the college",
+   "tag": "QR attendance plus online and paper exams graded by a phone camera, running on the lecturer's laptop with no internet.",
+   "metrics": [
+    [
+     "215",
+     "commit"
+    ],
+    [
+     "80",
+     "concurrent students"
+    ],
+    [
+     "v1.1.54",
+     "Windows installer"
+    ]
+   ],
+   "problem": "Lecturers lose class time to roll calls and grading, and classroom internet is unreliable.",
+   "does": [
+    "QR attendance on students' phones with late rules",
+    "Exams from an Excel bank, several forms under one code",
+    "Paper exams graded by the phone camera (OMR)",
+    "Live monitoring and leave-page detection",
+    "Name wheel with participation ratings",
+    "Final grades with weights, best-N quizzes and absence limits"
+   ],
+   "inside": [
+    "Pure-JS OMR: adaptive threshold → connected components for 4 corners → homography from A4 millimetres to pixels → bubble sampling",
+    "26-bit ID strip: 4 start + 16 ID + 6 check bits",
+    "Local HTTPS on port 5443 with a per-PC CA that re-signs when the IP changes",
+    "SQLite WAL with a 15 s timeout removed ~7% failed saves at 80 concurrent students",
+    "One student = one phone, both ways, with impersonation alerts",
+    "RSA-signed, machine-bound licences; CSRF on every POST"
+   ]
+  },
+  "live": "",
+  "case": "",
+  "repo": ""
+ },
+ {
+  "id": "it-quiz",
+  "cat": "edu",
+  "ar": {
+   "desc": "مسابقة حيّة بثلاث شاشات متزامنة: لوحة المقدّم، شاشة العرض، وهواتف الفرق والجمهور، دون إنترنت. مسابقات الكلية تُدار يدويًا على الورق والسبّورة.",
+   "name": "IT Quiz",
+   "sub": "بنك المعلومات — مسابقات حيّة",
+   "status": "يُستخدم في فعاليات الكلية",
+   "tag": "مسابقة حيّة بثلاث شاشات متزامنة: لوحة المقدّم، شاشة العرض، وهواتف الفرق والجمهور، دون إنترنت.",
+   "metrics": [
+    [
+     "0.1s",
+     "زمن التحديث"
+    ],
+    [
+     "150",
+     "جهازًا مختبرًا"
+    ],
+    [
+     "80",
+     "سؤالًا ثنائي اللغة"
+    ]
+   ],
+   "problem": "مسابقات الكلية تُدار يدويًا على الورق والسبّورة.",
+   "does": [
+    "هواتف الفرق تجيب وتقفل اختيارها",
+    "سؤال الجمهور: QR وتصويت 20 ثانية بعد موافقة المقدّم",
+    "نقاط سرعة ومكافأة تتابع حتى +150",
+    "استيراد الأسئلة من Excel/CSV وتقرير تحليلي",
+    "منصة تتويج وزر واحد لإدارة الجولة",
+    "مولّد أسئلة بالذكاء الاصطناعي يراجعه المقدّم"
+   ],
+   "inside": [
+    "قفل في الخادم يحدد أول ضغطة مقبولة",
+    "اختيار الفريق مخفي عن الجميع حتى لحظة الكشف",
+    "اختبار حمل: 150 جهازًا تستلم التحديث في ~0.1 ث (p95 = 0.12 ث)، و300 جهاز في ~0.6 ث",
+    "الأصوات مركّبة داخل المتصفح، والخطوط والأيقونات محلية بالكامل",
+    "دخول المقدّم برمز PIN وكوكي HTTP-only"
+   ]
+  },
+  "tech": [
+   "FastAPI",
+   "uvicorn",
+   "WebSockets",
+   "SQLite",
+   "openpyxl",
+   "Anthropic SDK"
+  ],
+  "related": [
+   "it-attendance",
+   "exam-prep",
+   "it-division"
+  ],
+  "app": {
+   "type": "SoftwareApplication",
+   "category": "EducationalApplication",
+   "os": "Windows, Web"
+  },
+  "en": {
+   "desc": "A live competition on three synced screens: host panel, projector and team/audience phones, fully offline. College contests were run by hand on paper and whiteboards.",
+   "name": "IT Quiz",
+   "sub": "Live quiz competitions",
+   "status": "Used at college events",
+   "tag": "A live competition on three synced screens: host panel, projector and team/audience phones, fully offline.",
+   "metrics": [
+    [
+     "0.1s",
+     "update latency"
+    ],
+    [
+     "150",
+     "devices tested"
+    ],
+    [
+     "80",
+     "bilingual questions"
+    ]
+   ],
+   "problem": "College contests were run by hand on paper and whiteboards.",
+   "does": [
+    "Team phones answer and lock their choice",
+    "Ask-the-audience: QR plus a 20 s vote after host approval",
+    "Speed points and streak bonus up to +150",
+    "Excel/CSV import and an analysis report",
+    "Podium screen and a one-button host flow",
+    "AI question generator with host review"
+   ],
+   "inside": [
+    "A server lock decides the first accepted buzz",
+    "A team's choice stays hidden until the reveal",
+    "Load test: 150 devices get each update in ~0.1 s (p95 0.12 s); 300 in ~0.6 s",
+    "Sound synthesised in the browser; fonts and icons all local",
+    "Host login with a PIN and an HTTP-only cookie"
+   ]
+  },
+  "live": "",
+  "case": "",
+  "repo": ""
+ },
+ {
+  "id": "it-division",
+  "cat": "college",
+  "ar": {
+   "desc": "نظام إنتاجي للمختبرات والحضور والامتحانات والحجوزات والتذاكر وسير عمل الكادر. عمل الشعبة موزّع على أوراق ومجموعات واتساب.",
+   "name": "IT Division Platform",
+   "sub": "منصة شعبة تكنولوجيا المعلومات",
+   "status": "يعمل في الإنتاج",
+   "tag": "نظام إنتاجي للمختبرات والحضور والامتحانات والحجوزات والتذاكر وسير عمل الكادر.",
+   "metrics": [],
+   "problem": "عمل الشعبة موزّع على أوراق ومجموعات واتساب.",
+   "does": [
+    "إدارة المختبرات والحجوزات",
+    "الحضور والامتحانات",
+    "تذاكر دعم فني",
+    "أدوار وصلاحيات للكادر",
+    "تحديث لحظي"
+   ],
+   "inside": [
+    "بيانات لحظية عبر Firestore",
+    "منطق الخادم في Cloud Functions",
+    "صلاحيات مبنية على الأدوار"
+   ]
+  },
+  "tech": [
+   "Flutter",
+   "Firebase",
+   "Firestore",
+   "Cloud Functions",
+   "RBAC"
+  ],
+  "related": [
+   "postgraduate",
+   "lab-keys",
+   "it-attendance"
+  ],
+  "app": {
+   "type": "SoftwareApplication",
+   "category": "BusinessApplication",
+   "os": "Windows, Web"
+  },
+  "en": {
+   "desc": "A production system for labs, attendance, exams, bookings, tickets and staff workflows. Division work was scattered across paper and WhatsApp groups.",
+   "name": "IT Division Platform",
+   "sub": "IT Division platform",
+   "status": "Live in production",
+   "tag": "A production system for labs, attendance, exams, bookings, tickets and staff workflows.",
+   "metrics": [],
+   "problem": "Division work was scattered across paper and WhatsApp groups.",
+   "does": [
+    "Labs and bookings",
+    "Attendance and exams",
+    "Support tickets",
+    "Staff roles and permissions",
+    "Realtime updates"
+   ],
+   "inside": [
+    "Realtime data on Firestore",
+    "Server logic in Cloud Functions",
+    "Role-based access control"
+   ]
+  },
+  "live": "https://edu-platform-najaf-prod-2026.web.app",
+  "case": "it-division",
+  "repo": ""
+ },
+ {
+  "id": "postgraduate",
+  "cat": "college",
+  "ar": {
+   "desc": "سجلات الطلبة والمناقشات والممتحنين والمالية لقسم الدراسات العليا، بنسخة تنصيب. مكتب الدراسات العليا يدير الرحلة البحثية والمالية بملفات متفرقة.",
+   "name": "Postgraduate System",
+   "sub": "منظومة إدارة الدراسات العليا",
+   "status": "سُلّم للكلية",
+   "tag": "سجلات الطلبة والمناقشات والممتحنين والمالية لقسم الدراسات العليا، بنسخة تنصيب.",
+   "metrics": [
+    [
+     "v2.2",
+     "نسخة تنصيب"
+    ],
+    [
+     "14",
+     "نسخة احتياطية موثّقة"
+    ]
+   ],
+   "problem": "مكتب الدراسات العليا يدير الرحلة البحثية والمالية بملفات متفرقة.",
+   "does": [
+    "رحلة الطالب وتبويب الخريجين",
+    "الممتحنون وملفاتهم",
+    "المالية والإيصالات",
+    "كتب شكر بصيغة Word",
+    "استيراد Excel وتقارير",
+    "سجل تدقيق وتحديثات موقّعة"
+   ],
+   "inside": [
+    "يستمع على 127.0.0.1 فقط",
+    "لا كلمات مرور افتراضية: التشغيل الأول يفرض كلمة مدير ≥ 10 أحرف",
+    "خروج تلقائي بعد 15 دقيقة خمول مع شاشة قفل",
+    "نسخ احتياطي يومي (14 نسخة) يُتحقق منه بـintegrity_check ومقارنة الصفوف، ومرآة USB بتنبيه بعد 7 أيام",
+    "التحديثات تُتحقق بمفتاح عام"
+   ]
+  },
+  "tech": [
+   "Flask 3.1",
+   "waitress",
+   "SQLite WAL",
+   "cryptography",
+   "openpyxl",
+   "pystray"
+  ],
+  "related": [
+   "it-division",
+   "lab-keys",
+   "it-attendance"
+  ],
+  "app": {
+   "type": "SoftwareApplication",
+   "category": "BusinessApplication",
+   "os": "Windows, Web"
+  },
+  "en": {
+   "desc": "Student records, defences, examiners and finance for the postgraduate office, shipped as an installer. The postgraduate office tracked research journeys and finance in scattered files.",
+   "name": "Postgraduate System",
+   "sub": "Postgraduate studies system",
+   "status": "Delivered to the college",
+   "tag": "Student records, defences, examiners and finance for the postgraduate office, shipped as an installer.",
+   "metrics": [
+    [
+     "v2.2",
+     "installer"
+    ],
+    [
+     "14",
+     "verified backups"
+    ]
+   ],
+   "problem": "The postgraduate office tracked research journeys and finance in scattered files.",
+   "does": [
+    "Student journey and graduates",
+    "Examiners and their files",
+    "Finance and receipts",
+    "Thank-you letters as Word documents",
+    "Excel import and reports",
+    "Audit log and signed updates"
+   ],
+   "inside": [
+    "Listens on 127.0.0.1 only",
+    "No default passwords: first run forces a ≥10-char admin password",
+    "Auto logout after 15 idle minutes, with a lock screen",
+    "Daily backups (14 kept) verified by integrity_check and row counts; USB mirror with a 7-day warning",
+    "Updates verified against a public key"
+   ]
+  },
+  "live": "",
+  "case": "graduate-studies",
+  "repo": ""
+ },
+ {
+  "id": "lab-keys",
+  "cat": "college",
+  "ar": {
+   "desc": "سجل تسليم واستلام مفاتيح المختبرات يحدد المفتاح من الجدول الأسبوعي ويقرأ QR الأستاذ بالكاميرا. لا أحد يعرف من أخذ مفتاح المختبر ومتى أعاده.",
+   "name": "IT Lab Keys",
+   "sub": "مفاتيح المختبرات",
+   "status": "يُستخدم في الشعبة",
+   "tag": "سجل تسليم واستلام مفاتيح المختبرات يحدد المفتاح من الجدول الأسبوعي ويقرأ QR الأستاذ بالكاميرا.",
+   "metrics": [
+    [
+     "9",
+     "مختبرات"
+    ],
+    [
+     "82",
+     "محاضرة أسبوعية"
+    ]
+   ],
+   "problem": "لا أحد يعرف من أخذ مفتاح المختبر ومتى أعاده.",
+   "does": [
+    "تعريف الأستاذ بـQR أمام الكاميرا أو بالهاتف أو بالاسم",
+    "تسليم واستلام تلقائي من الجدول (TCC1–9، 82 محاضرة)",
+    "استيراد جدول Word وطباعة بطاقات QR",
+    "نسخ احتياطي يومي يحتفظ بـ30 نسخة"
+   ],
+   "inside": [
+    "فك QR بـOpenCV في خيط خلفي",
+    "نافذة منع تكرار 4 ثوانٍ لنفس الرمز",
+    "مسارات الكاميرا تقبل 127.0.0.1 فقط",
+    "نافذة مبكرة 30 دقيقة قبل المحاضرة"
+   ]
+  },
+  "tech": [
+   "Python",
+   "ThreadingHTTPServer",
+   "pywebview",
+   "WebView2",
+   "SQLite",
+   "OpenCV"
+  ],
+  "related": [
+   "it-division",
+   "postgraduate",
+   "it-attendance"
+  ],
+  "app": {
+   "type": "SoftwareApplication",
+   "category": "BusinessApplication",
+   "os": "Windows, Web"
+  },
+  "en": {
+   "desc": "A key handover log that picks the key from the weekly timetable and reads the lecturer's QR with the camera. Nobody knew who took a lab key, or when it came back.",
+   "name": "IT Lab Keys",
+   "sub": "Lab key handover",
+   "status": "In use in the division",
+   "tag": "A key handover log that picks the key from the weekly timetable and reads the lecturer's QR with the camera.",
+   "metrics": [
+    [
+     "9",
+     "labs"
+    ],
+    [
+     "82",
+     "weekly sessions"
+    ]
+   ],
+   "problem": "Nobody knew who took a lab key, or when it came back.",
+   "does": [
+    "Identify by QR at the camera, by phone, or by name",
+    "Automatic checkout/return from the timetable (TCC1–9, 82 sessions)",
+    "Word timetable import and printed QR cards",
+    "Daily backups, 30 kept"
+   ],
+   "inside": [
+    "OpenCV QR decoding on a background thread",
+    "4 s de-duplication window per code",
+    "Camera routes accept 127.0.0.1 only",
+    "30-minute early window before a session"
+   ]
+  },
+  "live": "",
+  "case": "",
+  "repo": ""
+ },
+ {
+  "id": "it-toolkit",
+  "cat": "tools",
+  "ar": {
+   "desc": "عُدّة ويندوز محمولة على الفلاش لصيانة حواسيب المختبرات: تعريفات وبرامج وصحة وإصلاح. صيانة عشرات الحواسيب يدويًا تستهلك أيامًا.",
+   "name": "IT Toolkit",
+   "sub": "عُدّة مختبرات الحاسوب",
+   "status": "نسخة 2.0",
+   "tag": "عُدّة ويندوز محمولة على الفلاش لصيانة حواسيب المختبرات: تعريفات وبرامج وصحة وإصلاح.",
+   "metrics": [
+    [
+     "14",
+     "فحصًا صحيًا"
+    ],
+    [
+     "55",
+     "برنامجًا موثقًا"
+    ]
+   ],
+   "problem": "صيانة عشرات الحواسيب يدويًا تستهلك أيامًا.",
+   "does": [
+    "مواصفات عبر WMI وجرد CSV",
+    "تعريفات: pnputil وSnappy Driver Installer ونسخ DISM",
+    "حزمة أساسيات بـwinget تُثبّت دون إنترنت وبصمت",
+    "درجة صحة من 100 عبر 14 فحصًا لكل منها زر إصلاح",
+    "Windows Update عبر COM",
+    "أدوات إصلاح SFC وDISM وإعادة ضبط الشبكة"
+   ],
+   "inside": [
+    "يُترجم بـcsc.exe المرفق مع ويندوز دون أي SDK",
+    "نسخة الفلاش مقفلة بـHMAC(رقم القرص + الحجم)",
+    "‎--seal يسجّل ملفات الفلاش لكشف أي تغيير",
+    "‎ITK_DEMO=1 يخفي اسم الجهاز والرقم والـIP والـMAC في اللقطات",
+    "كتالوج 55 معرّف winget موثق"
+   ]
+  },
+  "tech": [
+   "C# 5",
+   "WPF",
+   ".NET Framework 4.x csc",
+   "WMI",
+   "winget",
+   "DISM"
+  ],
+  "related": [
+   "wifi-analyzer",
+   "takleef",
+   "it-attendance"
+  ],
+  "app": {
+   "type": "SoftwareApplication",
+   "category": "UtilitiesApplication",
+   "os": "Windows, Web"
+  },
+  "en": {
+   "desc": "A portable Windows toolkit on a USB drive for lab PCs: drivers, software, health and repair. Maintaining dozens of lab PCs by hand took days.",
+   "name": "IT Toolkit",
+   "sub": "Lab maintenance toolkit",
+   "status": "Version 2.0",
+   "tag": "A portable Windows toolkit on a USB drive for lab PCs: drivers, software, health and repair.",
+   "metrics": [
+    [
+     "14",
+     "health checks"
+    ],
+    [
+     "55",
+     "winget apps"
+    ]
+   ],
+   "problem": "Maintaining dozens of lab PCs by hand took days.",
+   "does": [
+    "Specs via WMI and a lab inventory CSV",
+    "Drivers: pnputil, Snappy Driver Installer, DISM backup",
+    "Essentials pack via winget, installed offline and silently",
+    "Health score /100 from 14 checks, each with a fix",
+    "Windows Update through COM",
+    "SFC, DISM and network reset repairs"
+   ],
+   "inside": [
+    "Compiles with the csc.exe shipped in Windows, no SDK",
+    "Flash build locked by HMAC(volume serial + size)",
+    "--seal records drive files so changes show",
+    "ITK_DEMO=1 hides PC name, serial, IP and MAC in screenshots",
+    "55 verified winget IDs"
+   ]
+  },
+  "live": "",
+  "case": "",
+  "repo": ""
+ },
+ {
+  "id": "it-circuits",
+  "cat": "lab",
+  "ar": {
+   "desc": "محاكي دوائر لطلبة الهندسة على الويب والحاسوب، بمحرك تحليل عددي حقيقي وأجهزة قياس. مختبرات الدوائر محدودة الأجهزة والوقت.",
+   "name": "IT Circuits",
+   "sub": "محاكي الدوائر التماثلية والرقمية",
+   "status": "نسخة 1.0 للحاسوب والويب",
+   "tag": "محاكي دوائر لطلبة الهندسة على الويب والحاسوب، بمحرك تحليل عددي حقيقي وأجهزة قياس.",
+   "metrics": [
+    [
+     "645",
+     "اختبارًا ناجحًا"
+    ],
+    [
+     "2",
+     "محركان"
+    ]
+   ],
+   "problem": "مختبرات الدوائر محدودة الأجهزة والوقت.",
+   "does": [
+    "محركان تماثلي ورقمي في Web Workers",
+    "راسم إشارة وفولتميتر وأميتر",
+    "جداول صدق وخرائط كارنو ومخططات توقيت",
+    "تحليل قدرة AC وثلاثي الأطوار",
+    "دوائر فرعية وتخطيط تلقائي",
+    "مختبرات صفّية بمصحّح تلقائي"
+   ],
+   "inside": [
+    "تجميع MNA في مصفوفة متفرقة مع LU بمحورية",
+    "Newton–Raphson مخمَّد مع gmin وsource stepping",
+    "تحليل عابر بشبه المنحرف يبدأ بـBackward-Euler وخطوات تكيفية بخطأ LTE",
+    "مسح AC",
+    "645 من 645 اختبارًا ناجحًا"
+   ]
+  },
+  "tech": [
+   "React 18",
+   "TypeScript 5.6",
+   "Vite 5",
+   "Zustand",
+   "Electron 45",
+   "Vitest",
+   "Playwright",
+   "PWA"
+  ],
+  "related": [
+   "it-8085",
+   "it-arduino",
+   "it-attendance"
+  ],
+  "app": {
+   "type": "SoftwareApplication",
+   "category": "EducationalApplication",
+   "os": "Windows, Web"
+  },
+  "en": {
+   "desc": "A circuit simulator for engineering students on web and desktop, with a real numerical engine and instruments. Circuit labs are short on equipment and time.",
+   "name": "IT Circuits",
+   "sub": "Analog & digital circuit simulator",
+   "status": "v1.0 desktop & web",
+   "tag": "A circuit simulator for engineering students on web and desktop, with a real numerical engine and instruments.",
+   "metrics": [
+    [
+     "645",
+     "tests passing"
+    ],
+    [
+     "2",
+     "engines"
+    ]
+   ],
+   "problem": "Circuit labs are short on equipment and time.",
+   "does": [
+    "Analog and digital engines in Web Workers",
+    "Oscilloscope, voltmeter, ammeter",
+    "Truth tables, K-maps, timing diagrams",
+    "AC power and three-phase analysis",
+    "Subcircuits and auto-layout",
+    "Classroom labs with an auto-checker"
+   ],
+   "inside": [
+    "MNA stamping into a sparse matrix with pivoted LU",
+    "Damped Newton–Raphson with gmin and source stepping",
+    "Trapezoidal transient with a backward-Euler start and adaptive LTE-controlled steps",
+    "AC sweep",
+    "645 / 645 tests pass"
+   ]
+  },
+  "live": "",
+  "case": "",
+  "repo": ""
+ },
+ {
+  "id": "it-8085",
+  "cat": "lab",
+  "ar": {
+   "desc": "مختبر معالج Intel 8085 في المتصفح والحاسوب مع محاكاة لوحة التدريب، يعمل دون إنترنت. لوحات التدريب قليلة ولا يأخذها الطالب للبيت.",
+   "name": "IT 8085",
+   "sub": "مختبر المعالج 8085",
+   "status": "منشور للعامة",
+   "tag": "مختبر معالج Intel 8085 في المتصفح والحاسوب مع محاكاة لوحة التدريب، يعمل دون إنترنت.",
+   "metrics": [
+    [
+     "45",
+     "اختبارًا آليًا"
+    ]
+   ],
+   "problem": "لوحات التدريب قليلة ولا يأخذها الطالب للبيت.",
+   "does": [
+    "مجمّع (Assembler) وتنفيذ خطوة بخطوة",
+    "عرض المسجلات والذاكرة والتدفق",
+    "محاكاة لوحة 5585A بأمر L",
+    "جدول الأكواد وحاسبة بايت واحد",
+    "يعمل على الهاتف ودون إنترنت"
+   ],
+   "inside": [
+    "core.js يطبّق قواعد أعلام الـALU (FLAG_MASK = 0xD5 والتكافؤ)",
+    "عمليات الـALU الثماني وصيغها الفورية الثماني",
+    "منطق اللوحة معزول في kit-monitor.js للاختبار",
+    "45 اختبارًا آليًا"
+   ]
+  },
+  "tech": [
+   "Vanilla JS",
+   "Service Worker PWA",
+   "Electron 45",
+   "NSIS"
+  ],
+  "related": [
+   "it-circuits",
+   "it-arduino",
+   "it-attendance"
+  ],
+  "app": {
+   "type": "SoftwareApplication",
+   "category": "EducationalApplication",
+   "os": "Windows, Web"
+  },
+  "en": {
+   "desc": "An Intel 8085 lab in the browser and on desktop, with trainer-kit emulation, working offline. Trainer kits are few and students can't take them home.",
+   "name": "IT 8085",
+   "sub": "Intel 8085 lab",
+   "status": "Public",
+   "tag": "An Intel 8085 lab in the browser and on desktop, with trainer-kit emulation, working offline.",
+   "metrics": [
+    [
+     "45",
+     "automated tests"
+    ]
+   ],
+   "problem": "Trainer kits are few and students can't take them home.",
+   "does": [
+    "Assembler with step/run/reset",
+    "Registers, memory and flow views",
+    "5585A trainer-kit emulation with the L command",
+    "Opcode table and one-byte calculator",
+    "Works on phones and offline"
+   ],
+   "inside": [
+    "core.js implements ALU flag rules (FLAG_MASK 0xD5, parity)",
+    "All 8 ALU operations plus their 8 immediate forms",
+    "Kit logic isolated in kit-monitor.js for testing",
+    "45 automated tests"
+   ]
+  },
+  "live": "https://warithh.github.io/warith-8085/",
+  "case": "",
+  "repo": "https://github.com/Warithh/warith-8085"
+ },
+ {
+  "id": "it-arduino",
+  "cat": "lab",
+  "ar": {
+   "desc": "يبني الطالب الدائرة على لوحة تجارب ويكتب الكود ويرى القطع تتفاعل، دون إنترنت. القطع تحترق والطلبة كُثر واللوحات قليلة.",
+   "name": "IT Arduino",
+   "sub": "مختبر أردوينو التفاعلي",
+   "status": "نسخة 1.15 مثبتة",
+   "tag": "يبني الطالب الدائرة على لوحة تجارب ويكتب الكود ويرى القطع تتفاعل، دون إنترنت.",
+   "metrics": [
+    [
+     "350",
+     "اختبارًا"
+    ],
+    [
+     "6",
+     "لوحات"
+    ],
+    [
+     "~100",
+     "مشروع"
+    ]
+   ],
+   "problem": "القطع تحترق والطلبة كُثر واللوحات قليلة.",
+   "does": [
+    "Uno وNano وMega وATmega328P وESP32 وRP2040",
+    "~100 مشروع و32 مثالًا رسميًا",
+    "حساسات تفاعلية: اسحب النار أو الثلج أو اليد",
+    "مهمات موجّهة بمدقق توصيل كهربائي",
+    "جولة ثلاثية الأبعاد ولحام متحرك",
+    "رفع الكود إلى لوحة حقيقية ومساعد ذكاء اصطناعي"
+   ],
+   "inside": [
+    "نموذج أطراف مطابق لـUno: 5V وpull-up وPWM وADC من 0 إلى 1023",
+    "الأعطال مسمّاة بسببها: «قصر على D8» و«تيار LED > 20mA»",
+    "التحقق كهربائي وليس بثقوب اللوحة",
+    "350 اختبارًا و116 بوابة سلوك وتخطيط وواقعية",
+    "أمثلة ESP32 الثمانية تُترجم بالمترجم الحقيقي"
+   ]
+  },
+  "tech": [
+   "Electron 45",
+   "React 19",
+   "Vite 6",
+   "Three.js",
+   "avr8js",
+   "@wokwi/elements",
+   "arduino-cli",
+   "Anthropic SDK"
+  ],
+  "related": [
+   "it-circuits",
+   "it-8085",
+   "it-attendance"
+  ],
+  "app": {
+   "type": "SoftwareApplication",
+   "category": "EducationalApplication",
+   "os": "Windows, Web"
+  },
+  "en": {
+   "desc": "Students wire a breadboard, write the sketch and watch the parts react, fully offline. Parts burn out, students are many and boards are few.",
+   "name": "IT Arduino",
+   "sub": "Interactive Arduino lab",
+   "status": "v1.15 installed",
+   "tag": "Students wire a breadboard, write the sketch and watch the parts react, fully offline.",
+   "metrics": [
+    [
+     "350",
+     "tests"
+    ],
+    [
+     "6",
+     "boards"
+    ],
+    [
+     "~100",
+     "projects"
+    ]
+   ],
+   "problem": "Parts burn out, students are many and boards are few.",
+   "does": [
+    "Uno, Nano, Mega, ATmega328P, ESP32, RP2040",
+    "~100 projects and 32 official examples",
+    "Interactive sensors: drag fire, ice or a hand",
+    "Guided missions with an electrical wiring checker",
+    "3D board tour and animated soldering",
+    "Upload to a real board, plus an AI helper"
+   ],
+   "inside": [
+    "Uno-accurate pin model: 5 V, pull-ups, PWM, 0–1023 ADC",
+    "Faults named by cause: 'short on D8', 'LED current > 20 mA'",
+    "Electrical wiring check, not by breadboard hole",
+    "350 tests plus 116 behaviour, layout and realism gates",
+    "All 8 ESP32 examples compile with the real compiler"
+   ]
+  },
+  "live": "",
+  "case": "",
+  "repo": ""
+ },
+ {
+  "id": "rafiq",
+  "cat": "ai",
+  "ar": {
+   "desc": "رفيق ذكي على سطح المكتب بكائن ثلاثي الأبعاد وكلمة إيقاظ «رفيق» ومحادثة صوتية وأدوات للحاسوب. المساعدات الصوتية لا تفهم العربية العراقية ولا تحترم خصوصية الحاسوب.",
+   "name": "Rafiq",
+   "sub": "رفيق — مساعد ويندوز العربي",
+   "status": "نموذج أولي يعمل",
+   "tag": "رفيق ذكي على سطح المكتب بكائن ثلاثي الأبعاد وكلمة إيقاظ «رفيق» ومحادثة صوتية وأدوات للحاسوب.",
+   "metrics": [
+    [
+     "3.0s",
+     "أول كلمة"
+    ],
+    [
+     "30",
+     "أداة MCP"
+    ],
+    [
+     "23/24",
+     "دقة الإيقاظ"
+    ]
+   ],
+   "problem": "المساعدات الصوتية لا تفهم العربية العراقية ولا تحترم خصوصية الحاسوب.",
+   "does": [
+    "كلمة إيقاظ مع مقاطعة أثناء الكلام",
+    "إجابات من الويب بمصادر",
+    "فتح البرامج وتنظيف الحاسوب بعد تأكيد",
+    "تذكيرات ومواقيت صلاة محسوبة محليًا",
+    "بطاقة صحة الحاسوب",
+    "رفيق ثلاثي الأبعاد بسبعة مزاجات"
+   ],
+   "inside": [
+    "عقل في Node sidecar على Claude Agent SDK بـ30 أداة كخادم MCP داخلي",
+    "الإيقاظ: محرك ويندوز أولًا ثم Whisper للمقاطع 0.25–1.1 ث؛ 23 من 24 بلا إيقاظ خاطئ",
+    "زمن أول كلمة من 14.4 ث إلى 3.0 ث",
+    "إيقاف الرسم عند إخفاء النافذة: المعالج من 3.67 إلى 0.47 ث لكل 10 ث",
+    "أي تغيير يسأل «أسويها؟» والحذف إلى سلة المحذوفات فقط",
+    "CSP صارم وصلاحيات IPC لكل نافذة ورمز جلسة 256 بت"
+   ]
+  },
+  "tech": [
+   "Tauri 2 (Rust)",
+   "React 19",
+   "TypeScript",
+   "Tailwind 4",
+   "Claude Agent SDK",
+   "MCP",
+   "edge-tts",
+   "whisper"
+  ],
+  "related": [
+   "nabd",
+   "speako",
+   "shlon-company"
+  ],
+  "app": {
+   "type": "SoftwareApplication",
+   "category": "DeveloperApplication",
+   "os": "Windows, Web"
+  },
+  "en": {
+   "desc": "A desktop companion with a 3D creature, the wake word 'Rafiq', voice chat and PC tools. Voice assistants don't understand Iraqi Arabic or respect the PC's privacy.",
+   "name": "Rafiq",
+   "sub": "Arabic desktop AI companion",
+   "status": "Working prototype",
+   "tag": "A desktop companion with a 3D creature, the wake word 'Rafiq', voice chat and PC tools.",
+   "metrics": [
+    [
+     "3.0s",
+     "first word"
+    ],
+    [
+     "30",
+     "MCP tools"
+    ],
+    [
+     "23/24",
+     "wake accuracy"
+    ]
+   ],
+   "problem": "Voice assistants don't understand Iraqi Arabic or respect the PC's privacy.",
+   "does": [
+    "Wake word with barge-in",
+    "Web answers with sources",
+    "Open apps and clean the PC after confirmation",
+    "Reminders and locally computed prayer times",
+    "PC health card",
+    "Three.js companion with 7 moods"
+   ],
+   "inside": [
+    "Brain: a Node sidecar on the Claude Agent SDK with 30 tools as an in-process MCP server",
+    "Wake: Windows engine first, then Whisper for 0.25–1.1 s clips; 23/24 caught, no false wakes",
+    "Time to first word cut from 14.4 s to 3.0 s",
+    "Rendering pauses when hidden: CPU 3.67 s → 0.47 s per 10 s",
+    "Every change asks first; deletes go to the Recycle Bin only",
+    "Strict CSP, per-window IPC permissions, 256-bit session token"
+   ]
+  },
+  "live": "",
+  "case": "",
+  "repo": ""
+ },
+ {
+  "id": "nabd",
+  "cat": "ai",
+  "ar": {
+   "desc": "يراقب وضعية الجسم بالكاميرا على الجهاز نفسه، ويسأل بالصوت عند الاشتباه بسقوط، ثم ينبّه المرافق. كبار السن وحدهم في البيت، والكاميرات التقليدية تنتهك الخصوصية.",
+   "name": "Nabd",
+   "sub": "نبض — مساعد رعاية بالكاميرا",
+   "status": "نموذج أولي — ليس جهازًا طبيًا",
+   "tag": "يراقب وضعية الجسم بالكاميرا على الجهاز نفسه، ويسأل بالصوت عند الاشتباه بسقوط، ثم ينبّه المرافق.",
+   "metrics": [
+    [
+     "0",
+     "إطار يُرفع"
+    ],
+    [
+     "AES-GCM",
+     "تشفير طرفي"
+    ]
+   ],
+   "problem": "كبار السن وحدهم في البيت، والكاميرات التقليدية تنتهك الخصوصية.",
+   "does": [
+    "حالات: جالس، واقف، يمشي، يقفز، مستلقٍ، اشتباه سقوط",
+    "قرار من تسلسل إطارات لا من إطار واحد",
+    "محرك قواعد بلا كود مع تصعيد",
+    "صوت عربي وإنجليزي بعبارات عراقية",
+    "وضع مرافق بالاقتران عبر QR",
+    "شاشة «وضع الغرفة» الليلية"
+   ],
+   "inside": [
+    "الفيديو لا يغادر الجهاز أبدًا",
+    "كل رسالة مشفرة AES-GCM بمفتاح موجود فقط داخل رمز الاقتران",
+    "نبضة حياة كل دقيقة، وتنبيه عند فقدان 3 نبضات",
+    "آلة حالات: مراقبة ← اشتباه ← تأكيد ← انتظار ← تصعيد ← إغلاق",
+    "25 اختبارًا للمحرك"
+   ]
+  },
+  "tech": [
+   "Node 20",
+   "MediaPipe Tasks Vision",
+   "Capacitor 9",
+   "Android",
+   "ntfy",
+   "AES-GCM"
+  ],
+  "related": [
+   "rafiq",
+   "speako",
+   "shlon-company"
+  ],
+  "app": {
+   "type": "SoftwareApplication",
+   "category": "DeveloperApplication",
+   "os": "Windows, Web"
+  },
+  "en": {
+   "desc": "Watches posture through the camera on the device, asks by voice on a suspected fall, then alerts a companion. Elderly people alone at home, and ordinary cameras invade privacy.",
+   "name": "Nabd",
+   "sub": "On-device care assistant",
+   "status": "Prototype — not a medical device",
+   "tag": "Watches posture through the camera on the device, asks by voice on a suspected fall, then alerts a companion.",
+   "metrics": [
+    [
+     "0",
+     "frames uploaded"
+    ],
+    [
+     "AES-GCM",
+     "end-to-end"
+    ]
+   ],
+   "problem": "Elderly people alone at home, and ordinary cameras invade privacy.",
+   "does": [
+    "States: sitting, standing, walking, jumping, lying, possible fall",
+    "Decisions from frame sequences, not single frames",
+    "No-code rules engine with escalation",
+    "Arabic and English voice with Iraqi phrases",
+    "Companion mode paired by QR",
+    "Night 'room mode' screen"
+   ],
+   "inside": [
+    "Video never leaves the device",
+    "Every message AES-GCM encrypted with a key that only exists in the pairing code",
+    "Heartbeat every minute; alert after 3 missed",
+    "State machine: monitor → suspect → confirm → wait → escalate → close",
+    "25 engine tests"
+   ]
+  },
+  "live": "",
+  "case": "",
+  "repo": ""
+ },
+ {
+  "id": "speako",
+  "cat": "ai",
+  "ar": {
+   "desc": "تطبيق صوتي أولًا لتعلّم المحادثة الإنجليزية للناطقين بالعربية، مع التميمة «بلبل». الطالب يقرأ الإنجليزية لكنه يخاف أن يتكلم.",
+   "name": "Speako",
+   "sub": "سبيكو — محادثة إنجليزية بالصوت",
+   "status": "نسخة 2.0 تجريبية",
+   "tag": "تطبيق صوتي أولًا لتعلّم المحادثة الإنجليزية للناطقين بالعربية، مع التميمة «بلبل».",
+   "metrics": [
+    [
+     "7",
+     "مواقف واقعية"
+    ],
+    [
+     "28",
+     "اختبارًا"
+    ]
+   ],
+   "problem": "الطالب يقرأ الإنجليزية لكنه يخاف أن يتكلم.",
+   "does": [
+    "محادثة بلا يدين مع كشف الصمت والمقاطعة",
+    "أوضاع: حر، تحدي 3 دقائق، «انقد إنجليزيتي»، مناظرة، IELTS 1–3، قصة",
+    "تصحيح واحد لكل دور يُشرح بلهجة المتعلم",
+    "مختبر نطق لأخطاء العرب: P/B وV/F وTH",
+    "بطاقات Leitner من أخطاء المتعلم نفسه",
+    "XP وسلاسل وشارات"
+   ],
+   "inside": [
+    "لا مفتاح API داخل التطبيق: كل الذكاء عبر الخادم",
+    "Gemini أولًا ثم Groq كاحتياط",
+    "عقل تجريبي دون إنترنت يكشف أخطاء العرب الشائعة",
+    "التميمة مرسومة ومتحركة بالكود مع مزامنة الشفاه",
+    "كل المؤثرات الصوتية مركّبة بسكربت"
+   ]
+  },
+  "tech": [
+   "Flutter",
+   "Dart 3",
+   "Riverpod 3",
+   "go_router",
+   "Supabase Edge Functions",
+   "Gemini",
+   "Groq"
+  ],
+  "related": [
+   "rafiq",
+   "nabd",
+   "shlon-company"
+  ],
+  "app": {
+   "type": "SoftwareApplication",
+   "category": "DeveloperApplication",
+   "os": "Windows, Web"
+  },
+  "en": {
+   "desc": "A voice-first app for Arabic speakers to practise English conversation, with the mascot Bulbul. Students read English but are afraid to speak it.",
+   "name": "Speako",
+   "sub": "Voice-first English speaking coach",
+   "status": "v2.0 beta",
+   "tag": "A voice-first app for Arabic speakers to practise English conversation, with the mascot Bulbul.",
+   "metrics": [
+    [
+     "7",
+     "real-life scenarios"
+    ],
+    [
+     "28",
+     "tests"
+    ]
+   ],
+   "problem": "Students read English but are afraid to speak it.",
+   "does": [
+    "Hands-free talk with silence detection and barge-in",
+    "Modes: free talk, 3-min challenge, Roast my English, debate, IELTS 1–3, story",
+    "One correction per turn, explained in the learner's dialect",
+    "Pronunciation lab for P/B, V/F, TH",
+    "Leitner cards built from the learner's own mistakes",
+    "XP, streaks and badges"
+   ],
+   "inside": [
+    "No API key in the app; live AI goes through the backend",
+    "Gemini first, Groq as fallback",
+    "Offline demo brain detects common Arab learner errors",
+    "Mascot drawn and animated in code with lip-sync",
+    "All sound effects synthesised by a script"
+   ]
+  },
+  "live": "",
+  "case": "",
+  "repo": ""
+ },
+ {
+  "id": "shlon-company",
+  "cat": "ai",
+  "ar": {
+   "desc": "شركة عربية رقمية: ستة موظفين بالذكاء الاصطناعي يعملون عبر Claude Code داخل مكتب ثلاثي الأبعاد. صناعة المحتوى والخطط تحتاج فريقًا كاملًا.",
+   "name": "Shlon Tech Office",
+   "sub": "شركة شلون تك الرقمية",
+   "status": "نموذج أولي",
+   "tag": "شركة عربية رقمية: ستة موظفين بالذكاء الاصطناعي يعملون عبر Claude Code داخل مكتب ثلاثي الأبعاد.",
+   "metrics": [
+    [
+     "6",
+     "موظفين"
+    ],
+    [
+     "$3",
+     "سقف يومي"
+    ]
+   ],
+   "problem": "صناعة المحتوى والخطط تحتاج فريقًا كاملًا.",
+   "does": [
+    "طابور مهام يعمل تلقائيًا واحدة بعد أخرى",
+    "سقف تكلفة يومي (3$ افتراضيًا)",
+    "اجتماع صباحي 9 ص يقترح 3–5 مهام للموافقة",
+    "ذاكرة لكل موظف",
+    "موافقة أو إرجاع كل مُخرَج بملاحظة",
+    "كاميرا «المخرج» تتبع من يعمل"
+   ],
+   "inside": [
+    "حركات المكتب مأخوذة من أحداث المهام الحقيقية فقط",
+    "كاميرا متعامدة متساوية القياس",
+    "مشرف يعيد التشغيل تلقائيًا مع ويندوز",
+    "الإنسان يوافق على كل مُخرَج"
+   ]
+  },
+  "tech": [
+   "Node 20",
+   "Three.js",
+   "Claude Code",
+   "docx",
+   "exceljs",
+   "playwright-core"
+  ],
+  "related": [
+   "rafiq",
+   "nabd",
+   "speako"
+  ],
+  "app": {
+   "type": "SoftwareApplication",
+   "category": "DeveloperApplication",
+   "os": "Windows, Web"
+  },
+  "en": {
+   "desc": "Six AI employees working through Claude Code inside a 3D isometric office. Content and planning need a whole team.",
+   "name": "Shlon Tech Office",
+   "sub": "A digital AI company",
+   "status": "Prototype",
+   "tag": "Six AI employees working through Claude Code inside a 3D isometric office.",
+   "metrics": [
+    [
+     "6",
+     "AI employees"
+    ],
+    [
+     "$3",
+     "daily cap"
+    ]
+   ],
+   "problem": "Content and planning need a whole team.",
+   "does": [
+    "Auto-running task queue",
+    "Daily cost cap ($3 default)",
+    "9 am meeting proposing 3–5 tasks for approval",
+    "Per-employee memory",
+    "Approve or return each deliverable",
+    "'Director' camera following whoever works"
+   ],
+   "inside": [
+    "Office animation driven only by real task events",
+    "Orthographic isometric camera",
+    "Supervisor auto-restarts with Windows",
+    "A human approves every deliverable"
+   ]
+  },
+  "live": "",
+  "case": "",
+  "repo": ""
+ },
+ {
+  "id": "wifi-analyzer",
+  "cat": "tools",
+  "ar": {
+   "desc": "يختار أفضل شبكة للاتصال وأفضل قناة للراوتر بستة عوامل، لا بقوة الإشارة وحدها. أقوى إشارة ليست دائمًا أسرع اتصال.",
+   "name": "Wi-Fi Analyzer",
+   "sub": "محلل الواي فاي",
+   "status": "نسخة 3.0",
+   "tag": "يختار أفضل شبكة للاتصال وأفضل قناة للراوتر بستة عوامل، لا بقوة الإشارة وحدها.",
+   "metrics": [
+    [
+     "6",
+     "عوامل موزونة"
+    ],
+    [
+     "24",
+     "اختبارًا"
+    ]
+   ],
+   "problem": "أقوى إشارة ليست دائمًا أسرع اتصال.",
+   "does": [
+    "4 واجهات: نظرة عامة، أفضل شبكة، القنوات، كل الشبكات",
+    "زر اتصال مباشر",
+    "تنبيه عند وجود نقطة أفضل لنفس الشبكة",
+    "واجهة أوامر بمخرجات JSON",
+    "عربي RTL ووضعان فاتح وداكن"
+   ],
+   "inside": [
+    "درجة 0–100: سرعة 26٪، إشارة 22٪، نظافة القناة 18٪، أمان 16٪، وقت البث 12٪، ثبات 6٪",
+    "سقوف: شبكة مفتوحة 45، تشفير قديم 60، إشارة ضعيفة 35",
+    "الإنتاجية = PHY × 0.6 × معامل MCS × وقت البث الحر",
+    "SINR محسوب أمام الجيران المتداخلين بوزن وقت بثهم",
+    "لا يتعامل مع كلمات المرور أبدًا"
+   ]
+  },
+  "tech": [
+   "Python",
+   "netsh wlan",
+   "pywebview",
+   "PyInstaller"
+  ],
+  "related": [
+   "it-toolkit",
+   "takleef",
+   "it-attendance"
+  ],
+  "app": {
+   "type": "SoftwareApplication",
+   "category": "UtilitiesApplication",
+   "os": "Windows, Web"
+  },
+  "en": {
+   "desc": "Picks the best network to join and the best router channel from six factors, not signal alone. The strongest signal is not always the fastest link.",
+   "name": "Wi-Fi Analyzer",
+   "sub": "Wi-Fi analyzer",
+   "status": "Version 3.0",
+   "tag": "Picks the best network to join and the best router channel from six factors, not signal alone.",
+   "metrics": [
+    [
+     "6",
+     "weighted factors"
+    ],
+    [
+     "24",
+     "tests"
+    ]
+   ],
+   "problem": "The strongest signal is not always the fastest link.",
+   "does": [
+    "4 views: overview, best network, channels, all networks",
+    "One-click connect",
+    "Alert when a better AP of the same network is near",
+    "CLI with JSON output",
+    "Arabic RTL, dark and light"
+   ],
+   "inside": [
+    "0–100 score: speed 26%, signal 22%, clean channel 18%, security 16%, airtime 12%, stability 6%",
+    "Caps: open 45, legacy encryption 60, weak signal 35",
+    "Throughput = PHY × 0.6 × MCS factor × free airtime",
+    "SINR against overlapping neighbours weighted by their airtime",
+    "Never handles passwords"
+   ]
+  },
+  "live": "",
+  "case": "",
+  "repo": ""
+ },
+ {
+  "id": "exam-prep",
+  "cat": "edu",
+  "ar": {
+   "desc": "منصة واحدة للتدرب على الامتحان الوطني في العربية والإنجليزية والحاسوب، مع مصدر لكل جواب. الطلبة يحتاجون تدريبًا مجانيًا يعمل على الهاتف.",
+   "name": "تدريب الوطني",
+   "sub": "National Exam Practice",
+   "status": "منشورة للعامة",
+   "tag": "منصة واحدة للتدرب على الامتحان الوطني في العربية والإنجليزية والحاسوب، مع مصدر لكل جواب.",
+   "metrics": [
+    [
+     "303",
+     "سؤال بمصدره"
+    ]
+   ],
+   "problem": "الطلبة يحتاجون تدريبًا مجانيًا يعمل على الهاتف.",
+   "does": [
+    "امتحانات بمؤقت للعربية والإنجليزية والحاسوب",
+    "تدريب حسب الموضوع ودفتر للأخطاء",
+    "شرح ومصدر لكل جواب",
+    "يعمل على الهاتف ودون إنترنت"
+   ],
+   "inside": [
+    "صفحات ثابتة سريعة بلا خادم",
+    "نشر مجاني على GitHub Pages"
+   ]
+  },
+  "tech": [
+   "HTML",
+   "JavaScript",
+   "Assessment UX",
+   "GitHub Pages"
+  ],
+  "related": [
+   "it-attendance",
+   "it-quiz",
+   "it-division"
+  ],
+  "app": {
+   "type": "SoftwareApplication",
+   "category": "EducationalApplication",
+   "os": "Windows, Web"
+  },
+  "en": {
+   "desc": "One site to practise for the Iraqi national Arabic, English and computer exams, with a source for every answer. Students need free practice that works on a phone.",
+   "name": "National Exam Practice",
+   "sub": "Arabic, English and computer skills",
+   "status": "Public",
+   "tag": "One site to practise for the Iraqi national Arabic, English and computer exams, with a source for every answer.",
+   "metrics": [
+    [
+     "303",
+     "sourced questions"
+    ]
+   ],
+   "problem": "Students need free practice that works on a phone.",
+   "does": [
+    "Timed Arabic, English and computer exams",
+    "Practice by topic and a notebook of mistakes",
+    "An explanation and a source for every answer",
+    "Works on a phone and offline"
+   ],
+   "inside": [
+    "Fast static pages, no server",
+    "Free hosting on GitHub Pages"
+   ]
+  },
+  "live": "https://warithh.github.io/watani-exam/",
+  "case": "",
+  "repo": "https://github.com/Warithh/watani-exam"
+ },
+ {
+  "id": "digital-rescuer",
+  "cat": "kids",
+  "ar": {
+   "desc": "تطبيق تفاعلي يعلّم الأطفال السلامة: الحريق والكهرباء وعبور الشارع، بُني لتخرج نادي أبدع. دروس السلامة للأطفال مملة وتُنسى.",
+   "name": "المنقذ الرقمي",
+   "sub": "Digital Rescuer",
+   "status": "منشور للعامة",
+   "tag": "تطبيق تفاعلي يعلّم الأطفال السلامة: الحريق والكهرباء وعبور الشارع، بُني لتخرج نادي أبدع.",
+   "metrics": [
+    [
+     "1001",
+     "مبرمج صغير"
+    ]
+   ],
+   "problem": "دروس السلامة للأطفال مملة وتُنسى.",
+   "does": [
+    "سيناريو بثلاثة خيارات وشرح للآمن منها",
+    "نقاط وشارات بلا تكرار عند الإعادة",
+    "لوحة وليّ أمر برمز PIN لكتابة مهمات خاصة",
+    "يعمل دون إنترنت كـPWA",
+    "نسخ احتياطي محلي"
+   ],
+   "inside": [
+    "حالة كاملة في localStorage",
+    "PWA يعمل بعد أول زيارة دون إنترنت"
+   ]
+  },
+  "tech": [
+   "HTML",
+   "CSS",
+   "JavaScript",
+   "Service Worker",
+   "SVG",
+   "GitHub Pages"
+  ],
+  "related": [
+   "scratch-booklet",
+   "it-attendance",
+   "it-quiz"
+  ],
+  "app": {
+   "type": "SoftwareApplication",
+   "category": "EducationalApplication",
+   "os": "Windows, Web"
+  },
+  "en": {
+   "desc": "An interactive app teaching children safety: fire, electricity and crossing the road, built for the Ibda' club graduation. Safety lessons for kids are dull and forgotten.",
+   "name": "Digital Rescuer",
+   "sub": "Safety game for kids",
+   "status": "Public",
+   "tag": "An interactive app teaching children safety: fire, electricity and crossing the road, built for the Ibda' club graduation.",
+   "metrics": [
+    [
+     "1001",
+     "young programmers"
+    ]
+   ],
+   "problem": "Safety lessons for kids are dull and forgotten.",
+   "does": [
+    "Three-choice scenarios with the safe answer explained",
+    "Points and badges, no duplicates on replay",
+    "PIN-protected parent dashboard for custom missions",
+    "Offline PWA",
+    "Local backup"
+   ],
+   "inside": [
+    "Full state in localStorage",
+    "PWA works offline after the first visit"
+   ]
+  },
+  "by": {
+   "ar": "مرتضى مصطفى العوادي",
+   "en": "Murtada Mustafa Al-Awadi"
+  },
+  "live": "https://warithh.github.io/digital-rescuer/",
+  "case": "",
+  "repo": "https://github.com/Warithh/digital-rescuer"
+ },
+ {
+  "id": "scratch-booklet",
+  "cat": "kids",
+  "ar": {
+   "desc": "كتيب برمجة ملوّن للأعمار 9–12 بستة مشاريع أصلية، يُولَّد بالكامل من الكود بالعربية والإنجليزية. مواد سكراتش العربية قليلة وضعيفة الإخراج.",
+   "name": "مغامرات سكراتش",
+   "sub": "كتيب برمجة مع بديع",
+   "status": "قيد المراجعة",
+   "tag": "كتيب برمجة ملوّن للأعمار 9–12 بستة مشاريع أصلية، يُولَّد بالكامل من الكود بالعربية والإنجليزية.",
+   "metrics": [
+    [
+     "6",
+     "مشاريع"
+    ],
+    [
+     "116",
+     "صفحة"
+    ]
+   ],
+   "problem": "مواد سكراتش العربية قليلة وضعيفة الإخراج.",
+   "does": [
+    "56 صفحة عربي و60 إنجليزي بحجم A5",
+    "ستة مشاريع أصلية بتميمة «بديع»",
+    "لقطات حقيقية من محرر سكراتش الرسمي",
+    "ملفات .sb3 حقيقية لكل مشروع"
+   ],
+   "inside": [
+    "content.js ← build.js (HTML) ← render.js (PDF)",
+    "sb3.mjs يحوّل نص scratchblocks إلى ملفات .sb3 حقيقية",
+    "اللقطات من scratch-gui 5.3.0 مشغّل محليًا"
+   ]
+  },
+  "tech": [
+   "Node.js",
+   "puppeteer-core",
+   "pdf-lib",
+   "scratch-gui 5.3",
+   "scratchblocks"
+  ],
+  "related": [
+   "digital-rescuer",
+   "it-attendance",
+   "it-quiz"
+  ],
+  "app": {
+   "type": "CreativeWork"
+  },
+  "en": {
+   "desc": "A colour coding booklet for ages 9–12 with six original projects, generated entirely from code in Arabic and English. Arabic Scratch material is scarce and poorly produced.",
+   "name": "Scratch Adventures",
+   "sub": "Scratch adventures with Badee",
+   "status": "In review",
+   "tag": "A colour coding booklet for ages 9–12 with six original projects, generated entirely from code in Arabic and English.",
+   "metrics": [
+    [
+     "6",
+     "projects"
+    ],
+    [
+     "116",
+     "pages"
+    ]
+   ],
+   "problem": "Arabic Scratch material is scarce and poorly produced.",
+   "does": [
+    "56 Arabic and 60 English A5 pages",
+    "Six original projects with the mascot Badee",
+    "Real screenshots from the official Scratch editor",
+    "Real .sb3 files for every project"
+   ],
+   "inside": [
+    "content.js → build.js (HTML) → render.js (PDF)",
+    "sb3.mjs turns scratchblocks text into real .sb3 files",
+    "Screenshots from scratch-gui 5.3.0 run locally"
+   ]
+  },
+  "live": "",
+  "case": "",
+  "repo": ""
+ },
+ {
+  "id": "takleef",
+  "cat": "tools",
+  "ar": {
+   "desc": "صفحة توزيع واجبات يومية لوحدة خدمية تبني جدول اليوم وتنسخ تقرير واتساب جاهزًا. توزيع الواجبات يوميًا يدويًا يسبب ظلمًا وتكرارًا.",
+   "name": "تكليف",
+   "sub": "جدول العمل اليومي",
+   "status": "منشور",
+   "tag": "صفحة توزيع واجبات يومية لوحدة خدمية تبني جدول اليوم وتنسخ تقرير واتساب جاهزًا.",
+   "metrics": [],
+   "problem": "توزيع الواجبات يوميًا يدويًا يسبب ظلمًا وتكرارًا.",
+   "does": [
+    "استثناء أيام الراحة والإجازات",
+    "مواقع تُفتح يوم الجمعة فقط",
+    "تثبيت عضو على موقع",
+    "سجل يومي",
+    "تصدير واستيراد JSON"
+   ],
+   "inside": [
+    "صفحة واحدة ثابتة بخطوط محلية",
+    "تقرير واتساب منسّق بضغطة"
+   ]
+  },
+  "tech": [
+   "HTML",
+   "localStorage",
+   "GitHub Pages"
+  ],
+  "related": [
+   "it-toolkit",
+   "wifi-analyzer",
+   "it-attendance"
+  ],
+  "app": {
+   "type": "SoftwareApplication",
+   "category": "UtilitiesApplication",
+   "os": "Windows, Web"
+  },
+  "en": {
+   "desc": "A daily duty roster page that builds the day's assignments and copies a ready WhatsApp report. Hand-made daily rosters were unfair and repetitive.",
+   "name": "Takleef",
+   "sub": "Daily duty roster",
+   "status": "Public",
+   "tag": "A daily duty roster page that builds the day's assignments and copies a ready WhatsApp report.",
+   "metrics": [],
+   "problem": "Hand-made daily rosters were unfair and repetitive.",
+   "does": [
+    "Rest days and leave excluded",
+    "Friday-only locations",
+    "Members pinned to locations",
+    "Day-by-day history",
+    "JSON export and import"
+   ],
+   "inside": [
+    "A single static page with local fonts",
+    "Formatted WhatsApp report in one click"
+   ]
+  },
+  "live": "https://warithh.github.io/takleef/",
+  "case": "",
+  "repo": "https://github.com/Warithh/takleef"
+ }
+]

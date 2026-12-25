@@ -1,0 +1,62 @@
+[
+ {
+  "ar": [
+   "مُصحّح",
+   "مساعد يصحّح الإجابات المقالية العربية بمعايير محددة، ويقترح الدرجة والتعليق، والأستاذ يعتمد."
+  ],
+  "en": [
+   "Musahhih",
+   "An Arabic essay-grading assistant that suggests a rubric-based score and feedback for the lecturer to approve."
+  ]
+ },
+ {
+  "ar": [
+   "بوابة الكلية الموحّدة",
+   "دخول واحد يجمع الحضور والمسابقات والمفاتيح والدراسات العليا في لوحة واحدة للكادر."
+  ],
+  "en": [
+   "One college portal",
+   "A single sign-on that joins attendance, quizzes, lab keys and graduate studies in one staff dashboard."
+  ]
+ },
+ {
+  "ar": [
+   "التوأم الرقمي للمختبرات",
+   "خريطة حيّة للمختبرات: الإشغال من الجدول، والمفاتيح، وصحة كل حاسوب من عُدّة المختبر."
+  ],
+  "en": [
+   "Lab digital twin",
+   "A live map of the labs: occupancy from the timetable, key status, and each PC's health from the toolkit."
+  ]
+ },
+ {
+  "ar": [
+   "عين اللوحة",
+   "كاميرا الهاتف تفحص توصيل دائرة حقيقية على لوحة التجارب، وتشير إلى الخطأ قبل التشغيل."
+  ],
+  "en": [
+   "Breadboard eye",
+   "The phone camera checks the wiring of a real breadboard and points at the mistake before power-on."
+  ]
+ },
+ {
+  "ar": [
+   "من المحاضرة إلى الاختبار",
+   "ارفع المحاضرة، فتخرج ملخصًا وبطاقات وأسئلة تذهب إلى بنك الأسئلة بعد المراجعة."
+  ],
+  "en": [
+   "Lecture to quiz",
+   "Upload a lecture to get a summary, flashcards and questions that go to the bank after review."
+  ]
+ },
+ {
+  "ar": [
+   "مرشد المسار",
+   "يقرأ درجات الطالب، ويقترح خطة تقوية ومسارًا مهنيًا بالعربية."
+  ],
+  "en": [
+   "Path mentor",
+   "Reads a student's grades and suggests a recovery plan and a career path in Arabic."
+  ]
+ }
+]
