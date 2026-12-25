@@ -819,8 +819,7 @@ const fallbackProjects = [
       "AI API",
       "Automation"
     ],
-    "image": "./assets/projects/proj-telegram-bot.jpg",
-    "github": "https://github.com/Warithh/warith_ai_bot"
+    "image": "./assets/projects/proj-telegram-bot.jpg"
   }
 ];
 
