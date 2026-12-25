@@ -771,20 +771,20 @@ const fallbackProjects = [
   },
   {
     "name": {
-      "en": "English Proficiency Forms",
-      "ar": "نماذج الكفاءة الإنجليزية"
+      "en": "National Exam Practice",
+      "ar": "تدريب الوطني"
     },
     "description": {
-      "en": "Six timed forms of 40 questions each for the national English exam.",
-      "ar": "ستة نماذج بمؤقت، في كل نموذج 40 سؤالاً للامتحان الوطني الإنجليزي."
+      "en": "Practice for the Iraqi national exam with a source for every answer. Works offline.",
+      "ar": "تدريب على الامتحان الوطني مع مصدر لكل جواب، ويعمل دون إنترنت."
     },
     "tech": [
       "Web",
-      "English",
+      "Offline",
       "Assessment"
     ],
-    "image": "./assets/projects/real/exam-eng.png",
-    "github": "https://github.com/Warithh/english-proficiency-forms"
+    "image": "./assets/projects/real/exam-national.png",
+    "github": "https://github.com/Warithh/watani-exam"
   },
   {
     "name": {
