@@ -780,7 +780,7 @@ const fallbackProjects = [
     },
     "tech": [
       "Web",
-      "Engineering",
+      "English",
       "Assessment"
     ],
     "image": "./assets/projects/real/exam-eng.png",
