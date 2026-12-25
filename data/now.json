@@ -10,7 +10,7 @@
   "items": [
     {
       "name": { "en": "GPT-6.2 Sol", "ar": "GPT-6.2 Sol" },
-      "role": { "en": "Daily driver", "ar": "السائق اليومي" },
+      "role": { "en": "Everyday tasks", "ar": "للمهام اليومية" },
       "why": {
         "en": "Everyday coding, writing, and multi-step tasks in Chat and Work — keep Astra for the hard session.",
         "ar": "البرمجة والكتابة والمهام متعددة الخطوات يوميًا في Chat وWork — Astra للجلسة الصعبة فقط."

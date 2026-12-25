@@ -46,7 +46,7 @@ const fallbackI18nByLang = {
       missionLabel: "Clear, fast, and maintainable"
     }
   },
-  now: { title: "What I use now", subtitle: "Three picks for this week — nothing else.", collegeNote: "Decision vs review — college note", open: "Source" },
+  now: { title: "Picks of the week", subtitle: "Three picks for this week — nothing else.", collegeNote: "Decision vs review — college note", open: "Source" },
   updates: { title: "Latest AI Updates", subtitle: "Verified releases from OpenAI, Google, Anthropic, Z.ai, Liquid, and Cursor." },
   tools: {
     title: "AI Tools Directory",
@@ -101,7 +101,7 @@ const fallbackI18nByLang = {
   common: { source: "Source", visit: "Visit", demo: "Live", learn: "Learn" },
   commandPalette: {
     placeholder: "Type a command...",
-    commands: { now: "Go to What I use now", updates: "Go to AI Updates", tools: "Go to AI Tools", projects: "Go to Projects", switchLanguage: "Switch language", copyEmail: "Copy email", switchTheme: "Switch theme" }
+    commands: { now: "Go to Picks of the week", updates: "Go to AI Updates", tools: "Go to AI Tools", projects: "Go to Projects", switchLanguage: "Switch language", copyEmail: "Copy email", switchTheme: "Switch theme" }
   },
   theme: { dark: "Dark", light: "Light" }
   },
@@ -145,7 +145,7 @@ const fallbackI18nByLang = {
         missionLabel: "واضحة وسريعة وقابلة للصيانة"
       }
     },
-    now: { title: "ما أستخدمه الآن", subtitle: "ثلاث أدوات لهذا الأسبوع — لا أكثر.", collegeNote: "قرار أم مراجعة؟ ملاحظة للكلية", open: "المصدر" },
+    now: { title: "اختيارات الأسبوع", subtitle: "ثلاث أدوات لهذا الأسبوع — لا أكثر.", collegeNote: "قرار أم مراجعة؟ ملاحظة للكلية", open: "المصدر" },
     updates: { title: "آخر تحديثات الذكاء الاصطناعي", subtitle: "إصدارات موثّقة من OpenAI وGoogle وAnthropic وZ.ai وLiquid وCursor." },
     tools: {
       title: "دليل أدوات الذكاء الاصطناعي",
@@ -199,7 +199,7 @@ const fallbackI18nByLang = {
     common: { source: "المصدر", visit: "زيارة", demo: "مباشر", learn: "تعلّم" },
     commandPalette: {
       placeholder: "اكتب أمرًا...",
-      commands: { now: "الانتقال إلى ما أستخدمه الآن", updates: "الانتقال إلى التحديثات", tools: "الانتقال إلى الأدوات", projects: "الانتقال إلى المشاريع", switchLanguage: "تبديل اللغة", copyEmail: "نسخ البريد", switchTheme: "تبديل المظهر" }
+      commands: { now: "الانتقال إلى اختيارات الأسبوع", updates: "الانتقال إلى التحديثات", tools: "الانتقال إلى الأدوات", projects: "الانتقال إلى المشاريع", switchLanguage: "تبديل اللغة", copyEmail: "نسخ البريد", switchTheme: "تبديل المظهر" }
     },
     theme: { dark: "داكن", light: "فاتح" }
   }
@@ -1230,7 +1230,7 @@ const fallbackNow = {
   items: [
     {
       name: { en: "GPT-6.2 Sol", ar: "GPT-6.2 Sol" },
-      role: { en: "Daily driver", ar: "السائق اليومي" },
+      role: { en: "Everyday tasks", ar: "للمهام اليومية" },
       why: {
         en: "Everyday coding, writing, and multi-step tasks — keep Astra for the hard session.",
         ar: "البرمجة والكتابة والمهام متعددة الخطوات يوميًا — Astra للجلسة الصعبة فقط."

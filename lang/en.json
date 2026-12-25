@@ -148,7 +148,7 @@
     }
   },
   "now": {
-    "title": "What I use now",
+    "title": "Picks of the week",
     "subtitle": "Three picks for this week — nothing else.",
     "collegeNote": "Decision vs review — college note",
     "open": "Source"
@@ -249,7 +249,7 @@
   "commandPalette": {
     "placeholder": "Type a command...",
     "commands": {
-      "now": "Go to What I use now",
+      "now": "Go to Picks of the week",
       "updates": "Go to AI Updates",
       "tools": "Go to AI Tools",
       "projects": "Go to Projects",

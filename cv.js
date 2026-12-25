@@ -28,7 +28,7 @@ const data = {
     exp2B1: "منصة شعبة تكنولوجيا المعلومات: مختبرات، حضور، امتحانات، حجوزات، تذاكر.",
     exp2B2: "نظام الدراسات العليا: سجلات الطلبة، المراحل البحثية، أدوار الكادر.",
     exp2B3: "منصات تحضير امتحانات ومركز lof9x لأدوات AI.",
-    exp2B4: "طرق حديثة: Flutter/Firebase، صلاحيات أدوار، جلسات لحظية، Cursor AI.",
+    exp2B4: "طرق حديثة: Flutter/Firebase، صلاحيات أدوار، جلسات لحظية.",
     skillsTitle: "المهارات الأساسية",
     projectsTitle: "مشاريع مختارة",
     proj1: "منصة شعبة تكنولوجيا المعلومات (Flutter + Firebase — إنتاج).",
@@ -52,7 +52,6 @@ const data = {
       "Graduate Studies Workflows",
       "RBAC / Realtime",
       "Automation",
-      "Cursor AI",
       "Curriculum Design"
     ]
   },
@@ -78,7 +77,7 @@ const data = {
     exp2B1: "IT Division platform: labs, attendance, exams, bookings, tickets.",
     exp2B2: "Graduate studies system: student records, research stages, staff roles.",
     exp2B3: "Exam-prep platforms and the lof9x AI tools hub.",
-    exp2B4: "Modern methods: Flutter/Firebase, RBAC, realtime sessions, Cursor AI.",
+    exp2B4: "Modern methods: Flutter/Firebase, RBAC, realtime sessions.",
     skillsTitle: "Core Competencies",
     projectsTitle: "Selected Projects",
     proj1: "IT Division platform (Flutter + Firebase — production).",
@@ -102,7 +101,6 @@ const data = {
       "Graduate Studies Workflows",
       "RBAC / Realtime",
       "Automation",
-      "Cursor AI",
       "Curriculum Design"
     ]
   }
