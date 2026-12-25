@@ -734,43 +734,6 @@ const fallbackProjects = [
   },
   {
     "name": {
-      "en": "Iraqi National English Exam Prep",
-      "ar": "منصة التحضير للامتحان الوطني الإنجليزي"
-    },
-    "description": {
-      "en": "Static exam-prep experience with passages, keyed questions, and practice flow for national English assessment.",
-      "ar": "تجربة تحضير للامتحان الوطني الإنجليزي مع نصوص وأسئلة مفتاحية ومسار تدريب عملي."
-    },
-    "tech": [
-      "HTML",
-      "JavaScript",
-      "Assessment UX",
-      "GitHub Pages"
-    ],
-    "image": "./assets/projects/real/exam-en.png",
-    "demo": "https://warithh.github.io/warith-exam-iq/",
-    "github": "https://github.com/Warithh/warith-exam-iq",
-    "learn": "./cases/view.html?id=exam-platforms"
-  },
-  {
-    "name": {
-      "en": "Arabic Exam Practice Platform",
-      "ar": "منصة تدريب الامتحان العربي"
-    },
-    "description": {
-      "en": "Focused Arabic exam drills with structured practice paths for students.",
-      "ar": "تمارين مركّزة للامتحان العربي بمسارات تدريب منظمة للطلبة."
-    },
-    "tech": [
-      "Web",
-      "Education",
-      "Assessment"
-    ],
-    "image": "./assets/projects/real/exam-ar.png",
-    "github": "https://github.com/Warithh/national-arabic-exam"
-  },
-  {
-    "name": {
       "en": "National Exam Practice",
       "ar": "تدريب الوطني"
     },

@@ -27,7 +27,7 @@ One page per project:
 - Speako — Voice-first English speaking coach: https://warithh.github.io/lof9x/en/p/speako.html
 - Shlon Tech Office — A digital AI company: https://warithh.github.io/lof9x/en/p/shlon-company.html
 - Wi-Fi Analyzer — Wi-Fi analyzer: https://warithh.github.io/lof9x/en/p/wifi-analyzer.html
-- Exam Prep Platforms — Exam preparation platforms: https://warithh.github.io/lof9x/en/p/exam-prep.html
+- National Exam Practice — Arabic, English and computer skills: https://warithh.github.io/lof9x/en/p/exam-prep.html
 - Digital Rescuer — Safety game for kids: https://warithh.github.io/lof9x/en/p/digital-rescuer.html
 - Scratch Adventures — Scratch adventures with Badee: https://warithh.github.io/lof9x/en/p/scratch-booklet.html
 - Takleef — Daily duty roster: https://warithh.github.io/lof9x/en/p/takleef.html
