@@ -767,22 +767,6 @@ const fallbackProjects = [
     "image": "./assets/projects/real/lof9x-home.png",
     "demo": "https://warithh.github.io/lof9x/",
     "github": "https://github.com/Warithh/lof9x"
-  },
-  {
-    "name": {
-      "en": "AI Telegram Assistant",
-      "ar": "مساعد ذكاء اصطناعي على تيليجرام"
-    },
-    "description": {
-      "en": "Telegram-facing AI entry point for quick answers, content help, and automation handoff.",
-      "ar": "مدخل ذكاء اصطناعي عبر تيليجرام للإجابات السريعة والمحتوى وربط الأتمتة."
-    },
-    "tech": [
-      "Telegram Bot",
-      "AI API",
-      "Automation"
-    ],
-    "image": "./assets/projects/proj-telegram-bot.jpg"
   }
 ];
 
