@@ -1,5 +1,5 @@
 // lof9x service worker v6: pages always come from the network first, so a new design is seen at once.
-const CACHE_NAME = "lof9x-v9-2026-12-26";
+const CACHE_NAME = "lof9x-v10-2026-12-26";
 const SHELL = ["./", "./en/", "./assets/site.css?v=8", "./assets/site.js?v=8", "./assets/fonts/rubik-arabic-wght-normal.woff2", "./assets/fonts/rubik-latin-wght-normal.woff2", "./assets/portrait-800.webp", "./manifest.webmanifest"];
 
 self.addEventListener("install", (event) => {
