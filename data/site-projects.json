@@ -938,10 +938,10 @@
    ],
    "inside": [
     "الفيديو لا يغادر الجهاز أبدًا",
-    "كل رسالة مشفرة AES-GCM بمفتاح موجود فقط داخل رمز الاقتران",
-    "نبضة حياة كل دقيقة، وتنبيه عند فقدان 3 نبضات",
+    "الحالة والأحداث مشفّرة AES-GCM بمفتاح موجود فقط داخل رمز الاقتران، وإشعار الطوارئ القصير وحده غير مشفّر",
+    "نبضة كل عشر دقائق، وتنبيه المرافق إذا انقطعت 25 دقيقة",
     "آلة حالات: مراقبة ← اشتباه ← تأكيد ← انتظار ← تصعيد ← إغلاق",
-    "25 اختبارًا للمحرك"
+    "78 اختبارًا آليًا"
    ]
   },
   "tech": [
@@ -989,10 +989,10 @@
    ],
    "inside": [
     "Video never leaves the device",
-    "Every message AES-GCM encrypted with a key that only exists in the pairing code",
-    "Heartbeat every minute; alert after 3 missed",
+    "Status and events are AES-GCM encrypted with a key that only exists in the pairing code; only the short emergency notice is not",
+    "A heartbeat every ten minutes; the companion is told after 25 minutes of silence",
     "State machine: monitor → suspect → confirm → wait → escalate → close",
-    "25 engine tests"
+    "78 automated tests"
    ]
   },
   "live": "",
